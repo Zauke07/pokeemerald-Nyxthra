@@ -9,7 +9,14 @@ Rosalhoehle_OnLoad:
 	call_if_set FLAG_RECEIVED_EXP_SHARE, Rosalhoehle_EventScript_OpenRocketLadder
 	end
 
+@ Alle 8 Steine rund um die Leiter entfernen, damit man sofort sieht,
+@ dass der Zugang frei ist (vorher nur die untere Reihe -> sah zu aus).
 Rosalhoehle_EventScript_OpenRocketLadder::
+	setmetatile 14, 3, 0x201, FALSE
+	setmetatile 15, 3, 0x201, FALSE
+	setmetatile 16, 3, 0x201, FALSE
+	setmetatile 14, 4, 0x201, FALSE
+	setmetatile 16, 4, 0x201, FALSE
 	setmetatile 14, 5, 0x201, FALSE
 	setmetatile 15, 5, 0x201, FALSE
 	setmetatile 16, 5, 0x201, FALSE
