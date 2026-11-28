@@ -100,15 +100,16 @@ static const u8 sText_OpponentMon1Appeared[] = _("{B_OPPONENT_MON1_NAME} erschei
 static const u8 sText_WildPkmnAppeared[] = _("Ein wildes {B_OPPONENT_MON1_NAME} taucht auf!\p");
 static const u8 sText_LegendaryPkmnAppeared[] = _("Das legendäre {B_OPPONENT_MON1_NAME} taucht auf!\p");
 static const u8 sText_WildPkmnAppearedPause[] = _("Ein wildes {B_OPPONENT_MON1_NAME} taucht auf!{PAUSE 127}");
-static const u8 sText_WildNyxthraPkmnAppeared[] = _("Ein wildes {B_OPPONENT_MON1_NAME} taucht auf!\pEine Nyxthra-Form erscheint!\p");
-static const u8 sText_LegendaryNyxthraPkmnAppeared[] = _("Das legendäre {B_OPPONENT_MON1_NAME} taucht auf!\pEine Nyxthra-Form erscheint!\p");
-static const u8 sText_TwoWildNyxthraPkmnAppeared[] = _("Oh! Ein wildes {B_OPPONENT_MON1_NAME} und {B_OPPONENT_MON2_NAME} erscheinen!\pEine Nyxthra-Form erscheint!\p");
+static const u8 sText_WildNyxthraPkmnAppeared[] = _("Ein wildes {COLOR BLUE}{B_OPPONENT_MON1_NAME}{COLOR WHITE} taucht auf!\pEine Nyxthra-Form erscheint!\p");
+static const u8 sText_LegendaryNyxthraPkmnAppeared[] = _("Das legendäre {COLOR BLUE}{B_OPPONENT_MON1_NAME}{COLOR WHITE} taucht auf!\pEine Nyxthra-Form erscheint!\p");
+static const u8 sText_TwoWildNyxthraPkmnAppeared[] = _("Oh! Ein wildes {COLOR BLUE}{B_OPPONENT_MON1_NAME}{COLOR WHITE} und {COLOR BLUE}{B_OPPONENT_MON2_NAME}{COLOR WHITE} erscheinen!\pEine Nyxthra-Form erscheint!\p");
 static const u8 sText_TwoWildPkmnAppeared[] = _("Oh! Ein wildes {B_OPPONENT_MON1_NAME} und {B_OPPONENT_MON2_NAME} erscheinen!\p");
 
 // Neue Texte für die Lavandia-Geister (aus Update, übersetzt)
 static const u8 sText_GhostAppearedCantId[] = _("Ein GEIST erscheint!\pMist!\nDer GEIST kann nicht identifiziert werden!\p");
 static const u8 sText_TheGhostAppeared[] = _("Der GEIST erscheint!\p");
 
+// Nyxthra: Name in {COLOR BLUE} = Index 8 der Textbox-Palette, auf Nyxthra-Violett gesetzt (wie Healthbox-Name)
 // Deine Shiny-Spezialtexte
 static const u8 sText_WildShinyPkmnAppeared[] = _("Ein wildes {COLOR RED}Shiny {B_OPPONENT_MON1_NAME}{COLOR WHITE} taucht auf!\p");
 static const u8 sText_TwoWildShinyPkmnAppeared[] = _("Ein wildes {COLOR RED}{SHADOW GREEN}Shiny{COLOR WHITE} {B_OPPONENT_MON1_NAME} und ein wildes\n{COLOR RED}{SHADOW GREEN}Shiny{COLOR WHITE} {B_OPPONENT_MON2_NAME} tauchen auf!\p");
