@@ -1422,16 +1422,8 @@ SlateportCity_EventScript_HideHarborEthanDone::
 	return
 
 SlateportCity_EventScript_SetHarborEthanGfx::
-	getplayerstyle
-	goto_if_eq VAR_RESULT, STYLE_ETHAN, SlateportCity_EventScript_SetHarborEthanGfxLucas
-	goto_if_eq VAR_RESULT, STYLE_LYRA, SlateportCity_EventScript_SetHarborEthanGfxLucas
 	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_RIVAL_ETHAN
 	setobjectgfxid LOCALID_SLATEPORT_HARBOR_ETHAN, OBJ_EVENT_GFX_RIVAL_ETHAN
-	return
-
-SlateportCity_EventScript_SetHarborEthanGfxLucas::
-	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_RIVAL_LUCAS
-	setobjectgfxid LOCALID_SLATEPORT_HARBOR_ETHAN, OBJ_EVENT_GFX_RIVAL_LUCAS
 	return
 
 SlateportCity_EventScript_HarborEthanTrigger::
@@ -1450,9 +1442,6 @@ SlateportCity_EventScript_HarborEthanScene::
 	waitmovement 0
 	delay 16
 	playbgm MUS_ENCOUNTER_MALE, FALSE
-	getplayerstyle
-	goto_if_eq VAR_RESULT, STYLE_ETHAN, SlateportCity_EventScript_HarborLucasBattle
-	goto_if_eq VAR_RESULT, STYLE_LYRA, SlateportCity_EventScript_HarborLucasBattle
 	goto SlateportCity_EventScript_HarborEthanBattle
 
 SlateportCity_EventScript_HarborEthanFacePlayer::
@@ -1489,11 +1478,6 @@ SlateportCity_EventScript_HarborEthanBattle::
 	msgbox SlateportCity_Text_HarborEthanAfter, MSGBOX_DEFAULT
 	goto SlateportCity_EventScript_HarborEthanLeave
 
-SlateportCity_EventScript_HarborLucasBattle::
-	msgbox SlateportCity_Text_HarborLucasIntro, MSGBOX_DEFAULT
-	trainerbattle_no_intro TRAINER_HARBOR_LUCAS, SlateportCity_Text_HarborLucasDefeat
-	msgbox SlateportCity_Text_HarborLucasAfter, MSGBOX_DEFAULT
-	goto SlateportCity_EventScript_HarborEthanLeave
 
 SlateportCity_EventScript_HarborEthanLeave::
 	closemessage
@@ -1562,30 +1546,3 @@ SlateportCity_Text_HarborEthanAfter:
 	.string "offen. Team ROCKET gibt nicht auf.\p"
 	.string "Vielleicht laufen wir uns wieder\n"
 	.string "über den Weg. Bis dann!$"
-
-SlateportCity_Text_HarborLucasIntro:
-	.string "LUKAS: Du bist {PLAYER},\n"
-	.string "richtig?\p"
-	.string "Ich habe Messdaten von Team ROCKET\n"
-	.string "abgefangen. Sie sollen nach ORRE\l"
-	.string "gegangen sein.\p"
-	.string "Es geht um das Herz eines Pokémon.\n"
-	.string "Sie nennen es Herzsperre.\p"
-	.string "Ich reise selbst nach ORRE, um das\n"
-	.string "zu prüfen.\p"
-	.string "Aber zuerst will ich sehen, wie stark\n"
-	.string "du wirklich bist!$"
-
-SlateportCity_Text_HarborLucasDefeat:
-	.string "LUKAS: Unglaublich… so eine\n"
-	.string "Kraft!$"
-
-SlateportCity_Text_HarborLucasAfter:
-	.string "LUKAS: Beeindruckend. Du nimmst das\n"
-	.string "ernst.\p"
-	.string "Die Daten sind schon unterwegs.\n"
-	.string "Die Herzsperre prüfe ich in ORRE\l"
-	.string "selbst.\p"
-	.string "Halt du in HOENN die Augen offen.\n"
-	.string "Team ROCKET gibt sicher nicht auf.\p"
-	.string "Pass auf dich auf. Bis dann!$"
