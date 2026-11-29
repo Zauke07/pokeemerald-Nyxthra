@@ -290,10 +290,13 @@ PansionLabor_Text_TeamRocketPlan:
 	.string "JAMES: Hehehe… Du bist zu spät!\p"
 	.string "Ich habe das Pokémon-EI aus der\n"
 	.string "PENSION gestohlen!\p"
-	.string "Mit seiner Lebensenergie werde ich\n"
-	.string "diese ROTOM-GERÄTE zum Leben erwecken!\p"
-	.string "Ein Super-ROTOM wird mir gehören!\p"
-	.string "Aber zuerst… musst du mich besiegen!$"
+	.string "Die Daten zum NYX-RESONATOR sind\n"
+	.string "längst in ORRE.\p"
+	.string "Mit der Herzsperre und der Energie\n"
+	.string "aus diesem Ei machen wir Pokémon,\l"
+	.string "die nur noch Befehle kennen!\p"
+	.string "Aber zuerst… musst du mich\n"
+	.string "besiegen!$"
 
 PansionLabor_Text_JamesDefeat:
 	.string "Was?! Unmöglich!$"

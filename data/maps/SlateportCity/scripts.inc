@@ -8,6 +8,7 @@ SlateportCity_OnTransition:
 	call SlateportCity_EventScript_EnterSlateport
 	call_if_eq VAR_SLATEPORT_CITY_STATE, 1, SlateportCity_EventScript_MovePeopleForSternInterview
 	call_if_eq VAR_SLATEPORT_OUTSIDE_MUSEUM_STATE, 1, SlateportCity_EventScript_SetReadyForScottScene
+	call SlateportCity_EventScript_TryShowHarborEthan
 	end
 
 SlateportCity_EventScript_EnterSlateport::
@@ -1398,3 +1399,193 @@ SlateportCity_Text_Polizei:
 	.string "Wenn dir jemand was komisches Verkaufen\n"
 	.string "will, sag mir bitte sofort Bescheid!\p"
 	.string "Pass auf dich auf kleine/r!$"
+
+@ Nyxthra: Ethan (bzw. Lukas) wartet nach der Museumsszene vor dem Hafen.
+SlateportCity_EventScript_TryShowHarborEthan::
+	goto_if_set FLAG_DEFEATED_SLATEPORT_HARBOR_ETHAN, SlateportCity_EventScript_HideHarborEthanDone
+	goto_if_unset FLAG_DELIVERED_DEVON_GOODS, SlateportCity_EventScript_HideHarborEthan
+	goto_if_lt VAR_SLATEPORT_OUTSIDE_MUSEUM_STATE, 2, SlateportCity_EventScript_HideHarborEthan
+	goto_if_eq VAR_SLATEPORT_CITY_STATE, 1, SlateportCity_EventScript_HideHarborEthan
+	call SlateportCity_EventScript_SetHarborEthanGfx
+	clearflag FLAG_HIDE_SLATEPORT_HARBOR_ETHAN
+	setvar VAR_SLATEPORT_HARBOR_ETHAN_STATE, 1
+	return
+
+SlateportCity_EventScript_HideHarborEthan::
+	setflag FLAG_HIDE_SLATEPORT_HARBOR_ETHAN
+	setvar VAR_SLATEPORT_HARBOR_ETHAN_STATE, 0
+	return
+
+SlateportCity_EventScript_HideHarborEthanDone::
+	setflag FLAG_HIDE_SLATEPORT_HARBOR_ETHAN
+	setvar VAR_SLATEPORT_HARBOR_ETHAN_STATE, 2
+	return
+
+SlateportCity_EventScript_SetHarborEthanGfx::
+	getplayerstyle
+	goto_if_eq VAR_RESULT, STYLE_ETHAN, SlateportCity_EventScript_SetHarborEthanGfxLucas
+	goto_if_eq VAR_RESULT, STYLE_LYRA, SlateportCity_EventScript_SetHarborEthanGfxLucas
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_RIVAL_ETHAN
+	setobjectgfxid LOCALID_SLATEPORT_HARBOR_ETHAN, OBJ_EVENT_GFX_RIVAL_ETHAN
+	return
+
+SlateportCity_EventScript_SetHarborEthanGfxLucas::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_RIVAL_LUCAS
+	setobjectgfxid LOCALID_SLATEPORT_HARBOR_ETHAN, OBJ_EVENT_GFX_RIVAL_LUCAS
+	return
+
+SlateportCity_EventScript_HarborEthanTrigger::
+	lockall
+	goto SlateportCity_EventScript_HarborEthanScene
+
+SlateportCity_EventScript_HarborEthan::
+	lock
+	faceplayer
+	goto SlateportCity_EventScript_HarborEthanScene
+
+SlateportCity_EventScript_HarborEthanScene::
+	call SlateportCity_EventScript_SetHarborEthanGfx
+	call SlateportCity_EventScript_HarborEthanFacePlayer
+	applymovement LOCALID_SLATEPORT_HARBOR_ETHAN, Common_Movement_ExclamationMark
+	waitmovement 0
+	delay 16
+	playbgm MUS_ENCOUNTER_MALE, FALSE
+	getplayerstyle
+	goto_if_eq VAR_RESULT, STYLE_ETHAN, SlateportCity_EventScript_HarborLucasBattle
+	goto_if_eq VAR_RESULT, STYLE_LYRA, SlateportCity_EventScript_HarborLucasBattle
+	goto SlateportCity_EventScript_HarborEthanBattle
+
+SlateportCity_EventScript_HarborEthanFacePlayer::
+	getplayerxy VAR_0x8004, VAR_0x8005
+	call_if_gt VAR_0x8004, 26, SlateportCity_EventScript_HarborEthanFaceRight
+	call_if_lt VAR_0x8004, 26, SlateportCity_EventScript_HarborEthanFaceLeft
+	call_if_gt VAR_0x8005, 13, SlateportCity_EventScript_HarborEthanFaceDown
+	call_if_lt VAR_0x8005, 13, SlateportCity_EventScript_HarborEthanFaceUp
+	return
+
+SlateportCity_EventScript_HarborEthanFaceRight::
+	applymovement LOCALID_SLATEPORT_HARBOR_ETHAN, Common_Movement_WalkInPlaceFasterRight
+	waitmovement 0
+	return
+
+SlateportCity_EventScript_HarborEthanFaceLeft::
+	applymovement LOCALID_SLATEPORT_HARBOR_ETHAN, Common_Movement_WalkInPlaceFasterLeft
+	waitmovement 0
+	return
+
+SlateportCity_EventScript_HarborEthanFaceDown::
+	applymovement LOCALID_SLATEPORT_HARBOR_ETHAN, Common_Movement_WalkInPlaceFasterDown
+	waitmovement 0
+	return
+
+SlateportCity_EventScript_HarborEthanFaceUp::
+	applymovement LOCALID_SLATEPORT_HARBOR_ETHAN, Common_Movement_WalkInPlaceFasterUp
+	waitmovement 0
+	return
+
+SlateportCity_EventScript_HarborEthanBattle::
+	msgbox SlateportCity_Text_HarborEthanIntro, MSGBOX_DEFAULT
+	trainerbattle_no_intro TRAINER_HARBOR_ETHAN, SlateportCity_Text_HarborEthanDefeat
+	msgbox SlateportCity_Text_HarborEthanAfter, MSGBOX_DEFAULT
+	goto SlateportCity_EventScript_HarborEthanLeave
+
+SlateportCity_EventScript_HarborLucasBattle::
+	msgbox SlateportCity_Text_HarborLucasIntro, MSGBOX_DEFAULT
+	trainerbattle_no_intro TRAINER_HARBOR_LUCAS, SlateportCity_Text_HarborLucasDefeat
+	msgbox SlateportCity_Text_HarborLucasAfter, MSGBOX_DEFAULT
+	goto SlateportCity_EventScript_HarborEthanLeave
+
+SlateportCity_EventScript_HarborEthanLeave::
+	closemessage
+	fadedefaultbgm
+	getplayerxy VAR_0x8004, VAR_0x8005
+	call_if_eq VAR_0x8004, 28, SlateportCity_EventScript_HarborEthanLeaveAround
+	call_if_ne VAR_0x8004, 28, SlateportCity_EventScript_HarborEthanLeaveToDoor
+	removeobject LOCALID_SLATEPORT_HARBOR_ETHAN
+	setflag FLAG_HIDE_SLATEPORT_HARBOR_ETHAN
+	setflag FLAG_DEFEATED_SLATEPORT_HARBOR_ETHAN
+	setvar VAR_SLATEPORT_HARBOR_ETHAN_STATE, 2
+	releaseall
+	end
+
+SlateportCity_EventScript_HarborEthanLeaveToDoor::
+	applymovement LOCALID_SLATEPORT_HARBOR_ETHAN, SlateportCity_Movement_HarborEthanToDoor
+	waitmovement 0
+	return
+
+SlateportCity_EventScript_HarborEthanLeaveAround::
+	applymovement LOCALID_SLATEPORT_HARBOR_ETHAN, SlateportCity_Movement_HarborEthanAround
+	waitmovement 0
+	return
+
+SlateportCity_Movement_HarborEthanToDoor:
+	walk_right
+	walk_right
+	walk_up
+	set_invisible
+	step_end
+
+SlateportCity_Movement_HarborEthanAround:
+	walk_down
+	walk_right
+	walk_right
+	walk_up
+	walk_up
+	set_invisible
+	step_end
+
+SlateportCity_Text_HarborEthanIntro:
+	.string "ETHAN: Hey, du bist {PLAYER},\n"
+	.string "oder?\p"
+	.string "Ich hab gehört, Team ROCKET hat aus\n"
+	.string "einer Höhle in der Nähe Messdaten\l"
+	.string "nach ORRE geschickt.\p"
+	.string "Irgendwas über das Herz eines\n"
+	.string "Pokémon… Sie nennen es Herzsperre.\p"
+	.string "Ich will selbst nach ORRE und der\n"
+	.string "Sache auf den Grund gehen.\p"
+	.string "Aber zuerst muss ich wissen, ob du\n"
+	.string "das ernst meinst. Dann zeig, was\l"
+	.string "du kannst!$"
+
+SlateportCity_Text_HarborEthanDefeat:
+	.string "ETHAN: Krass… du bist wirklich\n"
+	.string "stark!$"
+
+SlateportCity_Text_HarborEthanAfter:
+	.string "ETHAN: Stark! Du kannst dich\n"
+	.string "wirklich wehren.\p"
+	.string "Die Sendung ist aber schon raus.\n"
+	.string "Die Herzsperre will ich in ORRE\l"
+	.string "selbst sehen.\p"
+	.string "Bleib du in HOENN und halt die Augen\n"
+	.string "offen. Team ROCKET gibt nicht auf.\p"
+	.string "Vielleicht laufen wir uns wieder\n"
+	.string "über den Weg. Bis dann!$"
+
+SlateportCity_Text_HarborLucasIntro:
+	.string "LUKAS: Du bist {PLAYER},\n"
+	.string "richtig?\p"
+	.string "Ich habe Messdaten von Team ROCKET\n"
+	.string "abgefangen. Sie sollen nach ORRE\l"
+	.string "gegangen sein.\p"
+	.string "Es geht um das Herz eines Pokémon.\n"
+	.string "Sie nennen es Herzsperre.\p"
+	.string "Ich reise selbst nach ORRE, um das\n"
+	.string "zu prüfen.\p"
+	.string "Aber zuerst will ich sehen, wie stark\n"
+	.string "du wirklich bist!$"
+
+SlateportCity_Text_HarborLucasDefeat:
+	.string "LUKAS: Unglaublich… so eine\n"
+	.string "Kraft!$"
+
+SlateportCity_Text_HarborLucasAfter:
+	.string "LUKAS: Beeindruckend. Du nimmst das\n"
+	.string "ernst.\p"
+	.string "Die Daten sind schon unterwegs.\n"
+	.string "Die Herzsperre prüfe ich in ORRE\l"
+	.string "selbst.\p"
+	.string "Halt du in HOENN die Augen offen.\n"
+	.string "Team ROCKET gibt sicher nicht auf.\p"
+	.string "Pass auf dich auf. Bis dann!$"
