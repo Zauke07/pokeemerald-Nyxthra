@@ -18667,37 +18667,37 @@ IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
 
 === TRAINER_MAY_PLACEHOLDER ===
-Name: Lukas
+Name: Lyra
 Class: Rival
-Pic: Lucas
-Gender: Male
-Music: Male
+Pic: Lyra
+Gender: Female
+Music: Female
 Double Battle: No
 AI: Check Bad Move / Try To Faint
 
-Sandile
-Level: 21
-IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
-- Sand Tomb
-- Bite
-- Torment
-- Dig
-
-Wattrel
-Level: 22
-IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
-- Thunder Shock
-- Quick Attack
-- Pluck
-- Spark
-
-Monferno
-Level: 23
+Houndoom
+Level: 28
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Mach Punch
 - Ember
-- Fury Swipes
-- Flame Wheel
+- Bite
+- Incinerate
+- Beat Up
+
+Bayleef
+Level: 29
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+- Razor Leaf
+- Reflect
+- Magical Leaf
+- Leech Seed
+
+Ampharos
+Level: 30
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Thunder Punch
+- Thunder Wave
+- Electro Ball
+- Confuse Ray
 
 
 === TRAINER_CHATGPT ===
@@ -74671,3 +74671,37 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Surf
 - Focus Blast
 - Flip Turn
+
+
+=== TRAINER_MESSLAGER_ROCKET ===
+Name: Rüpel
+Class: Team Rocket
+Pic: Rocket Grunt M
+Gender: Male
+Music: Rocket
+Double Battle: No
+AI: Check Bad Move / Try To Faint
+
+Golbat
+Level: 24
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Absorb
+- Supersonic
+- Poison Fang
+- Astonish
+
+Haunter
+Level: 25
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Shadow Punch
+- Hypnosis
+- Hex
+- Curse
+
+Thievul
+Level: 26
+IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+- Thief
+- Snarl
+- Assurance
+- Nasty Plot

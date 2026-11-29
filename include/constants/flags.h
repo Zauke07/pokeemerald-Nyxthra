@@ -693,11 +693,11 @@
 #define FLAG_RETURNED_DEVON_PAPERS    0x278 // Nyxthra: Devon-Unterlagen abgegeben
 #define FLAG_HIDE_SLATEPORT_HARBOR_ETHAN  0x279 // Nyxthra: Ethan/Lukas am Hafen ausblenden
 #define FLAG_DEFEATED_SLATEPORT_HARBOR_ETHAN  0x27A // Nyxthra: Hafen-Kampf gegen Ethan/Lukas erledigt
-#define FLAG_UNUSED_0x27B  0x27B // Unused Flag
-#define FLAG_UNUSED_0x27C  0x27C // Unused Flag
-#define FLAG_UNUSED_0x27D  0x27D // Unused Flag
-#define FLAG_UNUSED_0x27E  0x27E // Unused Flag
-#define FLAG_UNUSED_0x27F  0x27F // Unused Flag
+#define FLAG_HIDE_MESSLAGER_GRUNT  0x27B // Nyxthra: Rocket-Rüpel im Messlager ausblenden
+#define FLAG_HIDE_MESSLAGER_ABSOL  0x27C // Nyxthra: Absol im Messlager ausblenden
+#define FLAG_DEFEATED_MESSLAGER  0x27D // Nyxthra: Crypto-Szene im Messlager erledigt
+#define FLAG_HIDE_ROUTE113_LYRA  0x27E // Nyxthra: Lyra auf Route 113 ausblenden
+#define FLAG_DEFEATED_ROUTE113_LYRA  0x27F // Nyxthra: Lyra-Kampf auf Route 113 erledigt
 #define FLAG_NYXTHRA_SEEN_00  0x280 // Nyxthra-Form im Pokédex gesehen (Slot 0)
 #define FLAG_NYXTHRA_SEEN_01  0x281 // Nyxthra-Form im Pokédex gesehen (Slot 1)
 #define FLAG_NYXTHRA_SEEN_02  0x282 // Nyxthra-Form im Pokédex gesehen (Slot 2)

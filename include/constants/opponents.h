@@ -4014,10 +4014,17 @@
 #define TRAINER_ROSAL_ROCKET_5                   TRAINER_LUCAS_2
 #define TRAINER_ROSAL_JESSIE                     TRAINER_MIKE_1
 
-// Nyxthra story: Ethan (bzw. Lukas) am Graphitport-Hafen nach der Museumsszene.
+// Nyxthra story: Ethan am Graphitport-Hafen nach der Museumsszene.
 // Platzhalter-IDs wiederverwendet, damit MAX_TRAINERS_COUNT gleich bleibt.
 #define TRAINER_HARBOR_ETHAN                     TRAINER_BRENDAN_PLACEHOLDER
-#define TRAINER_HARBOR_LUCAS                     TRAINER_MAY_PLACEHOLDER
+
+// Nyxthra story: Lyra blockiert Route 113 (Pflichtkampf). Nutzt den freien
+// MAY_PLACEHOLDER, damit MAX_TRAINERS_COUNT gleich bleibt.
+#define TRAINER_ROUTE113_LYRA                    TRAINER_MAY_PLACEHOLDER
+
+// Nyxthra story: Rocket-Rüpel im Messlager an der Route-111/112-Abzweigung.
+// TRAINER_RIVAL_TEST_ASH war ungenutzt.
+#define TRAINER_MESSLAGER_ROCKET                 TRAINER_RIVAL_TEST_ASH
 
 #if IS_FRLG
 #define TRAINERS_COUNT                      TRAINERS_COUNT_FRLG
