@@ -297,53 +297,42 @@ RustboroCity_DevonCorp_1F_Text_HaltStop:
 	.string "Halt, stopp!$"
 
 RustboroCity_DevonCorp_1F_Text_PapersStolen:
-	.string "Ein TEAM ROCKET-Rüpel hat uns wichtige
-"
+	.string "Ein TEAM ROCKET-Rüpel hat uns wichtige\n"
 	.string "Projektunterlagen gestohlen!\p"
-	.string "Er ist zur Tür raus und in Richtung
-"
+	.string "Er ist zur Tür raus und in Richtung\n"
 	.string "ROSALTSTADT geflohen.\p"
-	.string "Ohne diese Unterlagen dürfen wir das
-"
+	.string "Ohne diese Unterlagen dürfen wir das\n"
 	.string "Projekt nicht fortsetzen.\p"
-	.string "Bitte, hol sie zurück! Sonst kommen wir
-"
+	.string "Bitte, hol sie zurück! Sonst kommen wir\n"
 	.string "hier nicht weiter.$"
 
 RustboroCity_DevonCorp_1F_Text_PleaseRetrievePapers:
-	.string "Bitte bring die Projektunterlagen
-"
+	.string "Bitte bring die Projektunterlagen\n"
 	.string "zurück! Der Rüpel ist in Richtung\l"
 	.string "ROSALTSTADT geflohen.\p"
-	.string "Die Rosalhöhle dort kommt mir
-"
+	.string "Die Rosalhöhle dort kommt mir\n"
 	.string "verdächtig vor.$"
 
 RustboroCity_DevonCorp_1F_Text_YouHaveThePapers:
 	.string "Du hast die Unterlagen! Oh, vielen Dank!$"
 
 RustboroCity_DevonCorp_1F_Text_DevonThanksTakeThis:
-	.string "Als Dankeschön von DEVON
-"
+	.string "Als Dankeschön von DEVON\n"
 	.string "nimm bitte das hier.$"
 
 RustboroCity_DevonCorp_1F_Text_ExplainLuckyEgg:
-	.string "Das Glücks-Ei verdoppelt die EP des
-"
+	.string "Das Glücks-Ei verdoppelt die EP des\n"
 	.string "Pokémon, das es trägt. Zusammen mit\l"
 	.string "dem EP-Teiler macht das die Reise\l"
 	.string "leichter.\p"
-	.string "Und Mr. Brack kann dich jetzt auch
-"
+	.string "Und Mr. Brack kann dich jetzt auch\n"
 	.string "wieder nach GRAPHITPORT bringen.$"
 
 RustboroCity_DevonCorp_1F_Text_LuckyEggBagFull:
-	.string "Dein Beutel ist voll…
-"
+	.string "Dein Beutel ist voll…\n"
 	.string "Mach bitte erst Platz, dann gebe ich\l"
 	.string "dir die Belohnung.$"
 
 RustboroCity_DevonCorp_1F_Text_PapersReturned:
-	.string "Vielen Dank nochmal. MR. TRUMM war
-"
+	.string "Vielen Dank nochmal. MR. TRUMM war\n"
 	.string "sehr erleichtert.$"

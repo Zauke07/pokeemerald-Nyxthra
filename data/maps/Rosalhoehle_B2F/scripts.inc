@@ -332,18 +332,15 @@ Rosalhoehle_B2F_Text_Console:
 	.string "nichts bedienen.$"
 
 Rosalhoehle_B2F_Text_FoundDevonPapers:
-	.string "Zwischen den Geräten liegt ein Bündel
-"
+	.string "Zwischen den Geräten liegt ein Bündel\n"
 	.string "Papiere mit dem DEVON-Logo.$"
 
 Rosalhoehle_B2F_Text_ScientistFoundPapers:
-	.string "JESSIE hat diese Unterlagen hier
-"
+	.string "JESSIE hat diese Unterlagen hier\n"
 	.string "liegen lassen. Die gehören zu DEVON!\p"
 	.string "Bitte bring sie zurück.$"
 
 Rosalhoehle_B2F_Text_PapersBagFull:
-	.string "Dein Beutel ist voll…
-"
+	.string "Dein Beutel ist voll…\n"
 	.string "Die Unterlagen bleiben hier liegen.$"
 

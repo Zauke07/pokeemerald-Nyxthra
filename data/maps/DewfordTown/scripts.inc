@@ -845,22 +845,18 @@ DewfordTown_Text_BrineyBoatRepaired:
 
 DewfordTown_Text_ReturnToMrTrumm:
 	.string "Mr. Brack: Warte, {PLAYER}!\p"
-	.string "MR. TRUMM in METAROST wollte dich
-"
+	.string "MR. TRUMM in METAROST wollte dich\n"
 	.string "nochmal sehen. Irgendwas von einem\l"
 	.string "Dankeschön.\p"
-	.string "Nach GRAPHITPORT fahr ich erst, wenn
-"
+	.string "Nach GRAPHITPORT fahr ich erst, wenn\n"
 	.string "das erledigt ist. Soll ich dich zur\l"
 	.string "Hütte auf ROUTE 104 bringen?$"
 
 DewfordTown_Text_ReturnDevonPapersFirst:
-	.string "Mr. Brack: DEVON hat Bescheid gesagt.
-"
+	.string "Mr. Brack: DEVON hat Bescheid gesagt.\n"
 	.string "Ohne die gestohlenen Unterlagen geht\l"
 	.string "die Fahrt nach GRAPHITPORT nicht.\p"
-	.string "Hol die Papiere zurück und bring sie
-"
+	.string "Hol die Papiere zurück und bring sie\n"
 	.string "zur Empfangsdame. Bis dahin fahre ich\l"
 	.string "dich nur zur Hütte. Einverstanden?$"
 
