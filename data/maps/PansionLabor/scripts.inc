@@ -54,7 +54,10 @@ PansionLabor_EventScript_DisguisedNPC::
 	fadescreen FADE_TO_BLACK
 	delay 20
 	removeobject LOCALID_DISGUISED_NPC
+	setflag FLAG_HIDE_PANSION_DISGUISED_NPC
+	clearflag FLAG_HIDE_PANSION_JAMES
 	addobject LOCALID_JAMES
+	setvar VAR_LAST_TALKED, LOCALID_JAMES
 	applymovement LOCALID_JAMES, Common_Movement_FacePlayer
 	waitmovement 0
 	fadescreen FADE_FROM_BLACK
