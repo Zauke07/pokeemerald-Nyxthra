@@ -4014,6 +4014,11 @@
 #define TRAINER_ROSAL_ROCKET_5                   TRAINER_LUCAS_2
 #define TRAINER_ROSAL_JESSIE                     TRAINER_MIKE_1
 
+// Nyxthra story: Ethan (bzw. Lukas) am Graphitport-Hafen nach der Museumsszene.
+// Platzhalter-IDs wiederverwendet, damit MAX_TRAINERS_COUNT gleich bleibt.
+#define TRAINER_HARBOR_ETHAN                     TRAINER_BRENDAN_PLACEHOLDER
+#define TRAINER_HARBOR_LUCAS                     TRAINER_MAY_PLACEHOLDER
+
 #if IS_FRLG
 #define TRAINERS_COUNT                      TRAINERS_COUNT_FRLG
 #define MAX_TRAINERS_COUNT                  MAX_TRAINERS_COUNT_FRLG

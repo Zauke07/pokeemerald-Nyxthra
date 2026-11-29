@@ -691,8 +691,8 @@
 #define FLAG_DEVON_PAPERS_STOLEN      0x276 // Nyxthra: Devon-Diebstahl-Szene gelaufen
 #define FLAG_GOT_DEVON_PAPERS         0x277 // Nyxthra: Devon-Unterlagen erhalten
 #define FLAG_RETURNED_DEVON_PAPERS    0x278 // Nyxthra: Devon-Unterlagen abgegeben
-#define FLAG_UNUSED_0x279  0x279 // Unused Flag
-#define FLAG_UNUSED_0x27A  0x27A // Unused Flag
+#define FLAG_HIDE_SLATEPORT_HARBOR_ETHAN  0x279 // Nyxthra: Ethan/Lukas am Hafen ausblenden
+#define FLAG_DEFEATED_SLATEPORT_HARBOR_ETHAN  0x27A // Nyxthra: Hafen-Kampf gegen Ethan/Lukas erledigt
 #define FLAG_UNUSED_0x27B  0x27B // Unused Flag
 #define FLAG_UNUSED_0x27C  0x27C // Unused Flag
 #define FLAG_UNUSED_0x27D  0x27D // Unused Flag
