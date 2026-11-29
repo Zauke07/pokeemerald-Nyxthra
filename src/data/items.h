@@ -2475,6 +2475,23 @@ const struct ItemInfo gItemsInfo[] =
         .iconPalette = gItemIconPalette_Teleporter,
     },
 
+    [ITEM_DEVON_PAPERS] =
+    {
+        .name = ITEM_NAME("Devon-Unterlagen"),
+        .pluralName = ITEM_PLURAL_NAME("Devon-Unterlagen"),
+        .price = 0,
+        .description = COMPOUND_STRING(
+            "Gestohlene Papiere\n"
+            "eines Projekts der\n"
+            "DEVON CORPORATION."),
+        .importance = 2,
+        .pocket = POCKET_KEY_ITEMS,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .iconPic = gItemIcon_Letter,
+        .iconPalette = gItemIconPalette_LavaCookieAndLetter,
+    },
+
 // X Items
 
     [ITEM_X_ATTACK] =

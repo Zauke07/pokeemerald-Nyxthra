@@ -687,10 +687,10 @@
 #define FLAG_HIDE_ROSAL_CAGED_MONS  0x272 // Nyxthra: Rocket-Labor: befreite Käfig-Pokémon ausblenden
 #define FLAG_HIDE_OLDALE_ROCKET_HINT  0x273 // Nyxthra: Rosalia City: Hinweis-Wanderer ausblenden
 #define FLAG_ROSAL_GOT_TM06  0x274 // Nyxthra: Rocket-Labor: TM06 vom Forscher erhalten
-#define FLAG_UNUSED_0x275  0x275 // Unused Flag
-#define FLAG_UNUSED_0x276  0x276 // Unused Flag
-#define FLAG_UNUSED_0x277  0x277 // Unused Flag
-#define FLAG_UNUSED_0x278  0x278 // Unused Flag
+#define FLAG_HIDE_DEVON_PAPERS_GRUNT  0x275 // Nyxthra: Devon 1F: Rocket-Rüpel ausblenden
+#define FLAG_DEVON_PAPERS_STOLEN      0x276 // Nyxthra: Devon-Diebstahl-Szene gelaufen
+#define FLAG_GOT_DEVON_PAPERS         0x277 // Nyxthra: Devon-Unterlagen erhalten
+#define FLAG_RETURNED_DEVON_PAPERS    0x278 // Nyxthra: Devon-Unterlagen abgegeben
 #define FLAG_UNUSED_0x279  0x279 // Unused Flag
 #define FLAG_UNUSED_0x27A  0x27A // Unused Flag
 #define FLAG_UNUSED_0x27B  0x27B // Unused Flag
