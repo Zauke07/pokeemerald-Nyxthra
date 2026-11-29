@@ -145,9 +145,7 @@ RustboroCity_DevonCorp_1F_EventScript_TheftAfterGrunt::
 	msgbox RustboroCity_DevonCorp_1F_Text_HaltStop, MSGBOX_DEFAULT
 	closemessage
 	getplayerxy VAR_0x8004, VAR_0x8005
-	call_if_eq VAR_0x8004, 5, RustboroCity_DevonCorp_1F_EventScript_WalkFromDoorLeft
-	call_if_eq VAR_0x8004, 6, RustboroCity_DevonCorp_1F_EventScript_WalkFromDoorRight
-	call_if_eq VAR_0x8004, 14, RustboroCity_DevonCorp_1F_EventScript_WalkFromStairs
+	call RustboroCity_DevonCorp_1F_EventScript_WalkToGreeter
 	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterUp
 	waitmovement 0
 	msgbox RustboroCity_DevonCorp_1F_Text_PapersStolen, MSGBOX_DEFAULT
@@ -155,18 +153,44 @@ RustboroCity_DevonCorp_1F_EventScript_TheftAfterGrunt::
 	releaseall
 	end
 
+@ Nach einem Warp steht der Spieler typischerweise ein Feld vor der Warp-Kachel
+@ (Treppe: 14,2 statt 14,1; Tür: 5/6,7 statt 5/6,8).
+RustboroCity_DevonCorp_1F_EventScript_WalkToGreeter::
+	goto_if_eq VAR_0x8004, 14, RustboroCity_DevonCorp_1F_EventScript_WalkFromStairs
+	goto_if_eq VAR_0x8004, 6, RustboroCity_DevonCorp_1F_EventScript_WalkFromDoorRight
+	goto_if_eq VAR_0x8004, 5, RustboroCity_DevonCorp_1F_EventScript_WalkFromDoorLeft
+	return
+
+RustboroCity_DevonCorp_1F_EventScript_WalkFromStairs::
+	goto_if_eq VAR_0x8005, 1, RustboroCity_DevonCorp_1F_EventScript_WalkFromStairsY1
+	applymovement LOCALID_PLAYER, RustboroCity_DevonCorp_1F_Movement_WalkFromStairsY2
+	waitmovement 0
+	return
+
+RustboroCity_DevonCorp_1F_EventScript_WalkFromStairsY1::
+	applymovement LOCALID_PLAYER, RustboroCity_DevonCorp_1F_Movement_WalkFromStairsY1
+	waitmovement 0
+	return
+
 RustboroCity_DevonCorp_1F_EventScript_WalkFromDoorLeft::
-	applymovement LOCALID_PLAYER, RustboroCity_DevonCorp_1F_Movement_WalkFromDoorLeft
+	goto_if_eq VAR_0x8005, 8, RustboroCity_DevonCorp_1F_EventScript_WalkFromDoorLeftY8
+	applymovement LOCALID_PLAYER, RustboroCity_DevonCorp_1F_Movement_WalkFromDoorLeftY7
+	waitmovement 0
+	return
+
+RustboroCity_DevonCorp_1F_EventScript_WalkFromDoorLeftY8::
+	applymovement LOCALID_PLAYER, RustboroCity_DevonCorp_1F_Movement_WalkFromDoorLeftY8
 	waitmovement 0
 	return
 
 RustboroCity_DevonCorp_1F_EventScript_WalkFromDoorRight::
-	applymovement LOCALID_PLAYER, RustboroCity_DevonCorp_1F_Movement_WalkFromDoorRight
+	goto_if_eq VAR_0x8005, 8, RustboroCity_DevonCorp_1F_EventScript_WalkFromDoorRightY8
+	applymovement LOCALID_PLAYER, RustboroCity_DevonCorp_1F_Movement_WalkFromDoorRightY7
 	waitmovement 0
 	return
 
-RustboroCity_DevonCorp_1F_EventScript_WalkFromStairs::
-	applymovement LOCALID_PLAYER, RustboroCity_DevonCorp_1F_Movement_WalkFromStairs
+RustboroCity_DevonCorp_1F_EventScript_WalkFromDoorRightY8::
+	applymovement LOCALID_PLAYER, RustboroCity_DevonCorp_1F_Movement_WalkFromDoorRightY8
 	waitmovement 0
 	return
 
@@ -183,21 +207,51 @@ RustboroCity_DevonCorp_1F_Movement_GruntExitWest:
 	walk_fast_down
 	step_end
 
-RustboroCity_DevonCorp_1F_Movement_WalkFromDoorLeft:
+RustboroCity_DevonCorp_1F_Movement_WalkFromDoorLeftY8:
 	walk_up
 	walk_up
 	walk_up
 	step_end
 
-RustboroCity_DevonCorp_1F_Movement_WalkFromDoorRight:
+RustboroCity_DevonCorp_1F_Movement_WalkFromDoorLeftY7:
+	walk_up
+	walk_up
+	step_end
+
+RustboroCity_DevonCorp_1F_Movement_WalkFromDoorRightY8:
 	walk_up
 	walk_up
 	walk_up
 	walk_left
 	step_end
 
-RustboroCity_DevonCorp_1F_Movement_WalkFromStairs:
+RustboroCity_DevonCorp_1F_Movement_WalkFromDoorRightY7:
+	walk_up
+	walk_up
+	walk_left
+	step_end
+
+RustboroCity_DevonCorp_1F_Movement_WalkFromStairsY1:
 	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_up
+	walk_up
+	step_end
+
+RustboroCity_DevonCorp_1F_Movement_WalkFromStairsY2:
 	walk_down
 	walk_down
 	walk_down
