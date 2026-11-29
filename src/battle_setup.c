@@ -1683,6 +1683,13 @@ static void BattleSetup_ConfigureTrainerBattle(TrainerBattleParameter *battlePar
 {
     SetMapVarsToTrainerA();
 
+    // Nyxthra: trainerbattle can also run from a non-object context (coord event,
+    // map script, debug script). Then no trainer object is selected and the
+    // "face player / keep facing" snippets would target the player itself and
+    // trip the assert in SetTrainerFacingDirection. Skip them in that case.
+    if (gSelectedObjectEvent == gPlayerAvatar.objectEventId)
+        battleParams->params.facePlayer = FALSE;
+
     PUSH       (EventSnippet_Lock)
     PUSH_IF_SET(EventSnippet_FacePlayer, battleParams->params.facePlayer)
     PUSH       (EventSnippet_RevealTrainer)
