@@ -70,6 +70,17 @@ Rosalhoehle_B2F_EventScript_JessieScene::
 	setflag FLAG_HIDE_ROSAL_CAGED_MONS
 	fadescreen FADE_FROM_BLACK
 	msgbox Rosalhoehle_B2F_Text_MonsFled, MSGBOX_DEFAULT
+	goto_if_set FLAG_GOT_DEVON_PAPERS, Rosalhoehle_B2F_EventScript_JessieSceneEnd
+	msgbox Rosalhoehle_B2F_Text_FoundDevonPapers, MSGBOX_DEFAULT
+	giveitem ITEM_DEVON_PAPERS
+	goto_if_eq VAR_RESULT, FALSE, Rosalhoehle_B2F_EventScript_PapersBagFull
+	setflag FLAG_GOT_DEVON_PAPERS
+Rosalhoehle_B2F_EventScript_JessieSceneEnd::
+	releaseall
+	end
+
+Rosalhoehle_B2F_EventScript_PapersBagFull::
+	msgbox Rosalhoehle_B2F_Text_PapersBagFull, MSGBOX_DEFAULT
 	releaseall
 	end
 
@@ -100,7 +111,7 @@ Rosalhoehle_B2F_Movement_JessieApproach:
 Rosalhoehle_B2F_EventScript_Scientist::
 	lock
 	faceplayer
-	goto_if_set FLAG_ROSAL_GOT_TM06, Rosalhoehle_B2F_EventScript_ScientistDone
+	goto_if_set FLAG_ROSAL_GOT_TM06, Rosalhoehle_B2F_EventScript_ScientistAfterTM
 	goto_if_set FLAG_DEFEATED_ROSAL_JESSIE, Rosalhoehle_B2F_EventScript_ScientistReward
 	msgbox Rosalhoehle_B2F_Text_ScientistScared, MSGBOX_DEFAULT
 	release
@@ -111,12 +122,34 @@ Rosalhoehle_B2F_EventScript_ScientistReward::
 	giveitem ITEM_TM06
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
 	setflag FLAG_ROSAL_GOT_TM06
+	goto_if_unset FLAG_GOT_DEVON_PAPERS, Rosalhoehle_B2F_EventScript_ScientistGivePapers
 	msgbox Rosalhoehle_B2F_Text_ScientistAfterReward, MSGBOX_DEFAULT
 	release
 	end
 
 Rosalhoehle_B2F_EventScript_ScientistDone::
+Rosalhoehle_B2F_EventScript_ScientistAfterTM::
+	goto_if_unset FLAG_GOT_DEVON_PAPERS, Rosalhoehle_B2F_EventScript_ScientistGivePapers
 	msgbox Rosalhoehle_B2F_Text_ScientistAfterReward, MSGBOX_DEFAULT
+	release
+	end
+
+Rosalhoehle_B2F_EventScript_ScientistGivePapers::
+	goto_if_unset FLAG_DEFEATED_ROSAL_JESSIE, Rosalhoehle_B2F_EventScript_ScientistDoneNoPapers
+	msgbox Rosalhoehle_B2F_Text_ScientistFoundPapers, MSGBOX_DEFAULT
+	giveitem ITEM_DEVON_PAPERS
+	goto_if_eq VAR_RESULT, FALSE, Rosalhoehle_B2F_EventScript_ScientistPapersBagFull
+	setflag FLAG_GOT_DEVON_PAPERS
+	release
+	end
+
+Rosalhoehle_B2F_EventScript_ScientistDoneNoPapers::
+	msgbox Rosalhoehle_B2F_Text_ScientistAfterReward, MSGBOX_DEFAULT
+	release
+	end
+
+Rosalhoehle_B2F_EventScript_ScientistPapersBagFull::
+	msgbox Rosalhoehle_B2F_Text_PapersBagFull, MSGBOX_DEFAULT
 	release
 	end
 
@@ -190,8 +223,9 @@ Rosalhoehle_B2F_Text_Rocket5After:
 Rosalhoehle_B2F_Text_JessieIntro:
 	.string "JESSIE: Na sieh mal einer an!\n"
 	.string "Eine kleine Ratte im Labor!\p"
-	.string "Du bist also das Gör, das JAMES\n"
-	.string "auf ROUTE 117 so blamiert hat.\p"
+	.string "JAMES ist gerade unterwegs.\n"
+	.string "Der verpatzt bestimmt schon wieder\l"
+	.string "seinen Auftrag!\p"
 	.string "Bist du gekommen, um meinen\n"
 	.string "NYX-RESONATOR zu bewundern?\p"
 	.string "Mit den Kristallen aus dieser Höhle\n"
@@ -296,3 +330,20 @@ Rosalhoehle_B2F_Text_Console:
 	.string "“ENERGIE-ZUFUHR: RESONATOR”\p"
 	.string "Ohne Passwort lässt sich hier\n"
 	.string "nichts bedienen.$"
+
+Rosalhoehle_B2F_Text_FoundDevonPapers:
+	.string "Zwischen den Geräten liegt ein Bündel
+"
+	.string "Papiere mit dem DEVON-Logo.$"
+
+Rosalhoehle_B2F_Text_ScientistFoundPapers:
+	.string "JESSIE hat diese Unterlagen hier
+"
+	.string "liegen lassen. Die gehören zu DEVON!\p"
+	.string "Bitte bring sie zurück.$"
+
+Rosalhoehle_B2F_Text_PapersBagFull:
+	.string "Dein Beutel ist voll…
+"
+	.string "Die Unterlagen bleiben hier liegen.$"
+

@@ -11,11 +11,11 @@ OldaleTown_OnTransition:
     call OldaleTown_EventScript_SetupRocketHint
     end
 
-@ Nyxthra: Wanderer vor der Rosalhöhle gibt einen Hinweis auf Team Rocket,
-@ solange der Spieler den EP-Teiler hat und JESSIE noch nicht besiegt ist.
+@ Nyxthra: Wanderer vor der Rosalhöhle weist auf den flüchtigen Rüpel hin,
+@ sobald die Devon-Unterlagen gestohlen wurden und JESSIE noch nicht besiegt ist.
 OldaleTown_EventScript_SetupRocketHint::
 	setflag FLAG_HIDE_OLDALE_ROCKET_HINT
-	goto_if_unset FLAG_RECEIVED_EXP_SHARE, Common_EventScript_NopReturn
+	goto_if_unset FLAG_DEVON_PAPERS_STOLEN, Common_EventScript_NopReturn
 	goto_if_set FLAG_DEFEATED_ROSAL_JESSIE, Common_EventScript_NopReturn
 	clearflag FLAG_HIDE_OLDALE_ROCKET_HINT
 	return
@@ -459,7 +459,8 @@ OldaleTown_Text_TownSign:
 OldaleTown_Text_RocketHintHiker:
 	.string "Hörst du das? Aus der ROSALHÖHLE\n"
 	.string "kommt seit Tagen ein Bohren.\p"
-	.string "Gestern Nacht sind Leute in\n"
-	.string "schwarzen Uniformen hineingegangen.\p"
-	.string "Auf ihren Shirts stand ein großes\n"
+	.string "Gerade ist jemand in schwarzer\n"
+	.string "Uniform Richtung Höhle gerannt.\p"
+	.string "Er hatte ein Bündel Papiere unterm\n"
+	.string "Arm. Auf dem Shirt stand ein großes\l"
 	.string "rotes “R”… Das gefällt mir nicht.$"

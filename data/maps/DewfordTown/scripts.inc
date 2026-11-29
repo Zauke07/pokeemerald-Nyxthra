@@ -10,11 +10,38 @@ DewfordTown_EventScript_Briney::
 	lock
 	faceplayer
 	goto_if_unset FLAG_DELIVERED_STEVEN_LETTER, DewfordTown_EventScript_ReturnToPetalburgPrompt
+	goto_if_set FLAG_RETURNED_DEVON_PAPERS, DewfordTown_EventScript_Briney_ReadyForOpenSea
+	goto_if_set FLAG_DELIVERED_DEVON_GOODS, DewfordTown_EventScript_Briney_ReadyForOpenSea
+	goto_if_set FLAG_VISITED_SLATEPORT_CITY, DewfordTown_EventScript_Briney_ReadyForOpenSea
+	goto_if_set FLAG_DEFEATED_ROSAL_JESSIE, DewfordTown_EventScript_Briney_CheckOldCaveClear
+	goto_if_unset FLAG_RECEIVED_EXP_SHARE, DewfordTown_EventScript_ReturnForExpShare
+	goto_if_unset FLAG_RETURNED_DEVON_PAPERS, DewfordTown_EventScript_ReturnForPapers
+DewfordTown_EventScript_Briney_ReadyForOpenSea::
 	goto_if_set FLAG_BRINEY_BOAT_REPAIRED_MSG, DewfordTown_EventScript_Briney_OpenMenu
 	msgbox DewfordTown_Text_BrineyBoatRepaired, MSGBOX_DEFAULT
 	setflag FLAG_BRINEY_BOAT_REPAIRED_MSG
 	closemessage
 	goto DewfordTown_EventScript_Briney_OpenMenu
+	end
+
+@ Alter Spielstand: Höhle schon geleert, Diebstahl-Quest gab es noch nicht.
+DewfordTown_EventScript_Briney_CheckOldCaveClear::
+	goto_if_unset FLAG_DEVON_PAPERS_STOLEN, DewfordTown_EventScript_Briney_ReadyForOpenSea
+	goto_if_unset FLAG_RETURNED_DEVON_PAPERS, DewfordTown_EventScript_ReturnForPapers
+	goto DewfordTown_EventScript_Briney_ReadyForOpenSea
+
+DewfordTown_EventScript_ReturnForExpShare::
+	msgbox DewfordTown_Text_ReturnToMrTrumm, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, YES, DewfordTown_EventScript_SailBackToPetalburg
+	msgbox DewfordTown_Text_GoDeliverIllBeWaiting, MSGBOX_DEFAULT
+	release
+	end
+
+DewfordTown_EventScript_ReturnForPapers::
+	msgbox DewfordTown_Text_ReturnDevonPapersFirst, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, YES, DewfordTown_EventScript_SailBackToPetalburg
+	msgbox DewfordTown_Text_GoDeliverIllBeWaiting, MSGBOX_DEFAULT
+	release
 	end
 
 DewfordTown_EventScript_Briney_OpenMenu::
@@ -815,3 +842,25 @@ DewfordTown_Text_BrineyBoatRepaired:
 	.string "MR. BRACK: Aye! Der Motor läuft wieder.\n"
 	.string "Wir können jederzeit auslaufen!\p"
 	.string "Wohin soll's gehen?$"
+
+DewfordTown_Text_ReturnToMrTrumm:
+	.string "Mr. Brack: Warte, {PLAYER}!\p"
+	.string "MR. TRUMM in METAROST wollte dich
+"
+	.string "nochmal sehen. Irgendwas von einem\l"
+	.string "Dankeschön.\p"
+	.string "Nach GRAPHITPORT fahr ich erst, wenn
+"
+	.string "das erledigt ist. Soll ich dich zur\l"
+	.string "Hütte auf ROUTE 104 bringen?$"
+
+DewfordTown_Text_ReturnDevonPapersFirst:
+	.string "Mr. Brack: DEVON hat Bescheid gesagt.
+"
+	.string "Ohne die gestohlenen Unterlagen geht\l"
+	.string "die Fahrt nach GRAPHITPORT nicht.\p"
+	.string "Hol die Papiere zurück und bring sie
+"
+	.string "zur Empfangsdame. Bis dahin fahre ich\l"
+	.string "dich nur zur Hütte. Einverstanden?$"
+

@@ -1,10 +1,31 @@
 RustboroCity_DevonCorp_1F_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, RustboroCity_DevonCorp_1F_OnTransition
+	map_script MAP_SCRIPT_ON_FRAME_TABLE, RustboroCity_DevonCorp_1F_OnFrame
 	.byte 0
 
 RustboroCity_DevonCorp_1F_OnTransition:
 	call_if_unset FLAG_RETURNED_DEVON_GOODS, RustboroCity_DevonCorp_1F_EventScript_BlockStairs
+	call RustboroCity_DevonCorp_1F_EventScript_SetupPapersEvent
 	end
+
+RustboroCity_DevonCorp_1F_OnFrame:
+	map_script_2 VAR_TEMP_0, 1, RustboroCity_DevonCorp_1F_EventScript_TheftScene
+	.2byte 0
+
+@ Szene nur, wenn der EP-Teiler gerade geholt wurde und der Spieler Graphitport
+@ bzw. die Rosalhöhle auf einem alten Spielstand noch nicht hinter sich hat.
+RustboroCity_DevonCorp_1F_EventScript_SetupPapersEvent::
+	setflag FLAG_HIDE_DEVON_PAPERS_GRUNT
+	setvar VAR_TEMP_0, 0
+	goto_if_set FLAG_RETURNED_DEVON_PAPERS, Common_EventScript_NopReturn
+	goto_if_set FLAG_DELIVERED_DEVON_GOODS, Common_EventScript_NopReturn
+	goto_if_set FLAG_VISITED_SLATEPORT_CITY, Common_EventScript_NopReturn
+	goto_if_set FLAG_DEFEATED_ROSAL_JESSIE, Common_EventScript_NopReturn
+	goto_if_unset FLAG_RECEIVED_EXP_SHARE, Common_EventScript_NopReturn
+	goto_if_set FLAG_DEVON_PAPERS_STOLEN, Common_EventScript_NopReturn
+	clearflag FLAG_HIDE_DEVON_PAPERS_GRUNT
+	setvar VAR_TEMP_0, 1
+	return
 
 RustboroCity_DevonCorp_1F_EventScript_BlockStairs::
 	setobjectxyperm LOCALID_DEVON_CORP_STAIR_GUARD, 14, 2
@@ -53,12 +74,147 @@ RustboroCity_DevonCorp_1F_EventScript_GotRobbed::
 RustboroCity_DevonCorp_1F_EventScript_Greeter::
 	lock
 	faceplayer
+	goto_if_set FLAG_RETURNED_DEVON_PAPERS, RustboroCity_DevonCorp_1F_EventScript_PapersReturned
+	goto_if_set FLAG_GOT_DEVON_PAPERS, RustboroCity_DevonCorp_1F_EventScript_ReceivePapers
+	goto_if_set FLAG_DEVON_PAPERS_STOLEN, RustboroCity_DevonCorp_1F_EventScript_PleaseRetrievePapers
 	goto_if_set FLAG_RETURNED_DEVON_GOODS, RustboroCity_DevonCorp_1F_EventScript_WelcomeToDevonCorp
 	goto_if_set FLAG_RECOVERED_DEVON_GOODS, RustboroCity_DevonCorp_1F_EventScript_StaffGotRobbed
 	goto_if_set FLAG_DEVON_GOODS_STOLEN, RustboroCity_DevonCorp_1F_EventScript_StaffGotRobbed
 	msgbox RustboroCity_DevonCorp_1F_Text_WelcomeToDevonCorp, MSGBOX_DEFAULT
 	release
 	end
+
+RustboroCity_DevonCorp_1F_EventScript_PleaseRetrievePapers::
+	msgbox RustboroCity_DevonCorp_1F_Text_PleaseRetrievePapers, MSGBOX_DEFAULT
+	release
+	end
+
+RustboroCity_DevonCorp_1F_EventScript_ReceivePapers::
+	msgbox RustboroCity_DevonCorp_1F_Text_YouHaveThePapers, MSGBOX_DEFAULT
+	checkitemspace ITEM_LUCKY_EGG, 1
+	goto_if_eq VAR_RESULT, FALSE, RustboroCity_DevonCorp_1F_EventScript_LuckyEggBagFull
+	setvar VAR_0x8004, ITEM_DEVON_PAPERS
+	call Common_EventScript_PlayerHandedOverTheItem
+	setflag FLAG_RETURNED_DEVON_PAPERS
+	msgbox RustboroCity_DevonCorp_1F_Text_DevonThanksTakeThis, MSGBOX_DEFAULT
+	giveitem ITEM_LUCKY_EGG
+	msgbox RustboroCity_DevonCorp_1F_Text_ExplainLuckyEgg, MSGBOX_DEFAULT
+	release
+	end
+
+RustboroCity_DevonCorp_1F_EventScript_LuckyEggBagFull::
+	msgbox RustboroCity_DevonCorp_1F_Text_LuckyEggBagFull, MSGBOX_DEFAULT
+	release
+	end
+
+RustboroCity_DevonCorp_1F_EventScript_PapersReturned::
+	msgbox RustboroCity_DevonCorp_1F_Text_PapersReturned, MSGBOX_DEFAULT
+	release
+	end
+
+RustboroCity_DevonCorp_1F_EventScript_PapersGrunt::
+	end
+
+RustboroCity_DevonCorp_1F_EventScript_TheftScene::
+	lockall
+	setvar VAR_TEMP_0, 0
+	delay 16
+	playse SE_PIN
+	applymovement LOCALID_DEVON_PAPERS_GRUNT, Common_Movement_ExclamationMark
+	waitmovement 0
+	delay 16
+	getplayerxy VAR_0x8004, VAR_0x8005
+	goto_if_eq VAR_0x8004, 6, RustboroCity_DevonCorp_1F_EventScript_GruntExitWest
+	applymovement LOCALID_DEVON_PAPERS_GRUNT, RustboroCity_DevonCorp_1F_Movement_GruntExitEast
+	waitmovement 0
+	goto RustboroCity_DevonCorp_1F_EventScript_TheftAfterGrunt
+
+RustboroCity_DevonCorp_1F_EventScript_GruntExitWest::
+	applymovement LOCALID_DEVON_PAPERS_GRUNT, RustboroCity_DevonCorp_1F_Movement_GruntExitWest
+	waitmovement 0
+RustboroCity_DevonCorp_1F_EventScript_TheftAfterGrunt::
+	playse SE_EXIT
+	removeobject LOCALID_DEVON_PAPERS_GRUNT
+	setflag FLAG_HIDE_DEVON_PAPERS_GRUNT
+	delay 16
+	playse SE_PIN
+	applymovement LOCALID_DEVON_CORP_GREETER, Common_Movement_ExclamationMark
+	waitmovement 0
+	applymovement LOCALID_DEVON_CORP_GREETER, Common_Movement_WalkInPlaceFasterDown
+	waitmovement 0
+	msgbox RustboroCity_DevonCorp_1F_Text_HaltStop, MSGBOX_DEFAULT
+	closemessage
+	getplayerxy VAR_0x8004, VAR_0x8005
+	call_if_eq VAR_0x8004, 5, RustboroCity_DevonCorp_1F_EventScript_WalkFromDoorLeft
+	call_if_eq VAR_0x8004, 6, RustboroCity_DevonCorp_1F_EventScript_WalkFromDoorRight
+	call_if_eq VAR_0x8004, 14, RustboroCity_DevonCorp_1F_EventScript_WalkFromStairs
+	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterUp
+	waitmovement 0
+	msgbox RustboroCity_DevonCorp_1F_Text_PapersStolen, MSGBOX_DEFAULT
+	setflag FLAG_DEVON_PAPERS_STOLEN
+	releaseall
+	end
+
+RustboroCity_DevonCorp_1F_EventScript_WalkFromDoorLeft::
+	applymovement LOCALID_PLAYER, RustboroCity_DevonCorp_1F_Movement_WalkFromDoorLeft
+	waitmovement 0
+	return
+
+RustboroCity_DevonCorp_1F_EventScript_WalkFromDoorRight::
+	applymovement LOCALID_PLAYER, RustboroCity_DevonCorp_1F_Movement_WalkFromDoorRight
+	waitmovement 0
+	return
+
+RustboroCity_DevonCorp_1F_EventScript_WalkFromStairs::
+	applymovement LOCALID_PLAYER, RustboroCity_DevonCorp_1F_Movement_WalkFromStairs
+	waitmovement 0
+	return
+
+RustboroCity_DevonCorp_1F_Movement_GruntExitEast:
+	walk_fast_down
+	walk_fast_left
+	walk_fast_down
+	step_end
+
+RustboroCity_DevonCorp_1F_Movement_GruntExitWest:
+	walk_fast_down
+	walk_fast_left
+	walk_fast_left
+	walk_fast_down
+	step_end
+
+RustboroCity_DevonCorp_1F_Movement_WalkFromDoorLeft:
+	walk_up
+	walk_up
+	walk_up
+	step_end
+
+RustboroCity_DevonCorp_1F_Movement_WalkFromDoorRight:
+	walk_up
+	walk_up
+	walk_up
+	walk_left
+	step_end
+
+RustboroCity_DevonCorp_1F_Movement_WalkFromStairs:
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_up
+	walk_up
+	step_end
 
 RustboroCity_DevonCorp_1F_EventScript_WelcomeToDevonCorp::
 	msgbox RustboroCity_DevonCorp_1F_Text_WelcomeToDevonCorp, MSGBOX_DEFAULT
@@ -137,3 +293,57 @@ RustboroCity_DevonCorp_1F_Text_ProductDisplay:
 	.string "“Zum Beispiel POKéBÄLLE und POKéNAVs -\n"
 	.string "alles, was dein Abenteuer braucht.”$"
 
+RustboroCity_DevonCorp_1F_Text_HaltStop:
+	.string "Halt, stopp!$"
+
+RustboroCity_DevonCorp_1F_Text_PapersStolen:
+	.string "Ein TEAM ROCKET-Rüpel hat uns wichtige
+"
+	.string "Projektunterlagen gestohlen!\p"
+	.string "Er ist zur Tür raus und in Richtung
+"
+	.string "ROSALTSTADT geflohen.\p"
+	.string "Ohne diese Unterlagen dürfen wir das
+"
+	.string "Projekt nicht fortsetzen.\p"
+	.string "Bitte, hol sie zurück! Sonst kommen wir
+"
+	.string "hier nicht weiter.$"
+
+RustboroCity_DevonCorp_1F_Text_PleaseRetrievePapers:
+	.string "Bitte bring die Projektunterlagen
+"
+	.string "zurück! Der Rüpel ist in Richtung\l"
+	.string "ROSALTSTADT geflohen.\p"
+	.string "Die Rosalhöhle dort kommt mir
+"
+	.string "verdächtig vor.$"
+
+RustboroCity_DevonCorp_1F_Text_YouHaveThePapers:
+	.string "Du hast die Unterlagen! Oh, vielen Dank!$"
+
+RustboroCity_DevonCorp_1F_Text_DevonThanksTakeThis:
+	.string "Als Dankeschön von DEVON
+"
+	.string "nimm bitte das hier.$"
+
+RustboroCity_DevonCorp_1F_Text_ExplainLuckyEgg:
+	.string "Das Glücks-Ei verdoppelt die EP des
+"
+	.string "Pokémon, das es trägt. Zusammen mit\l"
+	.string "dem EP-Teiler macht das die Reise\l"
+	.string "leichter.\p"
+	.string "Und Mr. Brack kann dich jetzt auch
+"
+	.string "wieder nach GRAPHITPORT bringen.$"
+
+RustboroCity_DevonCorp_1F_Text_LuckyEggBagFull:
+	.string "Dein Beutel ist voll…
+"
+	.string "Mach bitte erst Platz, dann gebe ich\l"
+	.string "dir die Belohnung.$"
+
+RustboroCity_DevonCorp_1F_Text_PapersReturned:
+	.string "Vielen Dank nochmal. MR. TRUMM war
+"
+	.string "sehr erleichtert.$"
