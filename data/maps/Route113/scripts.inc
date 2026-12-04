@@ -10,6 +10,7 @@ Route113_OnResume:
 Route113_OnTransition:
 	clearflag FLAG_FORCE_MIRAGE_TOWER_VISIBLE
 	call Route113_EventScript_CheckSetAshWeather
+	call Route113_EventScript_TryShowLyra
 	end
 
 Route113_EventScript_CheckSetAshWeather::
@@ -201,3 +202,87 @@ Route113_EventScript_Alina::
 	msgbox Route113_Text_AlinaPostBattle, MSGBOX_AUTOCLOSE
 	end
 
+Route113_EventScript_TryShowLyra::
+	goto_if_set FLAG_DEFEATED_ROUTE113_LYRA, Route113_EventScript_HideLyra
+	clearflag FLAG_HIDE_ROUTE113_LYRA
+	setvar VAR_ROUTE113_LYRA_STATE, 1
+	return
+
+Route113_EventScript_HideLyra::
+	setflag FLAG_HIDE_ROUTE113_LYRA
+	setvar VAR_ROUTE113_LYRA_STATE, 2
+	return
+
+Route113_EventScript_LyraTrigger::
+	lockall
+	goto Route113_EventScript_LyraScene
+	end
+
+Route113_EventScript_Lyra::
+	lock
+	faceplayer
+	goto_if_set FLAG_DEFEATED_ROUTE113_LYRA, Route113_EventScript_LyraPost
+	goto Route113_EventScript_LyraScene
+	end
+
+Route113_EventScript_LyraPost:
+	release
+	end
+
+Route113_EventScript_LyraScene::
+	applymovement LOCALID_ROUTE113_LYRA, Common_Movement_FacePlayer
+	waitmovement 0
+	applymovement LOCALID_ROUTE113_LYRA, Common_Movement_ExclamationMark
+	waitmovement 0
+	delay 16
+	playbgm MUS_ENCOUNTER_FEMALE, FALSE
+	msgbox Route113_Text_LyraIntro, MSGBOX_DEFAULT
+	setvar VAR_LAST_TALKED, LOCALID_ROUTE113_LYRA
+	trainerbattle_no_intro TRAINER_ROUTE113_LYRA, Route113_Text_LyraDefeat
+	msgbox Route113_Text_LyraAfter, MSGBOX_DEFAULT
+	closemessage
+	fadedefaultbgm
+	applymovement LOCALID_ROUTE113_LYRA, Route113_Movement_LyraLeave
+	waitmovement 0
+	removeobject LOCALID_ROUTE113_LYRA
+	setflag FLAG_HIDE_ROUTE113_LYRA
+	setflag FLAG_DEFEATED_ROUTE113_LYRA
+	setvar VAR_ROUTE113_LYRA_STATE, 2
+	releaseall
+	end
+
+Route113_Movement_LyraLeave:
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	set_invisible
+	step_end
+
+Route113_Text_LyraIntro:
+	.string "LYRA: Du bist {PLAYER},\n"
+	.string "richtig?\p"
+	.string "ETHAN hat von dir erzählt, bevor\n"
+	.string "er nach ORRE aufgebrochen ist.\p"
+	.string "Ich folge seiner Spur. Team ROCKET\n"
+	.string "hat Daten zur Herzsperre geschickt,\l"
+	.string "und ich will wissen, was das mit\l"
+	.string "HOENN zu tun hat.\p"
+	.string "Aber zuerst zeig mir, wie stark du\n"
+	.string "wirklich bist!$"
+
+Route113_Text_LyraDefeat:
+	.string "LYRA: Wow… du bist wirklich\n"
+	.string "stark!$"
+
+Route113_Text_LyraAfter:
+	.string "LYRA: Du kämpfst wie jemand, dem\n"
+	.string "ETHAN vertraut.\p"
+	.string "Ich gehe weiter nach ORRE und sehe\n"
+	.string "mir die Herzsperre selbst an.\p"
+	.string "Halt du in HOENN die Augen offen.\n"
+	.string "Bis dann!$"

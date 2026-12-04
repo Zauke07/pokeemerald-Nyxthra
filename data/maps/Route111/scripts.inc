@@ -756,3 +756,10 @@ Route111_Text_Ende::
 	.string "Speichere IMMER vor einem update\n"
 	.string "in dieser Höhle hier neben mir.\p"
 	.string "Falls sich die map ändern sollte.$"
+
+Route111_EventScript_MesslagerSign::
+	msgbox Route111_Text_MesslagerSign, MSGBOX_SIGN
+	end
+
+Route111_Text_MesslagerSign:
+	.string "Messstation - Zutritt verboten.$"

@@ -9712,6 +9712,28 @@
       "border_filepath": "data/layouts/Flashback_Route101/border.bin",
       "blockdata_filepath": "data/layouts/Flashback_Route101/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ROUTE111_MESSLAGER",
+      "name": "Route111_Messlager_Layout",
+      "width": 20,
+      "height": 20,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Mauville",
+      "border_filepath": "data/layouts/Route111_Messlager/border.bin",
+      "blockdata_filepath": "data/layouts/Route111_Messlager/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_FIERY_PATH_CHAMBER",
+      "name": "FieryPath_Chamber_Layout",
+      "width": 16,
+      "height": 16,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Lavaridge",
+      "border_filepath": "data/layouts/FieryPath_Chamber/border.bin",
+      "blockdata_filepath": "data/layouts/FieryPath_Chamber/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

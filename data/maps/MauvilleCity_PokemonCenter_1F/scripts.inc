@@ -53,3 +53,12 @@ MauvilleCity_PokemonCenter_1F_Text_RecordCornerSoundsFun::
 	.string "vielleicht kann man da ja jemanden\l"
 	.string "abziehen. Ich geh mal gucken!$"
 
+MauvilleCity_PokemonCenter_1F_EventScript_SignalHint::
+	msgbox MauvilleCity_PokemonCenter_1F_Text_SignalHint, MSGBOX_NPC
+	end
+
+MauvilleCity_PokemonCenter_1F_Text_SignalHint:
+	.string "Ich habe merkwürdige Signale aus\n"
+	.string "dem Norden empfangen.\p"
+	.string "Irgendwas bei Route 111, Richtung\n"
+	.string "Vulkan. Klang ganz kalt…$"

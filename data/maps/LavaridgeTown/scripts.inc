@@ -414,3 +414,11 @@ LavaridgeTown_Text_HerbShopSign::
 LavaridgeTown_Text_ReceivedTheEgg::
 	.string "{PLAYER} hat das EI von der alten\n"
 	.string "Schachtel übernommen!$"
+
+LavaridgeTown_EventScript_VulkanwachtSign::
+	msgbox LavaridgeTown_Text_VulkanwachtSign, MSGBOX_SIGN
+	end
+
+LavaridgeTown_Text_VulkanwachtSign:
+	.string "VULKANWACHT\n"
+	.string "Beobachtung des SCHLOTBERGS.$"

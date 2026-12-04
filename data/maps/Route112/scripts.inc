@@ -167,3 +167,11 @@ Route112_Text_PlinfaRandomizer:
 	.string "gilt deshalb hier nicht.\p"
 	.string "Die Wild-Spawns werden über deinen\n"
 	.string "Seed neu gemappt!$"
+
+Route112_EventScript_MagmaCrate::
+	msgbox Route112_Text_MagmaCrate, MSGBOX_SIGN
+	end
+
+Route112_Text_MagmaCrate:
+	.string "Eine Kiste von Team MAGMA.\n"
+	.string "Darin liegen Seile und Messgeräte.$"
