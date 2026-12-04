@@ -18675,8 +18675,16 @@ Music: Female
 Double Battle: No
 AI: Check Bad Move / Try To Faint
 
-Houndoom
+Miltank
 Level: 28
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+- Rollout
+- Stomp
+- Defense Curl
+- Milk Drink
+
+Houndoom
+Level: 29
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 - Ember
 - Bite
@@ -18684,20 +18692,12 @@ IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 - Beat Up
 
 Bayleef
-Level: 29
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Level: 30
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Razor Leaf
 - Reflect
 - Magical Leaf
 - Leech Seed
-
-Ampharos
-Level: 30
-IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
-- Thunder Punch
-- Thunder Wave
-- Electro Ball
-- Confuse Ray
 
 
 === TRAINER_CHATGPT ===
