@@ -169,8 +169,22 @@ Route112_Text_PlinfaRandomizer:
 	.string "Seed neu gemappt!$"
 
 Route112_EventScript_MagmaCrate::
-	msgbox Route112_Text_MagmaCrate, MSGBOX_SIGN
+	lockall
+	msgbox Route112_Text_MagmaCrate, MSGBOX_DEFAULT
+	releaseall
 	end
+
+Route112_EventScript_MagmaSurveyor::
+	msgbox Route112_Text_MagmaSurveyor, MSGBOX_NPC
+	end
+
+Route112_Text_MagmaSurveyor:
+	.string "Wir vermessen hier den Vulkan.\n"
+	.string "Dafür braucht Team MAGMA Ruhe!\p"
+	.string "Komisch ist nur: Im FEURIGEN PFAD\n"
+	.string "war schon jemand vor uns.\p"
+	.string "Da standen leere Käfige rum.\n"
+	.string "Das waren jedenfalls nicht wir.$"
 
 Route112_Text_MagmaCrate:
 	.string "Eine Kiste von Team MAGMA.\n"

@@ -103,8 +103,36 @@ Route111_Messlager_Movement_GruntLeave:
 	step_end
 
 Route111_Messlager_EventScript_Sender::
+	goto_if_unset FLAG_BADGE03_GET, Route111_Messlager_EventScript_SenderOff
 	msgbox Route111_Messlager_Text_Sender, MSGBOX_SIGN
 	end
+
+Route111_Messlager_EventScript_SenderOff::
+	msgbox Route111_Messlager_Text_SenderOff, MSGBOX_SIGN
+	end
+
+Route111_Messlager_EventScript_Truck::
+	lockall
+	msgbox Route111_Messlager_Text_Truck, MSGBOX_DEFAULT
+	releaseall
+	end
+
+Route111_Messlager_EventScript_Crate::
+	lockall
+	msgbox Route111_Messlager_Text_Crate, MSGBOX_DEFAULT
+	releaseall
+	end
+
+Route111_Messlager_Text_SenderOff:
+	.string "Ein Funkgerät. Es ist ausgeschaltet.$"
+
+Route111_Messlager_Text_Truck:
+	.string "Ein Lieferwagen ohne Kennzeichen.\n"
+	.string "Hinten liegen Kabel und Antennen.$"
+
+Route111_Messlager_Text_Crate:
+	.string "Eine Kiste mit einem roten “R”.\n"
+	.string "Sie ist leer.$"
 
 Route111_Messlager_Text_GruntIntro:
 	.string "RÜPEL: He, du! Das hier ist ein\n"

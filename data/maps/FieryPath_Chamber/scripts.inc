@@ -5,6 +5,12 @@ FieryPath_Chamber_EventScript_Logbook::
 	msgbox FieryPath_Chamber_Text_Logbook, MSGBOX_SIGN
 	end
 
+FieryPath_Chamber_EventScript_LogbookObj::
+	lockall
+	msgbox FieryPath_Chamber_Text_Logbook, MSGBOX_DEFAULT
+	releaseall
+	end
+
 FieryPath_Chamber_EventScript_Cage::
 	msgbox FieryPath_Chamber_Text_Cage, MSGBOX_SIGN
 	end
