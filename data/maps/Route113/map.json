@@ -550,6 +550,33 @@
       "var": "VAR_ROUTE113_LYRA_STATE",
       "var_value": "1",
       "script": "Route113_EventScript_LyraTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 85,
+      "y": 7,
+      "elevation": 0,
+      "var": "VAR_ROUTE113_LYRA_STATE",
+      "var_value": "1",
+      "script": "Route113_EventScript_LyraTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 86,
+      "y": 7,
+      "elevation": 0,
+      "var": "VAR_ROUTE113_LYRA_STATE",
+      "var_value": "1",
+      "script": "Route113_EventScript_LyraTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 87,
+      "y": 7,
+      "elevation": 0,
+      "var": "VAR_ROUTE113_LYRA_STATE",
+      "var_value": "1",
+      "script": "Route113_EventScript_LyraTrigger"
     }
   ],
   "bg_events": [
