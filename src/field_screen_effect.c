@@ -1555,6 +1555,16 @@ static void GetStairsMovementDirection(u32 metatileBehavior, s16 *speedX, s16 *s
         *speedX = -17;
         *speedY = 3;
     }
+    else if (MetatileBehavior_IsSideCaveWarpEast(metatileBehavior))
+    {
+        *speedX = 17;
+        *speedY = 0;
+    }
+    else if (MetatileBehavior_IsSideCaveWarpWest(metatileBehavior))
+    {
+        *speedX = -17;
+        *speedY = 0;
+    }
     else
     {
         *speedX = 0;
@@ -1591,7 +1601,8 @@ static void ExitStairsMovement(s16 *speedX, s16 *speedY, s16 *offsetX, s16 *offs
 
     PlayerGetDestCoords(&x, &y);
     metatileBehavior = MapGridGetMetatileBehaviorAt(x, y);
-    if (MetatileBehavior_IsDirectionalDownRightStairWarp(metatileBehavior) || MetatileBehavior_IsDirectionalUpRightStairWarp(metatileBehavior))
+    if (MetatileBehavior_IsDirectionalDownRightStairWarp(metatileBehavior) || MetatileBehavior_IsDirectionalUpRightStairWarp(metatileBehavior)
+     || MetatileBehavior_IsSideCaveWarpEast(metatileBehavior))
         direction = DIR_WEST;
     else
         direction = DIR_EAST;
@@ -1759,12 +1770,16 @@ bool32 IsDirectionalStairWarpMetatileBehavior(u16 metatileBehavior, enum Directi
             return TRUE;
         if (MetatileBehavior_IsDirectionalDownLeftStairWarp(metatileBehavior))
             return TRUE;
+        if (MetatileBehavior_IsSideCaveWarpWest(metatileBehavior))
+            return TRUE;
     }
     else if (playerDirection == DIR_EAST)
     {
         if (MetatileBehavior_IsDirectionalUpRightStairWarp(metatileBehavior))
             return TRUE;
         if (MetatileBehavior_IsDirectionalDownRightStairWarp(metatileBehavior))
+            return TRUE;
+        if (MetatileBehavior_IsSideCaveWarpEast(metatileBehavior))
             return TRUE;
     }
     return FALSE;

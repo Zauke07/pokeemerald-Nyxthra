@@ -1423,7 +1423,9 @@ bool8 MetatileBehavior_IsDirectionalStairWarp(u8 metatileBehavior)
     if (metatileBehavior == MB_UP_RIGHT_STAIR_WARP
      || metatileBehavior == MB_UP_LEFT_STAIR_WARP
      || metatileBehavior == MB_DOWN_RIGHT_STAIR_WARP
-     || metatileBehavior == MB_DOWN_LEFT_STAIR_WARP)
+     || metatileBehavior == MB_DOWN_LEFT_STAIR_WARP
+     || metatileBehavior == MB_SIDE_CAVE_WARP_EAST
+     || metatileBehavior == MB_SIDE_CAVE_WARP_WEST)
         return TRUE;
     else
         return FALSE;
@@ -1771,3 +1773,15 @@ bool8 MetatileBehavior_IsTrainerTowerMonitor(u8 metatileBehavior)
         return FALSE;
 }
 
+
+// Nyxthra: seitliche Höhleneingänge. Nutzen die Treppen-Warp-Logik,
+// aber ohne Höhenversatz (der Spieler läuft waagerecht hinein/heraus).
+bool8 MetatileBehavior_IsSideCaveWarpEast(u8 metatileBehavior)
+{
+    return metatileBehavior == MB_SIDE_CAVE_WARP_EAST;
+}
+
+bool8 MetatileBehavior_IsSideCaveWarpWest(u8 metatileBehavior)
+{
+    return metatileBehavior == MB_SIDE_CAVE_WARP_WEST;
+}

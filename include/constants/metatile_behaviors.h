@@ -243,6 +243,8 @@ enum {
     MB_DOWN_LEFT_STAIR_WARP,
     MB_ROCK_CLIMB,
     MB_LAVA,
+    MB_SIDE_CAVE_WARP_EAST,  // Nyxthra: seitlicher Höhleneingang, Spieler läuft nach Osten hinein
+    MB_SIDE_CAVE_WARP_WEST,  // Nyxthra: seitlicher Höhleneingang, Spieler läuft nach Westen hinein
     NUM_METATILE_BEHAVIORS
 };
 

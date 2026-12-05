@@ -31,8 +31,8 @@
   ],
   "warp_events": [
     {
-      "x": 8,
-      "y": 15,
+      "x": 3,
+      "y": 12,
       "elevation": 0,
       "dest_map": "MAP_FIERY_PATH",
       "dest_warp_id": "2"
