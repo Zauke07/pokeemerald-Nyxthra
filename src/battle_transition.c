@@ -1973,6 +1973,21 @@ static bool8 Galactic_SetGfx(struct Task *task)
 // B_TRANSITION_ROCKET
 //------------------------------
 
+// Nyxthra: Das rote R baut sich nach dem Einblenden Stueck fuer Stueck auf
+// (zwei "Pinselstriche": Stamm + Bogen/Bein, jedes Tile blitzt kurz weiss auf),
+// danach ein weisser Lichtblitz mit kurzem Wackeln. Grafik/Reihenfolge aus
+// /workspace/playtest/rocket/gen_r.py (src/data/rocket_reveal.h).
+#include "data/rocket_reveal.h"
+
+#define ROCKET_BG_TILE      1
+#define ROCKET_FLASH_FRAMES 3
+#define tRocketFrame data[10]
+#define tRocketIdx   data[11]
+#define tRocketIdx2  data[12]
+
+static bool8 Rocket_BuildUp(struct Task *);
+static bool8 Rocket_Flash(struct Task *);
+
 static const TransitionStateFunc sRocket_Funcs[] =
 {
     Rocket_Init,
@@ -1980,6 +1995,8 @@ static const TransitionStateFunc sRocket_Funcs[] =
     PatternWeave_Blend1,
     PatternWeave_Blend2,
     PatternWeave_FinishAppear,
+    Rocket_BuildUp,
+    Rocket_Flash,
     FramesCountdown,
     PatternWeave_CircularMask
 };
@@ -1993,7 +2010,10 @@ static bool8 Rocket_Init(struct Task *task)
 {
     u16 *tilemap, *tileset;
 
-    task->tEndDelay = 60;
+    task->tEndDelay = 36;
+    task->tRocketFrame = 0;
+    task->tRocketIdx = 0;
+    task->tRocketIdx2 = 0;
     InitPatternWeaveTransition(task);
     GetBg0TilesDst(&tilemap, &tileset);
     CpuFill16(0, tilemap, BG_SCREEN_SIZE);
@@ -2007,14 +2027,72 @@ static bool8 Rocket_Init(struct Task *task)
 static bool8 Rocket_SetGfx(struct Task *task)
 {
     u16 *tilemap, *tileset;
+    u32 i;
 
     GetBg0TilesDst(&tilemap, &tileset);
     DecompressDataWithHeaderVram(sTeamRocket_Tilemap, tilemap);
+    // Zuerst nur den dunklen Hintergrund zeigen, das R entsteht spaeter
+    for (i = 0; i < ARRAY_COUNT(sRocketReveal); i++)
+        tilemap[sRocketReveal[i][1]] = ROCKET_BG_TILE | 0xF000;
     SetSinWave((s16*)gScanlineEffectRegBuffers[0], 0, task->tSinIndex, 132, task->tAmplitude, DISPLAY_HEIGHT);
 
     task->tState++;
     return FALSE;
 }
+
+static bool8 Rocket_BuildUp(struct Task *task)
+{
+    u16 *tilemap, *tileset;
+    s32 frame = task->tRocketFrame;
+
+    GetBg0TilesDst(&tilemap, &tileset);
+    // neue Tiles blitzen weiss auf ...
+    while (task->tRocketIdx < (s32)ARRAY_COUNT(sRocketReveal) && sRocketReveal[task->tRocketIdx][0] <= frame)
+    {
+        tilemap[sRocketReveal[task->tRocketIdx][1]] = sRocketReveal[task->tRocketIdx][3] | 0xF000;
+        task->tRocketIdx++;
+    }
+    // ... und bekommen ein paar Frames spaeter ihre Farbe
+    while (task->tRocketIdx2 < task->tRocketIdx && sRocketReveal[task->tRocketIdx2][0] + ROCKET_FLASH_FRAMES <= frame)
+    {
+        tilemap[sRocketReveal[task->tRocketIdx2][1]] = sRocketReveal[task->tRocketIdx2][2] | 0xF000;
+        task->tRocketIdx2++;
+    }
+    task->tRocketFrame++;
+    if (task->tRocketIdx2 >= (s32)ARRAY_COUNT(sRocketReveal))
+    {
+        task->tRocketFrame = 0;
+        task->tState++;
+    }
+    return FALSE;
+}
+
+static bool8 Rocket_Flash(struct Task *task)
+{
+    s32 i, frame = task->tRocketFrame;
+    s16 shake;
+
+    sTransitionData->VBlank_DMA = FALSE;
+    // weisser Lichtblitz, der schnell abklingt
+    if (frame < 12)
+        BlendPalettes(1 << 15, 12 - frame, RGB_WHITE);
+    else
+        BlendPalettes(1 << 15, 0, RGB_WHITE);
+    // kurzes horizontales Wackeln
+    shake = (frame < 10) ? ((frame & 1) ? 2 : -2) * (10 - frame) / 5 : 0;
+    for (i = 0; i < DISPLAY_HEIGHT; i++)
+        gScanlineEffectRegBuffers[0][i] = shake;
+    sTransitionData->VBlank_DMA++;
+
+    task->tRocketFrame++;
+    if (task->tRocketFrame > 14)
+        task->tState++;
+    return FALSE;
+}
+
+#undef tRocketFrame
+#undef tRocketIdx
+#undef tRocketIdx2
 
 //------------------------------
 // B_TRANSITION_SHINY_ENCOUNTER

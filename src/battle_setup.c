@@ -1358,6 +1358,8 @@ enum BattleTransition GetTrainerBattleTransition(void)
         return B_TRANSITION_CHATGPT;
     
     if (trainerClass == TRAINER_CLASS_TEAM_ROCKET
+        || trainerClass == TRAINER_CLASS_TEAM_ROCKET_LEADER
+        || trainerClass == TRAINER_CLASS_TEAM_ROCKET_FRLG
         || trainerClass == TRAINER_CLASS_ROCKET_LEADER
         || trainerClass == TRAINER_CLASS_JAMES_ROCKET
         || trainerClass == TRAINER_CLASS_JESSIE_ROCKET
