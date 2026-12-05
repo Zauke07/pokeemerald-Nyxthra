@@ -1840,6 +1840,7 @@ static bool8 PatternWeave_CircularMask(struct Task *task)
     {
         SetVBlankCallback(NULL);
         DmaStop(0);
+        ClearGpuRegBits(REG_OFFSET_DISPCNT, DISPCNT_OBJWIN_ON);
         FadeScreenBlack();
         DestroyTask(FindTaskIdByFunc(task->func));
     }
@@ -1972,17 +1973,19 @@ static bool8 Galactic_SetGfx(struct Task *task)
 // Nyxthra: Das Team-Rocket-R (flaches Logo-Rot, weisser Rand, transparenter
 // Hintergrund) baut sich ueber der sichtbaren Spielwelt auf. Es gibt vier
 // Aufbau-Varianten; die aktive steht in gRocketTransitionVariant (zum Testen
-// per Debugger/Harness setzbar, Standard 0 = Version A):
-//   0 = A: Kontur wird Strich fuer Strich gezeichnet, danach fuellt sich das Rot von unten
-//   1 = B: Wisch von links nach rechts mit weisser Vorderkante
-//   2 = C: Einzelteile fliegen von aussen ein und rasten mit einem Blitz ein
-//   3 = D: waechst von der Mitte nach aussen, Blitz
-// Alle enden mit Haltephase, weissem Blitz ueber den ganzen Bildschirm und Schnitt auf Schwarz.
+// per Debugger/Harness setzbar, Standard 0 = Version C, 1..4 = A..D):
+//   1 = A: Kontur wird Strich fuer Strich gezeichnet, danach fuellt sich das Rot von unten
+//   2 = B: Wisch von links nach rechts mit weisser Vorderkante
+//   0 (Standard) = C: Einzelteile fliegen von aussen ein und rasten mit einem Blitz ein
+//   4 = D: waechst von der Mitte nach aussen, Blitz
+// Alle enden mit einem Glanz (diagonales Lichtband wie beim Pokemon-Logo im Titelbild, nur ueber dem R),
+// kurzer Haltephase, weissem Blitz ueber den ganzen Bildschirm und Schnitt auf Schwarz.
+// Glanz: logo_shine-Sprite im OBJ-Fenster, BG0 wird nur innerhalb des Fensters aufgehellt.
 // Grafik/Tabelle: graphics/battle_transitions/team_rocket.png, src/data/rocket_logo.h
 // (erzeugt mit /workspace/playtest/rocket/gen_r2.py; Form = offizielles Logo).
 #include "data/rocket_logo.h"
 
-EWRAM_DATA u8 gRocketTransitionVariant = 0;
+EWRAM_DATA u8 gRocketTransitionVariant = 0; // 0 = Standard (C), 1..4 = A..D
 
 #define ROCKET_PAL_RED   15
 #define ROCKET_PAL_WHITE 14
@@ -1995,12 +1998,42 @@ EWRAM_DATA u8 gRocketTransitionVariant = 0;
 #define ROCKET_C_STAGGER 19
 #define ROCKET_D_FRAMES 30
 #define ROCKET_FLASH_TILE_FRAMES 4
-#define ROCKET_HOLD_FRAMES 14
+#define ROCKET_HOLD_FRAMES 6
 #define ROCKET_END_FLASH_FRAMES 10
+#define ROCKET_SHINE_TAG 0x45E8
+#define ROCKET_SHINE_SPEED 7
+#define ROCKET_SHINE_START_X (-10)
+#define ROCKET_SHINE_END_X 212
+#define ROCKET_SHINE_BLDY 14
 
 #define tRkVariant data[1]
 #define tRkFrame   data[2]
 #define tRkHold    data[3]
+#define tRkShineA  data[4]
+#define tRkShineB  data[5]
+
+static const u32 sRocketShine_Gfx[] = INCGFX_U32("graphics/title_screen/logo_shine.png", ".4bpp.smol");
+static const struct CompressedSpriteSheet sRocketShine_Sheet = { .data = sRocketShine_Gfx, .size = 0x800, .tag = ROCKET_SHINE_TAG };
+static const struct OamData sRocketShine_Oam =
+{
+    .y = DISPLAY_HEIGHT,
+    .affineMode = ST_OAM_AFFINE_OFF,
+    .objMode = ST_OAM_OBJ_WINDOW,
+    .bpp = ST_OAM_4BPP,
+    .shape = SPRITE_SHAPE(64x64),
+    .size = SPRITE_SIZE(64x64),
+    .priority = 0,
+};
+static const struct SpriteTemplate sRocketShine_Template =
+{
+    .tileTag = ROCKET_SHINE_TAG,
+    .paletteTag = TAG_NONE,
+    .oam = &sRocketShine_Oam,
+    .anims = gDummySpriteAnimTable,
+    .images = NULL,
+    .affineAnims = gDummySpriteAffineAnimTable,
+    .callback = SpriteCallbackDummy,
+};
 
 static const u16 sRocketPalWhite[16] = { 0, RGB_WHITE, RGB_WHITE };
 static const s8 sRocketDirX[8] = { -1, 1, 0, 0, -1, 1, -1, 1 };
@@ -2008,6 +2041,7 @@ static const s8 sRocketDirY[8] = { 0, 0, -1, 1, -1, -1, 1, 1 };
 
 static bool8 Rocket_Init(struct Task *);
 static bool8 Rocket_Animate(struct Task *);
+static bool8 Rocket_Shine(struct Task *);
 static bool8 Rocket_Hold(struct Task *);
 static bool8 Rocket_EndFlash(struct Task *);
 
@@ -2015,6 +2049,7 @@ static const TransitionStateFunc sRocket_Funcs[] =
 {
     Rocket_Init,
     Rocket_Animate,
+    Rocket_Shine,
     Rocket_Hold,
     Rocket_EndFlash
 };
@@ -2045,7 +2080,10 @@ static bool8 Rocket_Init(struct Task *task)
     LoadPalette(sTeamRocket_Palette, BG_PLTT_ID(ROCKET_PAL_RED), PLTT_SIZE_4BPP);
     LoadPalette(sRocketPalWhite, BG_PLTT_ID(ROCKET_PAL_WHITE), PLTT_SIZE_4BPP);
 
-    task->tRkVariant = gRocketTransitionVariant & 3;
+    LoadCompressedSpriteSheet(&sRocketShine_Sheet);
+    task->tRkShineA = SPRITE_NONE;
+    task->tRkShineB = SPRITE_NONE;
+    task->tRkVariant = gRocketTransitionVariant == 0 ? 2 : ((gRocketTransitionVariant - 1) & 3);
     task->tRkFrame = 0;
     task->tRkHold = 0;
     task->tState++;
@@ -2164,6 +2202,45 @@ static bool8 Rocket_Animate(struct Task *task)
     return FALSE;
 }
 
+// Glanz: diagonales Lichtband (logo_shine, wie beim Pokemon-Logo im Titelbild) laeuft ueber das R.
+// Das Sprite liegt im OBJ-Fenster; nur dort wird BG0 (= das R) aufgehellt. 2 Sprites uebereinander,
+// weil das R 120 Pixel hoch ist und das Band 64 Pixel.
+static bool8 Rocket_Shine(struct Task *task)
+{
+    s32 x = ROCKET_SHINE_START_X + task->tRkHold * ROCKET_SHINE_SPEED;
+
+    if (task->tRkHold == 0)
+    {
+        ClearGpuRegBits(REG_OFFSET_DISPCNT, DISPCNT_WIN0_ON);
+        SetGpuRegBits(REG_OFFSET_DISPCNT, DISPCNT_OBJWIN_ON | DISPCNT_OBJ_ON);
+        sTransitionData->WINOUT = WINOUT_WIN01_BG_ALL | WINOUT_WIN01_OBJ | WINOUT_WINOBJ_ALL;
+        sTransitionData->BLDCNT = BLDCNT_TGT1_BG0 | BLDCNT_EFFECT_LIGHTEN;
+        SetGpuReg(REG_OFFSET_BLDY, ROCKET_SHINE_BLDY);
+        task->tRkShineA = CreateSprite(&sRocketShine_Template, x + 32, 12 + 32, 0);
+        task->tRkShineB = CreateSprite(&sRocketShine_Template, x - 31 + 32, 76 + 32, 0);
+    }
+    if (task->tRkShineA != SPRITE_NONE)
+    {
+        gSprites[task->tRkShineA].x = x + 32;
+        gSprites[task->tRkShineB].x = x - 31 + 32;
+    }
+    task->tRkHold++;
+    if (x > ROCKET_SHINE_END_X)
+    {
+        if (task->tRkShineA != SPRITE_NONE)
+        {
+            DestroySprite(&gSprites[task->tRkShineA]);
+            DestroySprite(&gSprites[task->tRkShineB]);
+        }
+        FreeSpriteTilesByTag(ROCKET_SHINE_TAG);
+        SetGpuReg(REG_OFFSET_BLDY, 0);
+        sTransitionData->BLDCNT = 0;
+        task->tRkHold = 0;
+        task->tState++;
+    }
+    return FALSE;
+}
+
 static bool8 Rocket_Hold(struct Task *task)
 {
     if (++task->tRkHold >= ROCKET_HOLD_FRAMES)
@@ -2192,6 +2269,8 @@ static bool8 Rocket_EndFlash(struct Task *task)
 #undef tRkVariant
 #undef tRkFrame
 #undef tRkHold
+#undef tRkShineA
+#undef tRkShineB
 
 //------------------------------
 // B_TRANSITION_SHINY_ENCOUNTER
