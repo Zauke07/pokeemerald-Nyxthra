@@ -300,8 +300,6 @@ void Task_LogoBattleTransition(u8 taskId);
 void Task_LogoBattleTransition_Wait(u8 taskId);
 static bool8 Galactic_Init(struct Task *);
 static bool8 Galactic_SetGfx(struct Task *);
-static bool8 Rocket_Init(struct Task *);
-static bool8 Rocket_SetGfx(struct Task *);
 
 static void SpriteCB_ShinyTransitionSparkle(struct Sprite *sprite);
 static void Task_ShinyEncounter(u8 taskId);
@@ -361,7 +359,6 @@ const u32 sTeamGalactic_Tileset[] = INCBIN_U32("graphics/battle_transitions/team
 const u32 sTeamGalactic_Tilemap[] = INCBIN_U32("graphics/battle_transitions/team_galactic.bin.smolTM");
 const u16 sTeamGalactic_Palette[] = INCBIN_U16("graphics/battle_transitions/team_galactic.gbapal");
 static const u32 sTeamRocket_Tileset[] = INCBIN_U32("graphics/battle_transitions/team_rocket.4bpp.smol");
-static const u32 sTeamRocket_Tilemap[] = INCBIN_U32("graphics/battle_transitions/team_rocket.bin.smolTM");
 static const u16 sTeamRocket_Palette[] = INCBIN_U16("graphics/battle_transitions/team_rocket.gbapal");
 const u32 sShinyEncounter_Tileset[] = INCBIN_U32("graphics/battle_transitions/shiny_encounter.4bpp.smol");
 const u32 sShinyEncounter_Tilemap[] = INCBIN_U32("graphics/battle_transitions/shiny_encounter.bin.smolTM");
@@ -1972,33 +1969,54 @@ static bool8 Galactic_SetGfx(struct Task *task)
 //------------------------------
 // B_TRANSITION_ROCKET
 //------------------------------
+// Nyxthra: Das Team-Rocket-R (flaches Logo-Rot, weisser Rand, transparenter
+// Hintergrund) baut sich ueber der sichtbaren Spielwelt auf. Es gibt vier
+// Aufbau-Varianten; die aktive steht in gRocketTransitionVariant (zum Testen
+// per Debugger/Harness setzbar, Standard 0 = Version A):
+//   0 = A: Kontur wird Strich fuer Strich gezeichnet, danach fuellt sich das Rot von unten
+//   1 = B: Wisch von links nach rechts mit weisser Vorderkante
+//   2 = C: Einzelteile fliegen von aussen ein und rasten mit einem Blitz ein
+//   3 = D: waechst von der Mitte nach aussen, Blitz
+// Alle enden mit Haltephase, weissem Blitz ueber den ganzen Bildschirm und Schnitt auf Schwarz.
+// Grafik/Tabelle: graphics/battle_transitions/team_rocket.png, src/data/rocket_logo.h
+// (erzeugt mit /workspace/playtest/rocket/gen_r2.py; Form = offizielles Logo).
+#include "data/rocket_logo.h"
 
-// Nyxthra: Das rote R baut sich nach dem Einblenden Stueck fuer Stueck auf
-// (zwei "Pinselstriche": Stamm + Bogen/Bein, jedes Tile blitzt kurz weiss auf),
-// danach ein weisser Lichtblitz mit kurzem Wackeln. Grafik/Reihenfolge aus
-// /workspace/playtest/rocket/gen_r.py (src/data/rocket_reveal.h).
-#include "data/rocket_reveal.h"
+EWRAM_DATA u8 gRocketTransitionVariant = 0;
 
-#define ROCKET_BG_TILE      1
-#define ROCKET_FLASH_FRAMES 3
-#define tRocketFrame data[10]
-#define tRocketIdx   data[11]
-#define tRocketIdx2  data[12]
+#define ROCKET_PAL_RED   15
+#define ROCKET_PAL_WHITE 14
+#define ROCKET_TILE_COUNT ARRAY_COUNT(sRocketLogoTiles)
 
-static bool8 Rocket_BuildUp(struct Task *);
-static bool8 Rocket_Flash(struct Task *);
+#define ROCKET_A_TRACE_FRAMES 40
+#define ROCKET_A_FILL_ROW_STEP 2
+#define ROCKET_B_FRAMES 38
+#define ROCKET_C_FLIGHT 18
+#define ROCKET_C_STAGGER 19
+#define ROCKET_D_FRAMES 30
+#define ROCKET_FLASH_TILE_FRAMES 4
+#define ROCKET_HOLD_FRAMES 14
+#define ROCKET_END_FLASH_FRAMES 10
+
+#define tRkVariant data[1]
+#define tRkFrame   data[2]
+#define tRkHold    data[3]
+
+static const u16 sRocketPalWhite[16] = { 0, RGB_WHITE, RGB_WHITE };
+static const s8 sRocketDirX[8] = { -1, 1, 0, 0, -1, 1, -1, 1 };
+static const s8 sRocketDirY[8] = { 0, 0, -1, 1, -1, -1, 1, 1 };
+
+static bool8 Rocket_Init(struct Task *);
+static bool8 Rocket_Animate(struct Task *);
+static bool8 Rocket_Hold(struct Task *);
+static bool8 Rocket_EndFlash(struct Task *);
 
 static const TransitionStateFunc sRocket_Funcs[] =
 {
     Rocket_Init,
-    Rocket_SetGfx,
-    PatternWeave_Blend1,
-    PatternWeave_Blend2,
-    PatternWeave_FinishAppear,
-    Rocket_BuildUp,
-    Rocket_Flash,
-    FramesCountdown,
-    PatternWeave_CircularMask
+    Rocket_Animate,
+    Rocket_Hold,
+    Rocket_EndFlash
 };
 
 static void Task_Rocket(u8 taskId)
@@ -2009,90 +2027,171 @@ static void Task_Rocket(u8 taskId)
 static bool8 Rocket_Init(struct Task *task)
 {
     u16 *tilemap, *tileset;
+    s32 i;
 
-    task->tEndDelay = 36;
-    task->tRocketFrame = 0;
-    task->tRocketIdx = 0;
-    task->tRocketIdx2 = 0;
     InitPatternWeaveTransition(task);
+    sTransitionData->BLDCNT = 0; // kein Ueberblenden: R bleibt flaches, deckendes Rot
+    sTransitionData->BLDALPHA = 0;
+    for (i = 0; i < DISPLAY_HEIGHT; i++)
+    {
+        gScanlineEffectRegBuffers[0][i] = 0;
+        gScanlineEffectRegBuffers[1][i] = 0;
+    }
+    sTransitionData->VBlank_DMA = TRUE;
+
     GetBg0TilesDst(&tilemap, &tileset);
     CpuFill16(0, tilemap, BG_SCREEN_SIZE);
     DecompressDataWithHeaderVram(sTeamRocket_Tileset, tileset);
-    LoadPalette(sTeamRocket_Palette, BG_PLTT_ID(15), sizeof(sTeamRocket_Palette));
+    LoadPalette(sTeamRocket_Palette, BG_PLTT_ID(ROCKET_PAL_RED), PLTT_SIZE_4BPP);
+    LoadPalette(sRocketPalWhite, BG_PLTT_ID(ROCKET_PAL_WHITE), PLTT_SIZE_4BPP);
 
+    task->tRkVariant = gRocketTransitionVariant & 3;
+    task->tRkFrame = 0;
+    task->tRkHold = 0;
     task->tState++;
     return FALSE;
 }
 
-static bool8 Rocket_SetGfx(struct Task *task)
+static u16 Rocket_RedEntry(u32 tile)
+{
+    return tile | (ROCKET_PAL_RED << 12);
+}
+
+static u16 Rocket_WhiteEntry(u32 tile)
+{
+    return tile | (ROCKET_PAL_WHITE << 12);
+}
+
+// Liefert die Gesamtdauer der Variante in Frames.
+static s32 Rocket_Duration(s32 variant)
+{
+    switch (variant)
+    {
+    default:
+    case 0:
+        return ROCKET_A_TRACE_FRAMES + ROCKET_LOGO_H * ROCKET_A_FILL_ROW_STEP + ROCKET_FLASH_TILE_FRAMES;
+    case 1:
+        return ROCKET_B_FRAMES + ROCKET_FLASH_TILE_FRAMES + 2;
+    case 2:
+        return ROCKET_C_STAGGER + ROCKET_C_FLIGHT + 2 * ROCKET_FLASH_TILE_FRAMES;
+    case 3:
+        return ROCKET_D_FRAMES + ROCKET_FLASH_TILE_FRAMES + 2;
+    }
+}
+
+static void Rocket_Draw(s32 variant, s32 f)
 {
     u16 *tilemap, *tileset;
     u32 i;
 
     GetBg0TilesDst(&tilemap, &tileset);
-    DecompressDataWithHeaderVram(sTeamRocket_Tilemap, tilemap);
-    // Zuerst nur den dunklen Hintergrund zeigen, das R entsteht spaeter
-    for (i = 0; i < ARRAY_COUNT(sRocketReveal); i++)
-        tilemap[sRocketReveal[i][1]] = ROCKET_BG_TILE | 0xF000;
-    SetSinWave((s16*)gScanlineEffectRegBuffers[0], 0, task->tSinIndex, 132, task->tAmplitude, DISPLAY_HEIGHT);
+    CpuFill16(0, tilemap, BG_SCREEN_SIZE);
+    for (i = 0; i < ROCKET_TILE_COUNT; i++)
+    {
+        const u8 *t = sRocketLogoTiles[i];
+        s32 col = t[0], row = t[1], x, y;
+        s32 dx = 0, dy = 0;
+        u16 entry = 0;
 
-    task->tState++;
-    return FALSE;
+        switch (variant)
+        {
+        default:
+        case 0: // A: Kontur zeichnen, dann von unten fuellen
+        {
+            s32 fillStart = ROCKET_A_TRACE_FRAMES + (ROCKET_LOGO_H - 1 - row) * ROCKET_A_FILL_ROW_STEP;
+            if (f >= fillStart)
+                entry = (f < fillStart + ROCKET_FLASH_TILE_FRAMES) ? Rocket_WhiteEntry(t[2]) : Rocket_RedEntry(t[2]);
+            else if (t[3] != 0 && f >= t[4] * ROCKET_A_TRACE_FRAMES / 255)
+                entry = Rocket_RedEntry(t[3]);
+            break;
+        }
+        case 1: // B: Wisch von links
+        {
+            s32 start = col * ROCKET_B_FRAMES / ROCKET_LOGO_W;
+            if (f >= start)
+                entry = (f < start + ROCKET_FLASH_TILE_FRAMES) ? Rocket_WhiteEntry(t[2]) : Rocket_RedEntry(t[2]);
+            break;
+        }
+        case 2: // C: Teile fliegen ein
+        {
+            s32 start = (col * 5 + row * 11) % ROCKET_C_STAGGER;
+            s32 k = f - start;
+            s32 dir = (col * 37 + row * 91) & 7;
+            s32 left = ROCKET_C_FLIGHT - k;
+            bool8 landedAll = f >= ROCKET_C_STAGGER + ROCKET_C_FLIGHT - 1;
+            if (k < 0)
+                break;
+            if (left > 0)
+            {
+                dx = sRocketDirX[dir] * 26 * left * left / (ROCKET_C_FLIGHT * ROCKET_C_FLIGHT);
+                dy = sRocketDirY[dir] * 20 * left * left / (ROCKET_C_FLIGHT * ROCKET_C_FLIGHT);
+                if (sRocketDirX[dir] == 0 && sRocketDirY[dir] == 0)
+                    dx = 0;
+            }
+            if (landedAll && f < ROCKET_C_STAGGER + ROCKET_C_FLIGHT - 1 + ROCKET_FLASH_TILE_FRAMES)
+                entry = Rocket_WhiteEntry(t[2]);
+            else
+                entry = Rocket_RedEntry(t[2]);
+            break;
+        }
+        case 3: // D: waechst aus der Mitte
+        {
+            s32 start = t[5] * ROCKET_D_FRAMES / 255;
+            if (f >= start)
+                entry = (f < start + ROCKET_FLASH_TILE_FRAMES) ? Rocket_WhiteEntry(t[2]) : Rocket_RedEntry(t[2]);
+            break;
+        }
+        }
+        if (entry == 0)
+            continue;
+        x = ROCKET_LOGO_X + col + dx;
+        y = ROCKET_LOGO_Y + row + dy;
+        if (x < 0 || x > 31 || y < 0 || y > 31)
+            continue;
+        tilemap[y * 32 + x] = entry;
+    }
 }
 
-static bool8 Rocket_BuildUp(struct Task *task)
+static bool8 Rocket_Animate(struct Task *task)
 {
-    u16 *tilemap, *tileset;
-    s32 frame = task->tRocketFrame;
-
-    GetBg0TilesDst(&tilemap, &tileset);
-    // neue Tiles blitzen weiss auf ...
-    while (task->tRocketIdx < (s32)ARRAY_COUNT(sRocketReveal) && sRocketReveal[task->tRocketIdx][0] <= frame)
+    Rocket_Draw(task->tRkVariant, task->tRkFrame);
+    task->tRkFrame++;
+    if (task->tRkFrame >= Rocket_Duration(task->tRkVariant))
     {
-        tilemap[sRocketReveal[task->tRocketIdx][1]] = sRocketReveal[task->tRocketIdx][3] | 0xF000;
-        task->tRocketIdx++;
-    }
-    // ... und bekommen ein paar Frames spaeter ihre Farbe
-    while (task->tRocketIdx2 < task->tRocketIdx && sRocketReveal[task->tRocketIdx2][0] + ROCKET_FLASH_FRAMES <= frame)
-    {
-        tilemap[sRocketReveal[task->tRocketIdx2][1]] = sRocketReveal[task->tRocketIdx2][2] | 0xF000;
-        task->tRocketIdx2++;
-    }
-    task->tRocketFrame++;
-    if (task->tRocketIdx2 >= (s32)ARRAY_COUNT(sRocketReveal))
-    {
-        task->tRocketFrame = 0;
+        Rocket_Draw(task->tRkVariant, Rocket_Duration(task->tRkVariant) + 1);
         task->tState++;
     }
     return FALSE;
 }
 
-static bool8 Rocket_Flash(struct Task *task)
+static bool8 Rocket_Hold(struct Task *task)
 {
-    s32 i, frame = task->tRocketFrame;
-    s16 shake;
-
-    sTransitionData->VBlank_DMA = FALSE;
-    // weisser Lichtblitz, der schnell abklingt
-    if (frame < 12)
-        BlendPalettes(1 << 15, 12 - frame, RGB_WHITE);
-    else
-        BlendPalettes(1 << 15, 0, RGB_WHITE);
-    // kurzes horizontales Wackeln
-    shake = (frame < 10) ? ((frame & 1) ? 2 : -2) * (10 - frame) / 5 : 0;
-    for (i = 0; i < DISPLAY_HEIGHT; i++)
-        gScanlineEffectRegBuffers[0][i] = shake;
-    sTransitionData->VBlank_DMA++;
-
-    task->tRocketFrame++;
-    if (task->tRocketFrame > 14)
+    if (++task->tRkHold >= ROCKET_HOLD_FRAMES)
+    {
+        task->tRkHold = 0;
         task->tState++;
+    }
     return FALSE;
 }
 
-#undef tRocketFrame
-#undef tRocketIdx
-#undef tRocketIdx2
+// Weisser Blitz ueber den ganzen Bildschirm, dann Schnitt auf Schwarz und Kampfstart.
+static bool8 Rocket_EndFlash(struct Task *task)
+{
+    task->tRkHold++;
+    BlendPalettes(PALETTES_ALL, min(16, task->tRkHold * 16 / ROCKET_END_FLASH_FRAMES), RGB_WHITE);
+    if (task->tRkHold > ROCKET_END_FLASH_FRAMES + 2)
+    {
+        SetVBlankCallback(NULL);
+        DmaStop(0);
+        FadeScreenBlack();
+        DestroyTask(FindTaskIdByFunc(task->func));
+    }
+    return FALSE;
+}
+
+#undef tRkVariant
+#undef tRkFrame
+#undef tRkHold
 
 //------------------------------
 // B_TRANSITION_SHINY_ENCOUNTER
