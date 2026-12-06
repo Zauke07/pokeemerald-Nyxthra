@@ -88,7 +88,7 @@
 #define FLAG_HIDE_GRANITE_CAVE_METAGROSS    0x44 // Schillerndes Metagross in GraniteCave_B6F ausblenden (bis 6. Orden erhalten bzw. nach dem Fang)
 #define FLAG_UNUSED_0x045    0x45 // Unused Flag
 #define FLAG_UNUSED_0x046    0x46 // Unused Flag
-#define FLAG_UNUSED_0x047    0x47 // Unused Flag
+#define FLAG_ROUTE111_GRABUNG_ITEM    0x47 // Nyxthra: Fund von der Grabung (Route 111 Süd) erhalten
 #define FLAG_UNUSED_0x048    0x48 // Unused Flag
 #define FLAG_UNUSED_0x049    0x49 // Unused Flag
 #define FLAG_UNUSED_0x04A    0x4A // Unused Flag

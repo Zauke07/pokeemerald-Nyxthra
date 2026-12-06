@@ -657,6 +657,20 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Route111_EventScript_BillTrainerHillNotice",
       "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_ROUTE111_GRABUNG_HIKER",
+      "graphics_id": "OBJ_EVENT_GFX_HIKER",
+      "x": 5,
+      "y": 131,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Route111_EventScript_GrabungHiker",
+      "flag": "0"
     }
   ],
   "warp_events": [
@@ -1162,6 +1176,14 @@
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Route111_EventScript_MesslagerSign"
+    },
+    {
+      "type": "sign",
+      "x": 7,
+      "y": 129,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "Route111_EventScript_GrabungSign"
     }
   ],
   "region": "REGION_HOENN"

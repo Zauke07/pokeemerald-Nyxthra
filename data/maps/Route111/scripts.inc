@@ -763,3 +763,43 @@ Route111_EventScript_MesslagerSign::
 
 Route111_Text_MesslagerSign:
 	.string "Messstation - Zutritt verboten.$"
+
+@ Nyxthra: Grabung am alten Bachbett (Route 111 Süd)
+Route111_EventScript_GrabungSign::
+	msgbox Route111_Text_GrabungSign, MSGBOX_SIGN
+	end
+
+Route111_EventScript_GrabungHiker::
+	lock
+	faceplayer
+	goto_if_set FLAG_ROUTE111_GRABUNG_ITEM, Route111_EventScript_GrabungHikerAfter
+	msgbox Route111_Text_GrabungHikerIntro, MSGBOX_DEFAULT
+	giveitem ITEM_HARD_STONE
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	setflag FLAG_ROUTE111_GRABUNG_ITEM
+	msgbox Route111_Text_GrabungHikerAfter, MSGBOX_DEFAULT
+	release
+	end
+
+Route111_EventScript_GrabungHikerAfter::
+	msgbox Route111_Text_GrabungHikerAfter, MSGBOX_DEFAULT
+	release
+	end
+
+Route111_Text_GrabungSign:
+	.string "GRABUNG AM ALTEN BACHBETT\n"
+	.string "Bitte keine Funde mitnehmen!$"
+
+Route111_Text_GrabungHikerIntro:
+	.string "Früher floss hier ein Bach aus dem\n"
+	.string "Teich nach Süden.\p"
+	.string "Jetzt ist er ausgetrocknet, und wir\n"
+	.string "graben im alten Bachbett.\p"
+	.string "Ständig finden wir Granitsteine.\n"
+	.string "Hier, nimm einen mit!$"
+
+Route111_Text_GrabungHikerAfter:
+	.string "Das Bachbett ist ein guter\n"
+	.string "Schleichweg nach MALVENFROH.\p"
+	.string "Nur pass auf, dass du nicht in\n"
+	.string "meine Grube fällst!$"
