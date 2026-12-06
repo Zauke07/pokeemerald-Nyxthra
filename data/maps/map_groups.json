@@ -143,7 +143,8 @@
     "Route111_01",
     "Route111_02",
     "PansionRoute117",
-    "Route113Secret"
+    "Route113Secret",
+    "Wolkenpfad"
   ],
   "gMapGroup_IndoorLittleroot": [
     "LittlerootTown_BrendansHouse_1F",
@@ -362,7 +363,8 @@
     "Route111_OldLadysRestStop",
     "Speicherort",
     "Baustelle",
-    "Route111_Messlager"
+    "Route111_Messlager",
+    "Tiefenstollen"
   ],
   "gMapGroup_IndoorRoute112": [
     "Route112_CableCarStation",

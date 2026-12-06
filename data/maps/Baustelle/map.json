@@ -13,7 +13,36 @@
   "show_map_name": true,
   "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
   "connections": null,
-  "object_events": [],
+  "object_events": [
+    {
+      "local_id": "LOCALID_BAUSTELLE_ARBEITER_LEITER",
+      "graphics_id": "OBJ_EVENT_GFX_DP_WORKER",
+      "x": 6,
+      "y": 3,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Baustelle_EventScript_ArbeiterLeiter",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_BAUSTELLE_ARBEITER_LOCH",
+      "graphics_id": "OBJ_EVENT_GFX_DP_WORKER",
+      "x": 14,
+      "y": 6,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Baustelle_EventScript_ArbeiterLoch",
+      "flag": "0"
+    }
+  ],
   "warp_events": [
     {
       "x": 9,
@@ -21,6 +50,20 @@
       "elevation": 0,
       "dest_map": "MAP_ROUTE111",
       "dest_warp_id": "5"
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "elevation": 0,
+      "dest_map": "MAP_WOLKENPFAD",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 15,
+      "y": 4,
+      "elevation": 0,
+      "dest_map": "MAP_TIEFENSTOLLEN",
+      "dest_warp_id": "0"
     }
   ],
   "coord_events": [

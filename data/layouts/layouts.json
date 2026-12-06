@@ -9734,6 +9734,28 @@
       "border_filepath": "data/layouts/FieryPath_Chamber/border.bin",
       "blockdata_filepath": "data/layouts/FieryPath_Chamber/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_WOLKENPFAD",
+      "name": "Wolkenpfad_Layout",
+      "width": 36,
+      "height": 50,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Wolkenpfad",
+      "border_filepath": "data/layouts/Wolkenpfad/border.bin",
+      "blockdata_filepath": "data/layouts/Wolkenpfad/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_TIEFENSTOLLEN",
+      "name": "Tiefenstollen_Layout",
+      "width": 90,
+      "height": 18,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Cave",
+      "border_filepath": "data/layouts/Tiefenstollen/border.bin",
+      "blockdata_filepath": "data/layouts/Tiefenstollen/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

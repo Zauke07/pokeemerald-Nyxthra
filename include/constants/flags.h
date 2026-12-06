@@ -89,10 +89,10 @@
 #define FLAG_HIDE_ROUTE111_WARREN    0x45 // Nyxthra: Warren am Wüstenrand (Route 111) ausblenden
 #define FLAG_DEFEATED_ROUTE111_WARREN    0x46 // Nyxthra: Pflichtkampf gegen Warren auf Route 111 erledigt
 #define FLAG_ROUTE111_GRABUNG_ITEM    0x47 // Nyxthra: Fund von der Grabung (Route 111 Süd) erhalten
-#define FLAG_UNUSED_0x048    0x48 // Unused Flag
-#define FLAG_UNUSED_0x049    0x49 // Unused Flag
-#define FLAG_UNUSED_0x04A    0x4A // Unused Flag
-#define FLAG_UNUSED_0x04B    0x4B // Unused Flag
+#define FLAG_ITEM_WOLKENPFAD_EWIGES_EIS    0x48 // Nyxthra: Item-Ball Ewiges Eis auf dem Wolkenpfad
+#define FLAG_ITEM_WOLKENPFAD_STERNENSTUECK    0x49 // Nyxthra: Item-Ball Sternenstück auf dem Wolkenpfad-Gipfel
+#define FLAG_ITEM_TIEFENSTOLLEN_TOP_GENESUNG    0x4A // Nyxthra: Item-Ball Top-Genesung im Tiefenstollen
+#define FLAG_ITEM_TIEFENSTOLLEN_HYPERBALL    0x4B // Nyxthra: Item-Ball Hyperball im Tiefenstollen
 #define FLAG_UNUSED_0x04C    0x4C // Unused Flag
 #define FLAG_UNUSED_0x04D    0x4D // Unused Flag
 #define FLAG_ORAS_DOWSING    0x4E // ORAS Dowsing Machine aktivieren

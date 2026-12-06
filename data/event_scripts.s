@@ -1873,6 +1873,10 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 
 	.include "data/maps/MysteryHoeleL_F1/scripts.inc"
 
+	.include "data/maps/Wolkenpfad/scripts.inc"
+
+	.include "data/maps/Tiefenstollen/scripts.inc"
+
 	.include "data/maps/MysteryhoeleL/scripts.inc"
 
 	.include "data/maps/ScorchedSlabUnderwater/scripts.inc"

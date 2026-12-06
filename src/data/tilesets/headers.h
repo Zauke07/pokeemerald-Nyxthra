@@ -1610,3 +1610,14 @@ const struct Tileset gTileset_HallOfFame =
 };
 
 #endif // IS_FRLG
+
+const struct Tileset gTileset_Wolkenpfad =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_Wolkenpfad,
+    .palettes = gTilesetPalettes_Wolkenpfad,
+    .metatiles = gMetatiles_Wolkenpfad,
+    .metatileAttributes = gMetatileAttributes_Wolkenpfad,
+    .callback = NULL,
+};
