@@ -144,7 +144,10 @@
     "Route111_02",
     "PansionRoute117",
     "Route113Secret",
-    "Wolkenpfad"
+    "Wolkenpfad",
+    "Firnpfad",
+    "Wissenssee",
+    "Firnstadt"
   ],
   "gMapGroup_IndoorLittleroot": [
     "LittlerootTown_BrendansHouse_1F",
@@ -183,7 +186,8 @@
     "LavaridgeTown_Mart",
     "LavaridgeTown_PokemonCenter_1F",
     "LavaridgeTown_PokemonCenter_2F",
-    "LavaridgeTown_Vulkanwacht"
+    "LavaridgeTown_Vulkanwacht",
+    "Firnstadt_PokemonCenter_1F"
   ],
   "gMapGroup_IndoorFallarbor": [
     "FallarborTown_Mart",

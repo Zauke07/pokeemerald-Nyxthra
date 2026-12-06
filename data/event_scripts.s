@@ -1876,6 +1876,10 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/maps/Wolkenpfad/scripts.inc"
 
 	.include "data/maps/Tiefenstollen/scripts.inc"
+	.include "data/maps/Firnpfad/scripts.inc"
+	.include "data/maps/Wissenssee/scripts.inc"
+	.include "data/maps/Firnstadt/scripts.inc"
+	.include "data/maps/Firnstadt_PokemonCenter_1F/scripts.inc"
 
 	.include "data/maps/MysteryhoeleL/scripts.inc"
 

@@ -76,6 +76,13 @@
       "elevation": 0,
       "dest_map": "MAP_BAUSTELLE",
       "dest_warp_id": "1"
+    },
+    {
+      "x": 16,
+      "y": 10,
+      "elevation": 0,
+      "dest_map": "MAP_FIRNPFAD",
+      "dest_warp_id": "0"
     }
   ],
   "coord_events": [],

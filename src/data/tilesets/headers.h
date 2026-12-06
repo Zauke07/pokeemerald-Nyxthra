@@ -1611,6 +1611,17 @@ const struct Tileset gTileset_HallOfFame =
 
 #endif // IS_FRLG
 
+const struct Tileset gTileset_Schnee =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_Schnee,
+    .palettes = gTilesetPalettes_Schnee,
+    .metatiles = gMetatiles_Schnee,
+    .metatileAttributes = gMetatileAttributes_Schnee,
+    .callback = NULL,
+};
+
 const struct Tileset gTileset_Wolkenpfad =
 {
     .isCompressed = TRUE,

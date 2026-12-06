@@ -74729,3 +74729,178 @@ IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
 - Snarl
 - Assurance
 - Nasty Plot
+
+=== TRAINER_NYX_SCHNEE_1 ===
+Name: Lara
+Class: Cooltrainer
+Pic: DP Skier F
+Gender: Female
+Music: Cool
+Double Battle: No
+AI: Check Bad Move / Try To Faint
+
+Froslass
+Level: 49
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Ice Beam
+- Shadow Ball
+- Confuse Ray
+- Ice Shard
+
+Vanilluxe
+Level: 49
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Freeze-Dry
+- Flash Cannon
+- Acid Armor
+- Ice Beam
+
+=== TRAINER_NYX_SCHNEE_2 ===
+Name: Jonas
+Class: Cooltrainer
+Pic: DP Skier M
+Gender: Male
+Music: Cool
+Double Battle: No
+AI: Check Bad Move / Try To Faint
+
+Piloswine
+Level: 49
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Earthquake
+- Ice Fang
+- Ancient Power
+- Take Down
+
+Sneasel
+Level: 50
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Ice Shard
+- Night Slash
+- Agility
+- Icy Wind
+
+=== TRAINER_NYX_SCHNEE_3 ===
+Name: Finn
+Class: Cooltrainer
+Pic: DP Skier M
+Gender: Male
+Music: Cool
+Double Battle: No
+AI: Check Bad Move / Try To Faint
+
+Glalie
+Level: 50
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Ice Fang
+- Crunch
+- Ice Beam
+- Headbutt
+
+Cryogonal
+Level: 50
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Ice Beam
+- Confuse Ray
+- Reflect
+- Rapid Spin
+
+Abomasnow
+Level: 51
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Wood Hammer
+- Ice Shard
+- Blizzard
+- Ingrain
+
+=== TRAINER_NYX_SCHNEE_4 ===
+Name: Mira
+Class: Cooltrainer
+Pic: DP Ace Trainer Snow F
+Gender: Female
+Music: Cool
+Double Battle: No
+AI: Check Bad Move / Try To Faint
+
+Lapras
+Level: 51
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Surf
+- Ice Beam
+- Body Slam
+- Confuse Ray
+
+Weavile
+Level: 51
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Night Slash
+- Ice Punch
+- Fake Out
+- Swords Dance
+
+Froslass
+Level: 51
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Ice Beam
+- Shadow Ball
+- Will-O-Wisp
+- Ice Shard
+
+=== TRAINER_NYX_SCHNEE_5 ===
+Name: Svenja
+Class: Cooltrainer
+Pic: DP Skier F
+Gender: Female
+Music: Cool
+Double Battle: No
+AI: Check Bad Move / Try To Faint
+
+Beartic
+Level: 51
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Icicle Crash
+- Slash
+- Aqua Jet
+- Brick Break
+
+Dewgong
+Level: 52
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Ice Beam
+- Surf
+- Rest
+- Aqua Jet
+
+=== TRAINER_NYX_SCHNEE_6 ===
+Name: Erik
+Class: Cooltrainer
+Pic: DP Ace Trainer Snow M
+Gender: Male
+Music: Cool
+Double Battle: No
+AI: Check Bad Move / Try To Faint
+
+Walrein
+Level: 52
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Ice Beam
+- Surf
+- Body Slam
+- Rest
+
+Abomasnow
+Level: 52
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Wood Hammer
+- Blizzard
+- Ice Shard
+- Leech Seed
+
+Mamoswine
+Level: 53
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Earthquake
+- Icicle Crash
+- Ancient Power
+- Ice Shard
+

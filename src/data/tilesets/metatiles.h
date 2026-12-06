@@ -431,5 +431,7 @@ const u16 gMetatileAttributes_HallOfFame[] = INCBIN_U16("data/tilesets/secondary
 
 #endif // IS_FRLG
 
+const u16 gMetatiles_Schnee[] = INCBIN_U16("data/tilesets/secondary/schnee/metatiles.bin");
+const u16 gMetatileAttributes_Schnee[] = INCBIN_U16("data/tilesets/secondary/schnee/metatile_attributes.bin");
 const u16 gMetatiles_Wolkenpfad[] = INCBIN_U16("data/tilesets/secondary/wolkenpfad/metatiles.bin");
 const u16 gMetatileAttributes_Wolkenpfad[] = INCBIN_U16("data/tilesets/secondary/wolkenpfad/metatile_attributes.bin");

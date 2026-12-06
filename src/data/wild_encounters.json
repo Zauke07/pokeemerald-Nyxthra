@@ -37119,6 +37119,229 @@
           }
         },
         {
+          "map": "MAP_FIRNPFAD",
+          "base_label": "gFirnpfad",
+          "land_mons": {
+            "encounter_rate": 20,
+            "mons": [
+              {
+                "min_level": 48,
+                "max_level": 50,
+                "species": "SPECIES_SNEASEL"
+              },
+              {
+                "min_level": 48,
+                "max_level": 50,
+                "species": "SPECIES_PILOSWINE"
+              },
+              {
+                "min_level": 48,
+                "max_level": 50,
+                "species": "SPECIES_ABOMASNOW"
+              },
+              {
+                "min_level": 49,
+                "max_level": 51,
+                "species": "SPECIES_GLALIE"
+              },
+              {
+                "min_level": 49,
+                "max_level": 51,
+                "species": "SPECIES_FROSLASS"
+              },
+              {
+                "min_level": 50,
+                "max_level": 51,
+                "species": "SPECIES_BEARTIC"
+              },
+              {
+                "min_level": 50,
+                "max_level": 52,
+                "species": "SPECIES_CRYOGONAL"
+              },
+              {
+                "min_level": 50,
+                "max_level": 52,
+                "species": "SPECIES_VANILLUXE"
+              },
+              {
+                "min_level": 51,
+                "max_level": 52,
+                "species": "SPECIES_PILOSWINE"
+              },
+              {
+                "min_level": 51,
+                "max_level": 53,
+                "species": "SPECIES_ABOMASNOW"
+              },
+              {
+                "min_level": 52,
+                "max_level": 53,
+                "species": "SPECIES_WEAVILE"
+              },
+              {
+                "min_level": 53,
+                "max_level": 53,
+                "species": "SPECIES_MAMOSWINE"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_WISSENSSEE",
+          "base_label": "gWissenssee",
+          "land_mons": {
+            "encounter_rate": 20,
+            "mons": [
+              {
+                "min_level": 48,
+                "max_level": 50,
+                "species": "SPECIES_SNEASEL"
+              },
+              {
+                "min_level": 48,
+                "max_level": 50,
+                "species": "SPECIES_MR_MIME_GALAR"
+              },
+              {
+                "min_level": 48,
+                "max_level": 50,
+                "species": "SPECIES_FROSLASS"
+              },
+              {
+                "min_level": 49,
+                "max_level": 51,
+                "species": "SPECIES_GLALIE"
+              },
+              {
+                "min_level": 49,
+                "max_level": 51,
+                "species": "SPECIES_ABOMASNOW"
+              },
+              {
+                "min_level": 50,
+                "max_level": 51,
+                "species": "SPECIES_MR_MIME_GALAR"
+              },
+              {
+                "min_level": 50,
+                "max_level": 52,
+                "species": "SPECIES_CRYOGONAL"
+              },
+              {
+                "min_level": 50,
+                "max_level": 52,
+                "species": "SPECIES_VANILLUXE"
+              },
+              {
+                "min_level": 51,
+                "max_level": 52,
+                "species": "SPECIES_FROSLASS"
+              },
+              {
+                "min_level": 51,
+                "max_level": 53,
+                "species": "SPECIES_BEARTIC"
+              },
+              {
+                "min_level": 52,
+                "max_level": 53,
+                "species": "SPECIES_WEAVILE"
+              },
+              {
+                "min_level": 53,
+                "max_level": 53,
+                "species": "SPECIES_MAMOSWINE"
+              }
+            ]
+          },
+          "water_mons": {
+            "encounter_rate": 4,
+            "mons": [
+              {
+                "min_level": 48,
+                "max_level": 50,
+                "species": "SPECIES_DEWGONG"
+              },
+              {
+                "min_level": 48,
+                "max_level": 50,
+                "species": "SPECIES_SEALEO"
+              },
+              {
+                "min_level": 50,
+                "max_level": 52,
+                "species": "SPECIES_WALREIN"
+              },
+              {
+                "min_level": 50,
+                "max_level": 52,
+                "species": "SPECIES_CLOYSTER"
+              },
+              {
+                "min_level": 52,
+                "max_level": 53,
+                "species": "SPECIES_LAPRAS"
+              }
+            ]
+          },
+          "fishing_mons": {
+            "encounter_rate": 30,
+            "mons": [
+              {
+                "min_level": 48,
+                "max_level": 49,
+                "species": "SPECIES_SEEL"
+              },
+              {
+                "min_level": 48,
+                "max_level": 49,
+                "species": "SPECIES_SPHEAL"
+              },
+              {
+                "min_level": 48,
+                "max_level": 50,
+                "species": "SPECIES_SEEL"
+              },
+              {
+                "min_level": 49,
+                "max_level": 51,
+                "species": "SPECIES_DEWGONG"
+              },
+              {
+                "min_level": 48,
+                "max_level": 50,
+                "species": "SPECIES_SEALEO"
+              },
+              {
+                "min_level": 50,
+                "max_level": 52,
+                "species": "SPECIES_DEWGONG"
+              },
+              {
+                "min_level": 50,
+                "max_level": 52,
+                "species": "SPECIES_CLOYSTER"
+              },
+              {
+                "min_level": 51,
+                "max_level": 52,
+                "species": "SPECIES_WALREIN"
+              },
+              {
+                "min_level": 52,
+                "max_level": 53,
+                "species": "SPECIES_LAPRAS"
+              },
+              {
+                "min_level": 53,
+                "max_level": 53,
+                "species": "SPECIES_LAPRAS"
+              }
+            ]
+          }
+        },
+        {
           "map": "MAP_TIEFENSTOLLEN",
           "base_label": "gTiefenstollen",
           "land_mons": {

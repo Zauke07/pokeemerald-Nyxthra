@@ -3181,6 +3181,29 @@ const u32 gTilesetTiles_General_Frlg[] = INCGFX_U32("data/tilesets/primary/gener
 
 #endif // IS_FRLG
 
+// Nyxthra: Nordschnee (Firnpfad, Wissenssee, Firnstadt)
+const u32 gTilesetTiles_Schnee[] = INCGFX_U32("data/tilesets/secondary/schnee/tiles.png", ".4bpp.fastSmol");
+
+const u16 gTilesetPalettes_Schnee[][16] =
+{
+    INCGFX_U16("data/tilesets/secondary/schnee/palettes/00.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/schnee/palettes/01.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/schnee/palettes/02.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/schnee/palettes/03.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/schnee/palettes/04.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/schnee/palettes/05.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/schnee/palettes/06.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/schnee/palettes/07.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/schnee/palettes/08.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/schnee/palettes/09.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/schnee/palettes/10.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/schnee/palettes/11.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/schnee/palettes/12.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/schnee/palettes/13.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/schnee/palettes/14.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/schnee/palettes/15.pal", ".gbapal"),
+};
+
 // Nyxthra: Wolkenpfad v2 (eigene, animierte Wolken-Kacheln; kein Wasser)
 const u32 gTilesetTiles_Wolkenpfad[] = INCGFX_U32("data/tilesets/secondary/wolkenpfad/tiles.png", ".4bpp.fastSmol");
 

@@ -9756,6 +9756,39 @@
       "border_filepath": "data/layouts/Tiefenstollen/border.bin",
       "blockdata_filepath": "data/layouts/Tiefenstollen/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_FIRNPFAD",
+      "name": "Firnpfad_Layout",
+      "width": 40,
+      "height": 60,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Schnee",
+      "border_filepath": "data/layouts/Firnpfad/border.bin",
+      "blockdata_filepath": "data/layouts/Firnpfad/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_WISSENSSEE",
+      "name": "Wissenssee_Layout",
+      "width": 26,
+      "height": 22,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Schnee",
+      "border_filepath": "data/layouts/Wissenssee/border.bin",
+      "blockdata_filepath": "data/layouts/Wissenssee/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_FIRNSTADT",
+      "name": "Firnstadt_Layout",
+      "width": 32,
+      "height": 26,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Schnee",
+      "border_filepath": "data/layouts/Firnstadt/border.bin",
+      "blockdata_filepath": "data/layouts/Firnstadt/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

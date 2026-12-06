@@ -93,8 +93,8 @@
 #define FLAG_ITEM_WOLKENPFAD_STERNENSTUECK    0x49 // Nyxthra: Item-Ball Sternenstück auf dem Wolkenpfad-Gipfel
 #define FLAG_ITEM_TIEFENSTOLLEN_TOP_GENESUNG    0x4A // Nyxthra: Item-Ball Top-Genesung im Tiefenstollen
 #define FLAG_ITEM_TIEFENSTOLLEN_HYPERBALL    0x4B // Nyxthra: Item-Ball Hyperball im Tiefenstollen
-#define FLAG_UNUSED_0x04C    0x4C // Unused Flag
-#define FLAG_UNUSED_0x04D    0x4D // Unused Flag
+#define FLAG_ITEM_FIRNPFAD_EISSTEIN    0x4C // Nyxthra: Item-Ball Eisstein auf dem Firnpfad
+#define FLAG_ITEM_FIRNPFAD_HYPERBALL    0x4D // Nyxthra: Item-Ball Hyperball auf dem Firnpfad
 #define FLAG_ORAS_DOWSING    0x4E // ORAS Dowsing Machine aktivieren
 #define FLAG_EXP_SHARE       0x4F // EXP share flag
 

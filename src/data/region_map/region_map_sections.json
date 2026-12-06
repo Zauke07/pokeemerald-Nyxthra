@@ -1785,6 +1785,30 @@
       "y": 5,
       "width": 1,
       "height": 1
+    },
+    {
+      "id": "MAPSEC_FIRNPFAD",
+      "name": "Firnpfad",
+      "x": 8,
+      "y": 3,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "MAPSEC_WISSENSSEE",
+      "name": "Wissenssee",
+      "x": 7,
+      "y": 3,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "MAPSEC_FIRNSTADT",
+      "name": "Firnstadt",
+      "x": 8,
+      "y": 2,
+      "width": 1,
+      "height": 1
     }
   ]
 }

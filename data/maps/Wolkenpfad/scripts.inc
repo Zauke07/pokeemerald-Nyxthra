@@ -34,8 +34,9 @@ Wolkenpfad_Text_Forscher:
 
 Wolkenpfad_Text_Bergsteiger:
 	.string "Puh, geschafft! Der Gipfel!\p"
-	.string "Siehst du da hinten im Norden? Hinter\n"
-	.string "dem Nebel liegt ein verschneites Land.\p"
-	.string "Der Weg dorthin ist noch unter Schnee\n"
-	.string "und Wolken begraben. Aber irgendwann\l"
-	.string "finde ich einen Pfad, ganz sicher!$"
+	.string "Siehst du den Stollen hier im Fels?\n"
+	.string "Der führt nach Norden in ein\l"
+	.string "verschneites Land!\p"
+	.string "Dahinter liegt der FIRNPFAD und\n"
+	.string "noch weiter oben FIRNSTADT.\l"
+	.string "Zieh dich warm an!$"
