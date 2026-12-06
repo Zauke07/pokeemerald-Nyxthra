@@ -11,6 +11,8 @@
 #include "rotating_gate.h"
 #include "sprite.h"
 #include "text.h"
+#include "constants/layouts.h"
+#include "data/tilesets/wolkenpfad_bg3.h"
 
 //EWRAM_DATA bool8 gUnusedBikeCameraAheadPanback = FALSE;   //  Old EWRAM variable that was never set to anything other than false
 
@@ -81,7 +83,21 @@ void FieldUpdateBgTilemapScroll(void)
     SetGpuReg(REG_OFFSET_BG1VOFS, r4);
     SetGpuReg(REG_OFFSET_BG2HOFS, r5);
     SetGpuReg(REG_OFFSET_BG2VOFS, r4);
-    SetGpuReg(REG_OFFSET_BG3HOFS, r5);
+    // Nyxthra: Wolkenpfad - eigene Wolkenebene auf BG3 zieht langsam von rechts nach links
+    if (gMapHeader.mapLayoutId == LAYOUT_WOLKENPFAD)
+    {
+        static u16 sNyxCloudTimer, sNyxCloudDrift;
+        if (++sNyxCloudTimer >= 12)
+        {
+            sNyxCloudTimer = 0;
+            sNyxCloudDrift++;
+        }
+        SetGpuReg(REG_OFFSET_BG3HOFS, (r5 + sNyxCloudDrift) & 0x1FF);
+    }
+    else
+    {
+        SetGpuReg(REG_OFFSET_BG3HOFS, r5);
+    }
     SetGpuReg(REG_OFFSET_BG3VOFS, r4);
 }
 
@@ -244,6 +260,26 @@ static void DrawMetatileAt(const struct MapLayout *mapLayout, u16 offset, int x,
 
 static void DrawMetatile(s32 metatileLayerType, const u16 *tiles, u16 offset)
 {
+    // Nyxthra: Wolkenpfad - BG3 zeigt immer die feste Wolkenebene, Gelaende liegt auf BG2/BG1
+    if (gMapHeader.mapLayoutId == LAYOUT_WOLKENPFAD)
+    {
+        gOverworldTilemapBuffer_Bg3[offset] = sWolkenpfadBg3[offset & 0x3FF];
+        gOverworldTilemapBuffer_Bg3[offset + 1] = sWolkenpfadBg3[(offset + 1) & 0x3FF];
+        gOverworldTilemapBuffer_Bg3[offset + 0x20] = sWolkenpfadBg3[(offset + 0x20) & 0x3FF];
+        gOverworldTilemapBuffer_Bg3[offset + 0x21] = sWolkenpfadBg3[(offset + 0x21) & 0x3FF];
+        gOverworldTilemapBuffer_Bg2[offset] = tiles[0];
+        gOverworldTilemapBuffer_Bg2[offset + 1] = tiles[1];
+        gOverworldTilemapBuffer_Bg2[offset + 0x20] = tiles[2];
+        gOverworldTilemapBuffer_Bg2[offset + 0x21] = tiles[3];
+        gOverworldTilemapBuffer_Bg1[offset] = tiles[4];
+        gOverworldTilemapBuffer_Bg1[offset + 1] = tiles[5];
+        gOverworldTilemapBuffer_Bg1[offset + 0x20] = tiles[6];
+        gOverworldTilemapBuffer_Bg1[offset + 0x21] = tiles[7];
+        ScheduleBgCopyTilemapToVram(1);
+        ScheduleBgCopyTilemapToVram(2);
+        ScheduleBgCopyTilemapToVram(3);
+        return;
+    }
     switch (metatileLayerType)
     {
     case METATILE_LAYER_TYPE_SPLIT:
