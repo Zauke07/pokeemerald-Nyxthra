@@ -1619,5 +1619,5 @@ const struct Tileset gTileset_Wolkenpfad =
     .palettes = gTilesetPalettes_Wolkenpfad,
     .metatiles = gMetatiles_Wolkenpfad,
     .metatileAttributes = gMetatileAttributes_Wolkenpfad,
-    .callback = NULL,
+    .callback = InitTilesetAnim_Wolkenpfad,
 };

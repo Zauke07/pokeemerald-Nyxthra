@@ -3181,7 +3181,7 @@ const u32 gTilesetTiles_General_Frlg[] = INCGFX_U32("data/tilesets/primary/gener
 
 #endif // IS_FRLG
 
-// Nyxthra: Wolkenpfad (Wolkenmeer = General-Meer mit eigener Wolken-Palette)
+// Nyxthra: Wolkenpfad v2 (eigene, animierte Wolken-Kacheln; kein Wasser)
 const u32 gTilesetTiles_Wolkenpfad[] = INCGFX_U32("data/tilesets/secondary/wolkenpfad/tiles.png", ".4bpp.fastSmol");
 
 const u16 gTilesetPalettes_Wolkenpfad[][16] =

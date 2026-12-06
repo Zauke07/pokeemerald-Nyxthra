@@ -1517,14 +1517,47 @@ static void TryUpdateGymLeaderRematchFromTrainer(void)
         UpdateGymLeaderRematch();
 }
 
-static u16 GetTrainerAFlag(void)
+// Nyxthra: Trainer-Flags mit erweitertem Bereich. IDs < TRAINER_FLAGS_LEGACY_COUNT
+// nutzen wie bisher den Flag-Block, hoehere IDs die Bits in VAR_NYX_TRAINER_BITS_0..5.
+static u16 *Nyx_ExtTrainerVar(u32 trainerId, u32 *bit)
 {
-    return TRAINER_FLAGS_START + TRAINER_BATTLE_PARAM.opponentA;
+    u32 i;
+    if (trainerId < TRAINER_FLAGS_LEGACY_COUNT || trainerId >= TRAINER_FLAGS_LEGACY_COUNT + NYX_EXT_TRAINER_FLAG_COUNT)
+        return NULL;
+    i = trainerId - TRAINER_FLAGS_LEGACY_COUNT;
+    *bit = i % 16;
+    return GetVarPointer(VAR_NYX_TRAINER_BITS_0 + i / 16);
 }
 
-static u16 GetTrainerBFlag(void)
+static bool32 Nyx_TrainerFlagGet(u32 trainerId)
 {
-    return TRAINER_FLAGS_START + TRAINER_BATTLE_PARAM.opponentB;
+    u32 bit;
+    u16 *v = Nyx_ExtTrainerVar(trainerId, &bit);
+    if (v != NULL)
+        return (*v >> bit) & 1;
+    if (trainerId >= TRAINER_FLAGS_LEGACY_COUNT)
+        return FALSE;
+    return FlagGet(TRAINER_FLAGS_START + trainerId);
+}
+
+static void Nyx_TrainerFlagSet(u32 trainerId, bool32 value)
+{
+    u32 bit;
+    u16 *v = Nyx_ExtTrainerVar(trainerId, &bit);
+    if (v != NULL)
+    {
+        if (value)
+            *v |= (1 << bit);
+        else
+            *v &= ~(1 << bit);
+        return;
+    }
+    if (trainerId >= TRAINER_FLAGS_LEGACY_COUNT)
+        return;
+    if (value)
+        FlagSet(TRAINER_FLAGS_START + trainerId);
+    else
+        FlagClear(TRAINER_FLAGS_START + trainerId);
 }
 
 static bool32 IsPlayerDefeated(u32 battleOutcome)
@@ -1845,7 +1878,7 @@ void ConfigureApproachingFacilityTrainerBattle(struct ApproachingTrainer *approa
 bool32 GetTrainerFlagFromScriptPointer(const u8 *data)
 {
     TrainerBattleParameter *temp = (TrainerBattleParameter*)(data + TRAINERBATTLE_OPCODE_OFFSET);
-    return FlagGet(TRAINER_FLAGS_START + temp->params.opponentA);
+    return Nyx_TrainerFlagGet(temp->params.opponentA);
 }
 
 bool32 GetRematchFromScriptPointer(const u8 *data)
@@ -1883,34 +1916,34 @@ bool8 GetTrainerFlag(void)
     else if (InTrainerHill())
         return GetHillTrainerFlag(gSelectedObjectEvent);
     else
-        return FlagGet(GetTrainerAFlag());
+        return Nyx_TrainerFlagGet(TRAINER_BATTLE_PARAM.opponentA);
 }
 
 static void SetBattledTrainersFlags(void)
 {
     if (TRAINER_BATTLE_PARAM.opponentB != 0)
-        FlagSet(GetTrainerBFlag());
-    FlagSet(GetTrainerAFlag());
+        Nyx_TrainerFlagSet(TRAINER_BATTLE_PARAM.opponentB, TRUE);
+    Nyx_TrainerFlagSet(TRAINER_BATTLE_PARAM.opponentA, TRUE);
 }
 
 static void UNUSED SetBattledTrainerFlag(void)
 {
-    FlagSet(GetTrainerAFlag());
+    Nyx_TrainerFlagSet(TRAINER_BATTLE_PARAM.opponentA, TRUE);
 }
 
 bool8 HasTrainerBeenFought(u16 trainerId)
 {
-    return FlagGet(TRAINER_FLAGS_START + trainerId);
+    return Nyx_TrainerFlagGet(trainerId);
 }
 
 void SetTrainerFlag(u16 trainerId)
 {
-    FlagSet(TRAINER_FLAGS_START + trainerId);
+    Nyx_TrainerFlagSet(trainerId, TRUE);
 }
 
 void ClearTrainerFlag(u16 trainerId)
 {
-    FlagClear(TRAINER_FLAGS_START + trainerId);
+    Nyx_TrainerFlagSet(trainerId, FALSE);
 }
 
 void BattleSetup_StartTrainerBattle(void)

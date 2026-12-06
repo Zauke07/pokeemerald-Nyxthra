@@ -4030,12 +4030,33 @@
 // TRAINER_CINDY_2 war schon in Smaragd ungenutzt.
 #define TRAINER_ROUTE111_WARREN                  TRAINER_CINDY_2
 
+// ---------------------------------------------------------------------------
+// Nyxthra: erweiterte Trainer (eigene Flag-Logik, alte Spielstaende bleiben gueltig)
+// Alter Flag-Block: TRAINER_FLAGS_START + 0..3597 (unveraendert).
+// ID 3597 nutzt noch den letzten, bisher freien Slot im alten Block,
+// ab ID 3598 liegen die Bits in 6 ehemals ungenutzten Vars (96 Trainer).
+#define TRAINER_FLAGS_LEGACY_COUNT          3598
+#define NYX_EXT_TRAINER_FLAG_COUNT          96
+#define TRAINER_NYX_FIRST                   3597
+#define TRAINER_NYX_SCHNEE_1                (TRAINER_NYX_FIRST + 0)
+#define TRAINER_NYX_SCHNEE_2                (TRAINER_NYX_FIRST + 1)
+#define TRAINER_NYX_SCHNEE_3                (TRAINER_NYX_FIRST + 2)
+#define TRAINER_NYX_SCHNEE_4                (TRAINER_NYX_FIRST + 3)
+#define TRAINER_NYX_SCHNEE_5                (TRAINER_NYX_FIRST + 4)
+#define TRAINER_NYX_SCHNEE_6                (TRAINER_NYX_FIRST + 5)
+#define NYX_NEW_TRAINERS_COUNT              6
+// ---------------------------------------------------------------------------
+
 #if IS_FRLG
 #define TRAINERS_COUNT                      TRAINERS_COUNT_FRLG
 #define MAX_TRAINERS_COUNT                  MAX_TRAINERS_COUNT_FRLG
 #else
-#define TRAINERS_COUNT                      3597
-#define MAX_TRAINERS_COUNT                  3598
+// Nyxthra: neue Trainer bekommen IDs ab 3597. Die Besiegt-Bits fuer IDs ab
+// TRAINER_FLAGS_LEGACY_COUNT liegen NICHT im Flag-Block (sonst wuerden sich
+// SYSTEM_FLAGS/Orden verschieben), sondern in VAR_NYX_TRAINER_BITS_0..5.
+// Siehe docs/nyxthra/trainer_flags.md
+#define TRAINERS_COUNT                      (TRAINER_NYX_FIRST + NYX_NEW_TRAINERS_COUNT)
+#define MAX_TRAINERS_COUNT                  (TRAINER_FLAGS_LEGACY_COUNT + NYX_EXT_TRAINER_FLAG_COUNT)
 #endif
 
 #define TRAINER_PARTNER(partner)           (MAX_TRAINERS_COUNT + partner)

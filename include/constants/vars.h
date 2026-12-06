@@ -271,12 +271,12 @@
 #define VAR_UNUSED_0x40F7                                0x40F7 // Unused Var
 #define VAR_GYM_TRAINERS_DEFEATED                        0x40F8 
 #define VAR_GYM_TRAINERS_PREV                            0x40F9 
-#define VAR_UNUSED_0x40FA                                0x40FA // Unused Var
-#define VAR_UNUSED_0x40FB                                0x40FB // Unused Var
-#define VAR_UNUSED_0x40FC                                0x40FC // Unused Var
-#define VAR_UNUSED_0x40FD                                0x40FD // Unused Var
-#define VAR_UNUSED_0x40FE                                0x40FE // Unused Var
-#define VAR_UNUSED_0x40FF                                0x40FF // Unused Var
+#define VAR_NYX_TRAINER_BITS_0                           0x40FA // Nyxthra: Besiegt-Bits erweiterte Trainer 0-15
+#define VAR_NYX_TRAINER_BITS_1                           0x40FB // Nyxthra: Besiegt-Bits erweiterte Trainer 16-31
+#define VAR_NYX_TRAINER_BITS_2                           0x40FC // Nyxthra: Besiegt-Bits erweiterte Trainer 32-47
+#define VAR_NYX_TRAINER_BITS_3                           0x40FD // Nyxthra: Besiegt-Bits erweiterte Trainer 48-63
+#define VAR_NYX_TRAINER_BITS_4                           0x40FE // Nyxthra: Besiegt-Bits erweiterte Trainer 64-79
+#define VAR_NYX_TRAINER_BITS_5                           0x40FF // Nyxthra: Besiegt-Bits erweiterte Trainer 80-95
 #define VAR_PLAYER_STYLE                                 0x4100
 #define VAR_Password_TestLabor                           0x4101
 #define VAR_STARTER_REGION                               0x4102

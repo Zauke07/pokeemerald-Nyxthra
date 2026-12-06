@@ -1432,3 +1432,22 @@ void InitTilesetAnim_CeladonGym(void)
     sSecondaryTilesetAnimCallback = TilesetAnim_CeladonGym;
 }
 
+
+// Nyxthra: Wolkenpfad - Wolkenmeer und Wolkenbaenke ziehen langsam von rechts nach links.
+// Frames werden von /workspace/playtest/wolken2/apply.py erzeugt.
+#include "data/tilesets/wolkenpfad_anim.h"
+
+static void TilesetAnim_Wolkenpfad(u16 timer)
+{
+    if (timer % 16 == 0)
+        AppendTilesetAnimToBuffer(gTilesetAnims_Wolkenpfad[(timer / 16) % ARRAY_COUNT(gTilesetAnims_Wolkenpfad)],
+                                  (u16 *)(BG_VRAM + TILE_OFFSET_4BPP(NUM_TILES_IN_PRIMARY)),
+                                  WOLKENPFAD_ANIM_TILES * TILE_SIZE_4BPP);
+}
+
+void InitTilesetAnim_Wolkenpfad(void)
+{
+    sSecondaryTilesetAnimCounter = 0;
+    sSecondaryTilesetAnimCounterMax = 16 * ARRAY_COUNT(gTilesetAnims_Wolkenpfad);
+    sSecondaryTilesetAnimCallback = TilesetAnim_Wolkenpfad;
+}

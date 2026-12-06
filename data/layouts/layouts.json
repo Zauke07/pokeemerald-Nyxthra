@@ -9738,8 +9738,8 @@
     {
       "id": "LAYOUT_WOLKENPFAD",
       "name": "Wolkenpfad_Layout",
-      "width": 36,
-      "height": 50,
+      "width": 40,
+      "height": 56,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_Wolkenpfad",
       "border_filepath": "data/layouts/Wolkenpfad/border.bin",
