@@ -1,5 +1,5 @@
-// Automatisch erzeugt von /workspace/playtest/wolken2/apply.py - nicht von Hand aendern.
-#define WOLKENPFAD_ANIM_TILES 29
+// Automatisch erzeugt von /workspace/playtest/wolken3/apply3.py - nicht von Hand aendern.
+#define WOLKENPFAD_ANIM_TILES 37
 
 static const u16 gTilesetAnims_Wolkenpfad_Frame0[] = INCGFX_U16("data/tilesets/secondary/wolkenpfad/anim/wolken/00.png", ".4bpp");
 static const u16 gTilesetAnims_Wolkenpfad_Frame1[] = INCGFX_U16("data/tilesets/secondary/wolkenpfad/anim/wolken/01.png", ".4bpp");
