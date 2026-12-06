@@ -86,8 +86,8 @@
 #define FLAG_HIDE_PETALBURG_CITY_CHAMP    0x42 // Champion object on the PetalburgCity map (separate from FLAG_HIDE_PETALBURG_GYM_CHAMP, which is the gym's own copy of the object)
 #define FLAG_CAUGHT_ARTICUNO    0x43 // Arktos in Meteor Falls B1F wurde gefangen (getrennt von FLAG_DEFEATED_METEOR_FALLS_ARTICUNO, das nur fuer Tracking bleibt)
 #define FLAG_HIDE_GRANITE_CAVE_METAGROSS    0x44 // Schillerndes Metagross in GraniteCave_B6F ausblenden (bis 6. Orden erhalten bzw. nach dem Fang)
-#define FLAG_UNUSED_0x045    0x45 // Unused Flag
-#define FLAG_UNUSED_0x046    0x46 // Unused Flag
+#define FLAG_HIDE_ROUTE111_WARREN    0x45 // Nyxthra: Warren am Wüstenrand (Route 111) ausblenden
+#define FLAG_DEFEATED_ROUTE111_WARREN    0x46 // Nyxthra: Pflichtkampf gegen Warren auf Route 111 erledigt
 #define FLAG_ROUTE111_GRABUNG_ITEM    0x47 // Nyxthra: Fund von der Grabung (Route 111 Süd) erhalten
 #define FLAG_UNUSED_0x048    0x48 // Unused Flag
 #define FLAG_UNUSED_0x049    0x49 // Unused Flag

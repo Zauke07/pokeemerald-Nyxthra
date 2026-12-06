@@ -43,6 +43,7 @@ Route111_OnTransition:
 	call_if_eq VAR_MIRAGE_TOWER_STATE, 2, Route111_EventScript_SetMirageTowerGone
 	call Route111_EventScript_CheckSetSandstorm
 	call GabbyAndTy_EventScript_UpdateLocation
+	call Route111_EventScript_TryShowWarren
 	goto_if_not_defeated TRAINER_VICKY, Route111_EventScript_SetWinstratesNotDefeated
 	end
 
@@ -803,3 +804,111 @@ Route111_Text_GrabungHikerAfter:
 	.string "Schleichweg nach MALVENFROH.\p"
 	.string "Nur pass auf, dass du nicht in\n"
 	.string "meine Grube fällst!$"
+
+@ Nyxthra: Warren (fester Gegner, Gen 5) blockiert nach Flavias Orden die Engstelle am Wüstenrand.
+Route111_EventScript_TryShowWarren::
+	goto_if_set FLAG_DEFEATED_ROUTE111_WARREN, Route111_EventScript_WarrenDone
+	goto_if_unset FLAG_BADGE04_GET, Route111_EventScript_WarrenNotYet
+	clearflag FLAG_HIDE_ROUTE111_WARREN
+	setvar VAR_ROUTE111_WARREN_STATE, 1
+	return
+
+Route111_EventScript_WarrenNotYet::
+	setflag FLAG_HIDE_ROUTE111_WARREN
+	setvar VAR_ROUTE111_WARREN_STATE, 0
+	return
+
+Route111_EventScript_WarrenDone::
+	setflag FLAG_HIDE_ROUTE111_WARREN
+	setvar VAR_ROUTE111_WARREN_STATE, 2
+	return
+
+Route111_EventScript_WarrenTrigger::
+	lockall
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_FaceDown
+	waitmovement 0
+	goto Route111_EventScript_WarrenScene
+	end
+
+Route111_EventScript_Warren::
+	lock
+	faceplayer
+	goto_if_set FLAG_DEFEATED_ROUTE111_WARREN, Route111_EventScript_WarrenPost
+	goto Route111_EventScript_WarrenScene
+	end
+
+Route111_EventScript_WarrenPost:
+	release
+	end
+
+Route111_EventScript_WarrenScene::
+	applymovement LOCALID_ROUTE111_WARREN, Common_Movement_FacePlayer
+	waitmovement 0
+	applymovement LOCALID_ROUTE111_WARREN, Common_Movement_ExclamationMark
+	waitmovement 0
+	delay 16
+	playbgm MUS_ENCOUNTER_MALE, FALSE
+	msgbox Route111_Text_WarrenIntro, MSGBOX_DEFAULT
+	setvar VAR_LAST_TALKED, LOCALID_ROUTE111_WARREN
+	trainerbattle_no_intro TRAINER_ROUTE111_WARREN, Route111_Text_WarrenDefeat
+	msgbox Route111_Text_WarrenAfter, MSGBOX_DEFAULT
+	closemessage
+	fadedefaultbgm
+	getplayerxy VAR_TEMP_0, VAR_TEMP_1
+	call_if_gt VAR_TEMP_1, 74, Route111_EventScript_WarrenLeaveUp
+	call_if_le VAR_TEMP_1, 74, Route111_EventScript_WarrenLeaveDown
+	removeobject LOCALID_ROUTE111_WARREN
+	setflag FLAG_HIDE_ROUTE111_WARREN
+	setflag FLAG_DEFEATED_ROUTE111_WARREN
+	setvar VAR_ROUTE111_WARREN_STATE, 2
+	releaseall
+	end
+
+Route111_EventScript_WarrenLeaveUp::
+	applymovement LOCALID_ROUTE111_WARREN, Route111_Movement_WarrenLeaveUp
+	waitmovement 0
+	return
+
+Route111_EventScript_WarrenLeaveDown::
+	applymovement LOCALID_ROUTE111_WARREN, Route111_Movement_WarrenLeaveDown
+	waitmovement 0
+	return
+
+Route111_Movement_WarrenLeaveUp:
+	walk_up
+	walk_up
+	walk_up
+	walk_up
+	walk_up
+	walk_up
+	set_invisible
+	step_end
+
+Route111_Movement_WarrenLeaveDown:
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	set_invisible
+	step_end
+
+Route111_Text_WarrenIntro:
+	.string "WARREN: Halt, nicht so schnell!\p"
+	.string "Du bist {PLAYER}, oder? Man erzählt\n"
+	.string "sich, du hast FLAVIA besiegt.\p"
+	.string "Ich bin aus EINALL hergekommen, um\n"
+	.string "die Wüste hier zu erforschen.\p"
+	.string "Aber vorher will ich wissen, ob die\n"
+	.string "Gerüchte stimmen. Los geht's!$"
+
+Route111_Text_WarrenDefeat:
+	.string "WARREN: Wahnsinn… die Gerüchte\n"
+	.string "waren noch untertrieben!$"
+
+Route111_Text_WarrenAfter:
+	.string "WARREN: Mein ZWOTTRONIN und ich\n"
+	.string "haben noch viel zu lernen.\p"
+	.string "Ich wage mich jetzt in den\n"
+	.string "Sandsturm. Pass auf dich auf!$"

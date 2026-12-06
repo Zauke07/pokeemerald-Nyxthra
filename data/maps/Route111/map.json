@@ -671,6 +671,20 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Route111_EventScript_GrabungHiker",
       "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_ROUTE111_WARREN",
+      "graphics_id": "OBJ_EVENT_GFX_RIVAL_HILBERT",
+      "x": 12,
+      "y": 74,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Route111_EventScript_Warren",
+      "flag": "FLAG_HIDE_ROUTE111_WARREN"
     }
   ],
   "warp_events": [
@@ -1030,6 +1044,69 @@
       "var": "TRIGGER_RUN_IMMEDIATELY",
       "var_value": "0",
       "script": "Route111_EventScript_SandstormTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 9,
+      "y": 73,
+      "elevation": 0,
+      "var": "VAR_ROUTE111_WARREN_STATE",
+      "var_value": "1",
+      "script": "Route111_EventScript_WarrenTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 10,
+      "y": 73,
+      "elevation": 0,
+      "var": "VAR_ROUTE111_WARREN_STATE",
+      "var_value": "1",
+      "script": "Route111_EventScript_WarrenTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 11,
+      "y": 73,
+      "elevation": 0,
+      "var": "VAR_ROUTE111_WARREN_STATE",
+      "var_value": "1",
+      "script": "Route111_EventScript_WarrenTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 12,
+      "y": 73,
+      "elevation": 0,
+      "var": "VAR_ROUTE111_WARREN_STATE",
+      "var_value": "1",
+      "script": "Route111_EventScript_WarrenTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 13,
+      "y": 73,
+      "elevation": 0,
+      "var": "VAR_ROUTE111_WARREN_STATE",
+      "var_value": "1",
+      "script": "Route111_EventScript_WarrenTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 14,
+      "y": 73,
+      "elevation": 0,
+      "var": "VAR_ROUTE111_WARREN_STATE",
+      "var_value": "1",
+      "script": "Route111_EventScript_WarrenTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 15,
+      "y": 73,
+      "elevation": 0,
+      "var": "VAR_ROUTE111_WARREN_STATE",
+      "var_value": "1",
+      "script": "Route111_EventScript_WarrenTrigger"
     }
   ],
   "bg_events": [

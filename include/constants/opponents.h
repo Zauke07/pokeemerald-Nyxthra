@@ -4026,6 +4026,10 @@
 // TRAINER_RIVAL_TEST_ASH war ungenutzt.
 #define TRAINER_MESSLAGER_ROCKET                 TRAINER_RIVAL_TEST_ASH
 
+// Nyxthra story: Warren (Gen 5, fester Gegner) blockiert Route 111 am Wüstenrand.
+// TRAINER_CINDY_2 war schon in Smaragd ungenutzt.
+#define TRAINER_ROUTE111_WARREN                  TRAINER_CINDY_2
+
 #if IS_FRLG
 #define TRAINERS_COUNT                      TRAINERS_COUNT_FRLG
 #define MAX_TRAINERS_COUNT                  MAX_TRAINERS_COUNT_FRLG
