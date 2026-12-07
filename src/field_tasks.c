@@ -55,6 +55,8 @@ static void PacifidlogBridgePerStepCallback(u8);
 static void SootopolisGymIcePerStepCallback(u8);
 static void CrackedFloorPerStepCallback(u8);
 static void IcefallCaveIcePerStepCallback(u8);
+#define METATILE_General_TallGrass_Nyx 0x00D // normales hohes Gras (Primaer-Tileset)
+static void SnowGrassPerStepCallback(u8);
 static void Task_MuddySlope(u8);
 
 static const TaskFunc sPerStepCallbacks[] =
@@ -67,7 +69,8 @@ static const TaskFunc sPerStepCallbacks[] =
     [STEP_CB_TRUCK]             = EndTruckSequence,
     [STEP_CB_SECRET_BASE]       = SecretBasePerStepCallback,
     [STEP_CB_CRACKED_FLOOR]     = CrackedFloorPerStepCallback,
-    [STEP_CB_ICEFALL_CAVE]      = IcefallCaveIcePerStepCallback
+    [STEP_CB_ICEFALL_CAVE]      = IcefallCaveIcePerStepCallback,
+    [STEP_CB_SNOW_GRASS]        = SnowGrassPerStepCallback
 };
 
 // The positions of each map space with crackable ice in Icefall Cave.
@@ -790,6 +793,29 @@ static void AshGrassPerStepCallback(u8 taskId)
                 (*ashGatherCount)++;
         }
     }
+}
+
+#undef tPrevX
+#undef tPrevY
+
+// Nyxthra: Schneegras. Wie das Aschegras, aber ohne Sammeln/Zaehler:
+// Wer drueberlaeuft, laesst ein Schneewoelkchen aufsteigen, das Feld wird zu normalem hohen Gras.
+#define tPrevX data[1]
+#define tPrevY data[2]
+
+static void SnowGrassPerStepCallback(u8 taskId)
+{
+    s16 x, y;
+    s16 *data = gTasks[taskId].data;
+    PlayerGetDestCoords(&x, &y);
+
+    if (x == tPrevX && y == tPrevY)
+        return;
+
+    tPrevX = x;
+    tPrevY = y;
+    if (MetatileBehavior_IsSnowGrass(MapGridGetMetatileBehaviorAt(x, y)))
+        StartSnowFieldEffect(x, y, METATILE_General_TallGrass_Nyx, 4);
 }
 
 #undef tPrevX

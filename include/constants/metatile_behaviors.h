@@ -245,6 +245,7 @@ enum {
     MB_LAVA,
     MB_SIDE_CAVE_WARP_EAST,  // Nyxthra: seitlicher Höhleneingang, Spieler läuft nach Osten hinein
     MB_SIDE_CAVE_WARP_WEST,  // Nyxthra: seitlicher Höhleneingang, Spieler läuft nach Westen hinein
+    MB_SNOWGRASS,            // Nyxthra: Gras mit Schnee (wie Aschegras: wird beim Betreten zu normalem hohen Gras, nichts wird eingesammelt)
     NUM_METATILE_BEHAVIORS
 };
 

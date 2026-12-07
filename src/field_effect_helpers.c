@@ -1144,6 +1144,38 @@ u32 FldEff_Ash(void)
     return 0;
 }
 
+// Nyxthra: Schneewoelkchen fuer Schneegras (gleiche Logik wie Asche, eigene weisse Palette)
+void StartSnowFieldEffect(s16 x, s16 y, u16 metatileId, s16 delay)
+{
+    gFieldEffectArguments[0] = x;
+    gFieldEffectArguments[1] = y;
+    gFieldEffectArguments[2] = 82; // subpriority
+    gFieldEffectArguments[3] = 1; // priority
+    gFieldEffectArguments[4] = metatileId;
+    gFieldEffectArguments[5] = delay;
+    FieldEffectStart(FLDEFF_SNOW_PUFF);
+}
+
+u32 FldEff_SnowPuff(void)
+{
+    u8 spriteId;
+    s16 x = gFieldEffectArguments[0];
+    s16 y = gFieldEffectArguments[1];
+    SetSpritePosToOffsetMapCoords(&x, &y, 8, 8);
+    spriteId = CreateSpriteAtEndUnchecked(gFieldEffectObjectTemplatePointers[FLDEFFOBJ_SNOW_PUFF], x, y, gFieldEffectArguments[2]);
+    if (spriteId != MAX_SPRITES)
+    {
+        struct Sprite *sprite = &gSprites[spriteId];
+        sprite->coordOffsetEnabled = TRUE;
+        sprite->oam.priority = gFieldEffectArguments[3];
+        sprite->sX = gFieldEffectArguments[0];
+        sprite->sY = gFieldEffectArguments[1];
+        sprite->sMetatileId = gFieldEffectArguments[4];
+        sprite->sDelay = gFieldEffectArguments[5];
+    }
+    return 0;
+}
+
 void (*const gAshFieldEffectFuncs[])(struct Sprite *) = {
     UpdateAshFieldEffect_Wait,
     UpdateAshFieldEffect_Show,

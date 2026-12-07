@@ -196,6 +196,16 @@ const struct SpriteTemplate gFieldEffectObjectTemplate_Ash = {
     .callback = UpdateAshFieldEffect,
 };
 
+// Nyxthra: Schneewoelkchen (Schneegras), nutzt die Ascheanimation mit weisser Palette
+const struct SpriteTemplate gFieldEffectObjectTemplate_SnowPuff = {
+    .tileTag = TAG_NONE,
+    .paletteTag = FLDEFF_PAL_TAG_SNOW_PUFF,
+    .oam = &gObjectEventBaseOam_16x16,
+    .anims = sAnimTable_Ash,
+    .images = sPicTable_Ash,
+    .callback = UpdateAshFieldEffect,
+};
+
 static const struct SpriteFrameImage sPicTable_SurfBlob[] = {
     overworld_ascending_frames(gFieldEffectObjectPic_SurfBlob, 4, 4),
 };
@@ -1125,6 +1135,7 @@ const struct SpriteTemplate gFieldEffectObjectTemplate_AshPuff =
     .callback = SpriteCB_AshPuff
 };
 
+const struct SpritePalette gSpritePalette_SnowPuff = {gFieldEffectPal_SnowPuff, FLDEFF_PAL_TAG_SNOW_PUFF};
 const struct SpritePalette gSpritePalette_Ash = {gFieldEffectPal_Ash, FLDEFF_PAL_TAG_ASH};
 
 static const struct SpriteFrameImage sPicTable_AshLaunch[] = {

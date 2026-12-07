@@ -1,5 +1,10 @@
 Firnstadt_MapScripts::
+	map_script MAP_SCRIPT_ON_RESUME, Firnstadt_OnResume
 	.byte 0
+
+Firnstadt_OnResume:
+	setstepcallback STEP_CB_SNOW_GRASS
+	end
 
 
 Firnstadt_EventScript_Ortsschild::

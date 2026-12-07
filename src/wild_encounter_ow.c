@@ -1188,7 +1188,7 @@ static void DoOWEDespawnAnim(struct ObjectEvent *owe)
 
 static enum SpawnDespawnTypeOWE GetOWESpawnDespawnAnimType(u32 metatileBehavior)
 {
-    if (MetatileBehavior_IsPokeGrass(metatileBehavior) || MetatileBehavior_IsAshGrass(metatileBehavior))
+    if (MetatileBehavior_IsPokeGrass(metatileBehavior) || MetatileBehavior_IsAshGrass(metatileBehavior) || MetatileBehavior_IsSnowGrass(metatileBehavior))
         return OWE_SPAWN_ANIM_GRASS;
     else if (MetatileBehavior_IsLongGrass(metatileBehavior))
         return OWE_SPAWN_ANIM_LONG_GRASS;

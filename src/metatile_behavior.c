@@ -38,6 +38,7 @@ static const u8 sTileBitAttributes[NUM_METATILE_BEHAVIORS] =
     [MB_SEAWEED]                            = TILE_FLAG_UNUSED | TILE_FLAG_SURFABLE | TILE_FLAG_HAS_ENCOUNTERS,
     [MB_STRENGTH_BUTTON]                    = TILE_FLAG_UNUSED,
     [MB_ASHGRASS]                           = TILE_FLAG_UNUSED | TILE_FLAG_HAS_ENCOUNTERS,
+    [MB_SNOWGRASS]                          = TILE_FLAG_UNUSED | TILE_FLAG_HAS_ENCOUNTERS,
     [MB_FOOTPRINTS]                         = TILE_FLAG_UNUSED | TILE_FLAG_HAS_ENCOUNTERS,
     [MB_THIN_ICE]                           = TILE_FLAG_UNUSED,
     [MB_CRACKED_ICE]                        = TILE_FLAG_UNUSED,
@@ -724,6 +725,11 @@ bool8 MetatileBehavior_IsLongGrass(u8 metatileBehavior)
         return TRUE;
     else
         return FALSE;
+}
+
+bool8 MetatileBehavior_IsSnowGrass(u8 metatileBehavior)
+{
+    return metatileBehavior == MB_SNOWGRASS;
 }
 
 bool8 MetatileBehavior_IsAshGrass(u8 metatileBehavior)

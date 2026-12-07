@@ -1,5 +1,10 @@
 Wissenssee_MapScripts::
+	map_script MAP_SCRIPT_ON_RESUME, Wissenssee_OnResume
 	.byte 0
+
+Wissenssee_OnResume:
+	setstepcallback STEP_CB_SNOW_GRASS
+	end
 
 Wissenssee_EventScript_Tafel::
 	msgbox Wissenssee_Text_Tafel, MSGBOX_SIGN

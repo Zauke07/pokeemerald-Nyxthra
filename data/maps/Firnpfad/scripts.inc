@@ -1,5 +1,10 @@
 Firnpfad_MapScripts::
+	map_script MAP_SCRIPT_ON_RESUME, Firnpfad_OnResume
 	.byte 0
+
+Firnpfad_OnResume:
+	setstepcallback STEP_CB_SNOW_GRASS
+	end
 
 Firnpfad_EventScript_Schild::
 	msgbox Firnpfad_Text_Schild, MSGBOX_SIGN
