@@ -7,6 +7,35 @@ Firnstadt_OnResume:
 	end
 
 
+Firnstadt_EventScript_Hafenschild::
+	msgbox Firnstadt_Text_Hafenschild, MSGBOX_SIGN
+	end
+
+Firnstadt_EventScript_Quellenschild::
+	msgbox Firnstadt_Text_Quellenschild, MSGBOX_SIGN
+	end
+
+Firnstadt_EventScript_Quellenwaerterin::
+	lock
+	faceplayer
+	msgbox Firnstadt_Text_QuelleFrage, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, YES, Firnstadt_EventScript_QuelleBaden
+	msgbox Firnstadt_Text_QuelleNein, MSGBOX_DEFAULT
+	release
+	end
+
+Firnstadt_EventScript_QuelleBaden::
+	msgbox Firnstadt_Text_QuelleJa, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	special HealPlayerParty
+	playfanfare MUS_HEAL
+	waitfanfare
+	fadescreen FADE_FROM_BLACK
+	msgbox Firnstadt_Text_QuelleFertig, MSGBOX_DEFAULT
+	release
+	end
+
 Firnstadt_EventScript_Ortsschild::
 	msgbox Firnstadt_Text_Ortsschild, MSGBOX_SIGN
 	end
@@ -88,3 +117,37 @@ Firnstadt_Text_Bergsteiger:
 	.string "FIRNPFAD zurück zum Wolkenpfad.\p"
 	.string "Pass im Tiefschnee gut auf, da\n"
 	.string "lauern starke Eis-POKéMON!$"
+
+Firnstadt_Text_Hafenschild:
+	.string "FIRNHAFEN\n"
+	.string "Das Eis trägt im Winter jedes Boot.\p"
+	.string "Aber Vorsicht: Nur der Holzsteg ist\n"
+	.string "wirklich sicher!$"
+
+Firnstadt_Text_Quellenschild:
+	.string "FIRNQUELLE\n"
+	.string "Heiße Quelle direkt aus dem Berg.\p"
+	.string "Bitte nicht rennen - der Rand\n"
+	.string "ist glatt!$"
+
+Firnstadt_Text_QuelleFrage:
+	.string "Willkommen an der FIRNQUELLE!\p"
+	.string "Das Wasser kommt tief aus dem Berg\n"
+	.string "und bleibt auch im härtesten Winter\l"
+	.string "herrlich warm.\p"
+	.string "Möchtest du ein Bad nehmen? Danach\n"
+	.string "sind deine POKéMON wieder topfit!$"
+
+Firnstadt_Text_QuelleNein:
+	.string "Kein Problem! Komm einfach wieder,\n"
+	.string "wenn dir oder deinen POKéMON kalt\l"
+	.string "wird.$"
+
+Firnstadt_Text_QuelleJa:
+	.string "Dann nichts wie rein ins Warme!\p"
+	.string "Ahhh... Das tut gut!$"
+
+Firnstadt_Text_QuelleFertig:
+	.string "Na, wie war es?\p"
+	.string "Deine POKéMON strahlen ja richtig!\n"
+	.string "Bis zum nächsten Mal!$"

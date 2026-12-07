@@ -260,7 +260,7 @@ static const struct HealLocation sHealLocations[NUM_HEAL_LOCATIONS - 1] = {
         .mapGroup = MAP_GROUP(MAP_FIRNSTADT),
         .mapNum = MAP_NUM(MAP_FIRNSTADT),
         .x = 6,
-        .y = 8,
+        .y = 16,
     },
 };
 
