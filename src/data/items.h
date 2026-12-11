@@ -678,7 +678,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_HYPER_POTION] =
     {
-        .name = ITEM_NAME("HYPERTRANK"),
+        .name = ITEM_NAME("Hypertrank"),
         .price = (I_PRICE >= GEN_2 && I_PRICE <= GEN_6) ? 1200 : 1500,
         .holdEffectParam = 120,
         .description = COMPOUND_STRING(
@@ -14510,7 +14510,7 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_POKEBLOCK_CASE] =
     {
-        .name = ITEM_NAME("{POKEBLOCK}-BOX"),
+        .name = ITEM_NAME("{POKEBLOCK}-Box"),
         .price = 0,
         .description = COMPOUND_STRING(
             "Dose für {POKEBLOCK}S,\n"
