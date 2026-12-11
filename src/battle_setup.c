@@ -17,6 +17,7 @@
 #include "event_object_movement.h"
 #include "event_scripts.h"
 #include "fieldmap.h"
+#include "tilesets.h"
 #include "field_name_box.h"
 #include "field_control_avatar.h"
 #include "field_message_box.h"
@@ -1154,6 +1155,14 @@ enum BattleEnvironments BattleSetup_GetEnvironmentId(void)
         PlayerGetDestCoords(&x, &y);
 
     tileBehavior = MapGridGetMetatileBehaviorAt(x, y);
+
+    // Nyxthra: Schneeland (Firnpfad, Wissenssee, Firnstadt) hat einen eigenen Kampfhintergrund.
+    // Wasser/Teiche bleiben unveraendert, alles andere (auch Schnee-/Wintergras) wird Schnee.
+    if (gMapHeader.mapLayout->secondaryTileset == &gTileset_Schnee
+     && gMapHeader.mapType != MAP_TYPE_INDOOR
+     && !MetatileBehavior_IsSurfableWaterOrUnderwater(tileBehavior)
+     && !TestPlayerAvatarFlags(PLAYER_AVATAR_FLAG_SURFING))
+        return BATTLE_ENVIRONMENT_SNOW;
 
     if (MetatileBehavior_IsTallGrass(tileBehavior))
         return BATTLE_ENVIRONMENT_GRASS;

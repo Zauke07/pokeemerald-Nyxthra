@@ -2,6 +2,13 @@ const u32 gBattleEnvironmentTiles_TallGrass[] = INCGFX_U32("graphics/battle_envi
 const u16 gBattleEnvironmentPalette_TallGrass[] = INCGFX_U16("graphics/battle_environment/tall_grass/palette.pal", ".gbapal");
 const u32 gBattleEnvironmentTilemap_TallGrass[] = INCGFX_U32("graphics/battle_environment/tall_grass/map.bin", ".smolTM");
 
+const u32 gBattleEnvironmentTiles_Snow[] = INCGFX_U32("graphics/battle_environment/snow/tiles.png", ".4bpp.smol");
+const u16 gBattleEnvironmentPalette_Snow[] = INCGFX_U16("graphics/battle_environment/snow/palette.pal", ".gbapal");
+const u32 gBattleEnvironmentTilemap_Snow[] = INCGFX_U32("graphics/battle_environment/snow/map.bin", ".smolTM");
+
+const u32 gBattleEnvironmentAnimTiles_Snow[] = INCGFX_U32("graphics/battle_environment/snow/anim_tiles.png", ".4bpp.smol");
+const u32 gBattleEnvironmentAnimTilemap_Snow[] = INCGFX_U32("graphics/battle_environment/snow/anim_map.bin", ".smolTM");
+
 const u32 gBattleEnvironmentTiles_LongGrass[] = INCGFX_U32("graphics/battle_environment/long_grass/tiles.png", ".4bpp.smol");
 const u16 gBattleEnvironmentPalette_LongGrass[] = INCGFX_U16("graphics/battle_environment/long_grass/palette.pal", ".gbapal");
 const u32 gBattleEnvironmentTilemap_LongGrass[] = INCGFX_U32("graphics/battle_environment/long_grass/map.bin", ".smolTM");
