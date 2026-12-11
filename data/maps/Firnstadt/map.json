@@ -94,6 +94,13 @@
       "elevation": 0,
       "dest_map": "MAP_FIRNSTADT_POKEMON_CENTER_1F",
       "dest_warp_id": "0"
+    },
+    {
+      "x": 24,
+      "y": 15,
+      "elevation": 0,
+      "dest_map": "MAP_FIRNSTADT_MART",
+      "dest_warp_id": "0"
     }
   ],
   "coord_events": [],
@@ -113,14 +120,6 @@
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Firnstadt_EventScript_ArenaSchild"
-    },
-    {
-      "type": "sign",
-      "x": 24,
-      "y": 15,
-      "elevation": 0,
-      "player_facing_dir": "BG_EVENT_PLAYER_FACING_NORTH",
-      "script": "Firnstadt_EventScript_Laden"
     },
     {
       "type": "sign",
@@ -177,6 +176,22 @@
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Firnstadt_EventScript_Quellenschild"
+    },
+    {
+      "type": "sign",
+      "x": 23,
+      "y": 15,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_NORTH",
+      "script": "Common_EventScript_ShowPokemartSign"
+    },
+    {
+      "type": "sign",
+      "x": 25,
+      "y": 15,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_NORTH",
+      "script": "Common_EventScript_ShowPokemartSign"
     }
   ]
 }
