@@ -89,6 +89,7 @@ gFieldEffectScriptPointers::
 	.4byte gFldEffScript_PhotoFlash      		        @ FLDEFF_PHOTO_FLASH
 	.4byte gFieldEffectScript_OWE_SpawnAnim				@ FLDEFF_OW_ENCOUNTER_SPAWN_ANIM
 	.4byte gFieldEffectScript_SnowPuff                  @ FLDEFF_SNOW_PUFF
+	.4byte gFieldEffectScript_Steam                     @ FLDEFF_STEAM
 
 gFieldEffectScript_ExclamationMarkIcon1::
 	field_eff_callnative FldEff_ExclamationMarkIcon
@@ -424,4 +425,8 @@ gFieldEffectScript_OWE_SpawnAnim::
 
 gFieldEffectScript_SnowPuff::
 	field_eff_loadfadedpal_callnative gSpritePalette_SnowPuff, FldEff_SnowPuff
+	field_eff_end
+
+gFieldEffectScript_Steam::
+	field_eff_loadfadedpal_callnative gSpritePalette_Steam, FldEff_Steam
 	field_eff_end

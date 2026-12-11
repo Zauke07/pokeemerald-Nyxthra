@@ -1136,6 +1136,8 @@ const struct SpriteTemplate gFieldEffectObjectTemplate_AshPuff =
 };
 
 const struct SpritePalette gSpritePalette_SnowPuff = {gFieldEffectPal_SnowPuff, FLDEFF_PAL_TAG_SNOW_PUFF};
+const struct SpritePalette gSpritePalette_SnowFootprints = {gFieldEffectPal_SnowFootprints, FLDEFF_PAL_TAG_SNOW_FOOTPRINTS};
+const struct SpritePalette gSpritePalette_Steam = {gFieldEffectPal_Steam, FLDEFF_PAL_TAG_STEAM};
 const struct SpritePalette gSpritePalette_Ash = {gFieldEffectPal_Ash, FLDEFF_PAL_TAG_ASH};
 
 static const struct SpriteFrameImage sPicTable_AshLaunch[] = {
@@ -1336,4 +1338,32 @@ const struct SpriteTemplate gFieldEffectObjectTemplate_ShinySparkle = {
     .images = sPicTable_ShinySparkle,
     .affineAnims = gDummySpriteAffineAnimTable,
     .callback = UpdateBubblesFieldEffect,
+};
+
+// Nyxthra: aufsteigender Dampf an der Firnquelle
+static const struct SpriteFrameImage sPicTable_Steam[] = {
+    overworld_ascending_frames(gFieldEffectObjectPic_Steam, 2, 2),
+};
+
+static const union AnimCmd sAnim_Steam[] =
+{
+    ANIMCMD_FRAME(0, 10),
+    ANIMCMD_FRAME(1, 10),
+    ANIMCMD_FRAME(2, 10),
+    ANIMCMD_FRAME(3, 12),
+    ANIMCMD_END,
+};
+
+static const union AnimCmd *const sAnimTable_Steam[] =
+{
+    sAnim_Steam,
+};
+
+const struct SpriteTemplate gFieldEffectObjectTemplate_Steam = {
+    .tileTag = TAG_NONE,
+    .paletteTag = FLDEFF_PAL_TAG_STEAM,
+    .oam = &gObjectEventBaseOam_16x16,
+    .anims = sAnimTable_Steam,
+    .images = sPicTable_Steam,
+    .callback = UpdateSteamFieldEffect,
 };

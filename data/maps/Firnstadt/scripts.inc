@@ -4,6 +4,7 @@ Firnstadt_MapScripts::
 
 Firnstadt_OnResume:
 	setstepcallback STEP_CB_SNOW_GRASS
+	callnative StartFirnquelleSteam+1
 	end
 
 

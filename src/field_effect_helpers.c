@@ -16,7 +16,17 @@
 #include "constants/field_effects.h"
 #include "constants/rgb.h"
 #include "constants/songs.h"
+#include "constants/weather.h"
+#include "constants/maps.h"
+#include "random.h"
+#include "task.h"
+#include "event_data.h"
+#include "tilesets.h"
+#include "global.fieldmap.h"
 #include "constants/species.h"
+
+extern const struct SpritePalette gSpritePalette_SnowFootprints;
+extern const struct SpritePalette gSpritePalette_Steam;
 
 #define OBJ_EVENT_PAL_TAG_NONE 0x11FF // duplicate of define in event_object_movement.c
 #define PAL_TAG_REFLECTION_OFFSET 0x0800 // reflection tag value is paletteTag + 0x0800
@@ -694,6 +704,29 @@ void UpdateShortGrassFieldEffect(struct Sprite *sprite)
 #define sTimer   data[1]
 #define sFldEff  data[7]
 
+
+static bool8 TracksAreOnSnow(void)
+{
+    return gMapHeader.mapLayout != NULL
+        && gMapHeader.mapLayout->secondaryTileset == &gTileset_Schnee;
+}
+
+static void TintTracksIfSnow(struct Sprite *sprite)
+{
+    u8 pal;
+    if (!TracksAreOnSnow())
+        return;
+    pal = IndexOfSpritePaletteTag(FLDEFF_PAL_TAG_SNOW_FOOTPRINTS);
+    if (pal == 0xFF)
+    {
+        pal = LoadSpritePalette(&gSpritePalette_SnowFootprints);
+        if (pal == 0xFF)
+            return;
+        UpdateSpritePaletteWithWeather(pal, TRUE);
+    }
+    sprite->oam.paletteNum = pal;
+}
+
 u32 FldEff_SandFootprints(void)
 {
     u8 spriteId;
@@ -707,6 +740,7 @@ u32 FldEff_SandFootprints(void)
         sprite->oam.priority = gFieldEffectArguments[3];
         sprite->sFldEff = FLDEFF_SAND_FOOTPRINTS;
         StartSpriteAnim(sprite, gFieldEffectArguments[4]);
+        TintTracksIfSnow(sprite);
     }
     return 0;
 }
@@ -724,6 +758,7 @@ u32 FldEff_DeepSandFootprints(void)
         sprite->oam.priority = gFieldEffectArguments[3];
         sprite->sFldEff = FLDEFF_DEEP_SAND_FOOTPRINTS;
         StartSpriteAnim(sprite, gFieldEffectArguments[4]);
+        TintTracksIfSnow(sprite);
     }
     return spriteId;
 }
@@ -742,6 +777,7 @@ u32 FldEff_TracksBug(void)
         sprite->oam.priority = gFieldEffectArguments[3];
         sprite->data[7] = FLDEFF_TRACKS_BUG;
         StartSpriteAnim(sprite, gFieldEffectArguments[4]);
+        TintTracksIfSnow(sprite);
     }
     return 0;
 }
@@ -760,6 +796,7 @@ u32 FldEff_TracksSpot(void)
         sprite->oam.priority = gFieldEffectArguments[3];
         sprite->data[7] = FLDEFF_TRACKS_SPOT;
         StartSpriteAnim(sprite, gFieldEffectArguments[4]);
+        TintTracksIfSnow(sprite);
     }
     return 0;
 }
@@ -777,6 +814,7 @@ u32 FldEff_BikeTireTracks(void)
         sprite->oam.priority = gFieldEffectArguments[3];
         sprite->sFldEff = FLDEFF_BIKE_TIRE_TRACKS;
         StartSpriteAnim(sprite, gFieldEffectArguments[4]);
+        TintTracksIfSnow(sprite);
     }
     return spriteId;
 }
@@ -795,6 +833,7 @@ u32 FldEff_TracksSlither(void)
         sprite->oam.priority = gFieldEffectArguments[3];
         sprite->data[7] = FLDEFF_TRACKS_SLITHER;
         StartSpriteAnim(sprite, gFieldEffectArguments[4]);
+        TintTracksIfSnow(sprite);
     }
     return spriteId;
 }
@@ -1961,3 +2000,104 @@ u32 FldEff_OWE_SpawnAnim(void)
     }
     return spriteId;
 }
+
+
+// Nyxthra: aufsteigender Dampf an der Firnquelle in Firnstadt
+#define sSteamTimer data[0]
+#define sSteamPhase data[1]
+
+u32 FldEff_Steam(void)
+{
+    u8 spriteId;
+    // Kartenkoordinaten -> Rasterkoordinaten (Rand von MAP_OFFSET Feldern)
+    s16 x = gFieldEffectArguments[0] + MAP_OFFSET;
+    s16 y = gFieldEffectArguments[1] + MAP_OFFSET;
+
+    SetSpritePosToOffsetMapCoords(&x, &y, 8, 8);
+    spriteId = CreateSpriteAtEndUnchecked(gFieldEffectObjectTemplatePointers[FLDEFFOBJ_STEAM], x, y, 150);
+    if (spriteId != MAX_SPRITES)
+    {
+        struct Sprite *sprite = &gSprites[spriteId];
+        sprite->coordOffsetEnabled = TRUE;
+        sprite->oam.priority = 1;
+        sprite->subpriority = 150;
+        sprite->x2 = (s8)gFieldEffectArguments[2];
+        sprite->y2 = (s8)gFieldEffectArguments[3];
+        sprite->sSteamTimer = 0;
+        sprite->sSteamPhase = gFieldEffectArguments[4];
+        StartSpriteAnim(sprite, 0);
+    }
+    return 0;
+}
+
+void UpdateSteamFieldEffect(struct Sprite *sprite)
+{
+    s16 drift;
+
+    sprite->sSteamTimer++;
+    // langsam nach oben, leicht wabernd
+    if ((sprite->sSteamTimer & 1) == 0)
+        sprite->y2--;
+    drift = Sin((sprite->sSteamTimer * 4 + sprite->sSteamPhase) & 0xFF, 4);
+    sprite->x2 = drift;
+
+    if (sprite->sSteamTimer > 32)
+        sprite->invisible = ((sprite->sSteamTimer / 4) & 1);
+
+    if (sprite->sSteamTimer > 52)
+        FieldEffectStop(sprite, FLDEFF_STEAM);
+}
+
+#undef sSteamTimer
+#undef sSteamPhase
+
+static const u8 sFirnquelleSteamX[] = {17, 18, 19, 17, 18, 19, 18};
+static const u8 sFirnquelleSteamY[] = {25, 25, 25, 26, 26, 26, 24};
+
+static void Task_FirnquelleSteam(u8 taskId)
+{
+    u8 i, n, slot;
+    s16 *data = gTasks[taskId].data;
+
+    if (gSaveBlock1Ptr->location.mapGroup != MAP_GROUP(MAP_FIRNSTADT)
+        || gSaveBlock1Ptr->location.mapNum != MAP_NUM(MAP_FIRNSTADT))
+    {
+        if (++data[2] > 16)
+            DestroyTask(taskId);
+        return;
+    }
+    data[2] = 0;
+
+    if (++data[0] < 18)
+        return;
+    data[0] = 0;
+
+    n = 0;
+    for (i = 0; i < MAX_SPRITES; i++)
+    {
+        if (gSprites[i].inUse && gSprites[i].callback == UpdateSteamFieldEffect)
+            n++;
+    }
+    if (n >= 6)
+        return;
+
+    slot = (data[1] + (Random() & 3)) % ARRAY_COUNT(sFirnquelleSteamX);
+    data[1] = (data[1] + 1) % ARRAY_COUNT(sFirnquelleSteamX);
+    gFieldEffectArguments[0] = sFirnquelleSteamX[slot];
+    gFieldEffectArguments[1] = sFirnquelleSteamY[slot];
+    gFieldEffectArguments[2] = (s8)((Random() % 9) - 4);
+    gFieldEffectArguments[3] = (s8)((Random() % 5) - 2);
+    gFieldEffectArguments[4] = Random();
+    FieldEffectStart(FLDEFF_STEAM);
+}
+
+void StartFirnquelleSteam(void)
+{
+    u8 i;
+    if (FindTaskIdByFunc(Task_FirnquelleSteam) != TASK_NONE)
+        return;
+    i = CreateTask(Task_FirnquelleSteam, 80);
+    if (i != TASK_NONE)
+        gTasks[i].data[0] = 18; // sofort ersten Schwaden
+}
+

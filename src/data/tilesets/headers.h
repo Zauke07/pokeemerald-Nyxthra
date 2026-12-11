@@ -1619,7 +1619,7 @@ const struct Tileset gTileset_Schnee =
     .palettes = gTilesetPalettes_Schnee,
     .metatiles = gMetatiles_Schnee,
     .metatileAttributes = gMetatileAttributes_Schnee,
-    .callback = NULL,
+    .callback = InitTilesetAnim_Schnee,
 };
 
 const struct Tileset gTileset_Wolkenpfad =

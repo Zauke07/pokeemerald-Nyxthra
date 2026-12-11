@@ -6,6 +6,7 @@
 #include "task.h"
 #include "battle_transition.h"
 #include "fieldmap.h"
+#include "field_effect_helpers.h"
 
 static EWRAM_DATA struct {
     const u16 *src;
@@ -1451,3 +1452,12 @@ void InitTilesetAnim_Wolkenpfad(void)
     sSecondaryTilesetAnimCounterMax = 16 * ARRAY_COUNT(gTilesetAnims_Wolkenpfad);
     sSecondaryTilesetAnimCallback = TilesetAnim_Wolkenpfad;
 }
+void InitTilesetAnim_Schnee(void)
+{
+    sSecondaryTilesetAnimCounter = 0;
+    sSecondaryTilesetAnimCounterMax = sPrimaryTilesetAnimCounterMax;
+    sSecondaryTilesetAnimCallback = NULL;
+    StartFirnquelleSteam();
+}
+
+
