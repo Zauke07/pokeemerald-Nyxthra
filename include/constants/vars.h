@@ -177,7 +177,7 @@
 #define VAR_RUSTURF_TUNNEL_STATE                         0x409A
 #define VAR_MESSLAGER_STATE                             0x409B // Nyxthra: 0 versteckt, 1 bereit, 2 erledigt
 #define VAR_ELITE_4_STATE                                0x409C
-#define VAR_UNUSED_0x409D                                0x409D // Unused Var
+#define VAR_FIRNGYM_PRISMS                               0x409D // Nyxthra: Arena Firnstadt, Prisma-Stellungen (2 Bit je Prisma)
 #define VAR_MOSSDEEP_SPACE_CENTER_STAIR_GUARD_STATE      0x409E
 #define VAR_MOSSDEEP_SPACE_CENTER_STATE                  0x409F
 #define VAR_SLATEPORT_HARBOR_STATE                       0x40A0

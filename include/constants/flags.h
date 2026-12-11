@@ -714,13 +714,13 @@
 #define FLAG_NYXTHRA_SEEN_13  0x28D // Nyxthra-Form im Pokédex gesehen (Slot 13)
 #define FLAG_NYXTHRA_SEEN_14  0x28E // Nyxthra-Form im Pokédex gesehen (Slot 14)
 #define FLAG_NYXTHRA_SEEN_15  0x28F // Nyxthra-Form im Pokédex gesehen (Slot 15)
-#define FLAG_UNUSED_0x290  0x290 // Unused Flag
-#define FLAG_UNUSED_0x291  0x291 // Unused Flag
-#define FLAG_UNUSED_0x292  0x292 // Unused Flag
-#define FLAG_UNUSED_0x293  0x293 // Unused Flag
-#define FLAG_UNUSED_0x294  0x294 // Unused Flag
-#define FLAG_UNUSED_0x295  0x295 // Unused Flag
-#define FLAG_UNUSED_0x296  0x296 // Unused Flag
+#define FLAG_FIRNGYM_PLATE1  0x290 // Nyxthra: Arena Firnstadt
+#define FLAG_FIRNGYM_PLATE2  0x291 // Nyxthra: Arena Firnstadt
+#define FLAG_FIRNGYM_PLATE3  0x292 // Nyxthra: Arena Firnstadt
+#define FLAG_FIRNGYM_GATE1  0x293 // Nyxthra: Arena Firnstadt
+#define FLAG_FIRNGYM_GATE2  0x294 // Nyxthra: Arena Firnstadt
+#define FLAG_FIRNGYM_GATE3  0x295 // Nyxthra: Arena Firnstadt
+#define FLAG_FIRNGYM_GOT_TM  0x296 // Nyxthra: Arena Firnstadt
 #define FLAG_UNUSED_0x297  0x297 // Unused Flag
 #define FLAG_UNUSED_0x298  0x298 // Unused Flag
 #define FLAG_UNUSED_0x299  0x299 // Unused Flag

@@ -9789,6 +9789,17 @@
       "border_filepath": "data/layouts/Firnstadt/border.bin",
       "blockdata_filepath": "data/layouts/Firnstadt/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_FIRNSTADT_GYM",
+      "name": "Firnstadt_Gym_Layout",
+      "width": 21,
+      "height": 33,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_FirnArena",
+      "border_filepath": "data/layouts/Firnstadt_Gym/border.bin",
+      "blockdata_filepath": "data/layouts/Firnstadt_Gym/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

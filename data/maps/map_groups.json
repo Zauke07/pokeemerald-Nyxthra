@@ -188,7 +188,8 @@
     "LavaridgeTown_PokemonCenter_2F",
     "LavaridgeTown_Vulkanwacht",
     "Firnstadt_PokemonCenter_1F",
-    "Firnstadt_Mart"
+    "Firnstadt_Mart",
+    "Firnstadt_Gym"
   ],
   "gMapGroup_IndoorFallarbor": [
     "FallarborTown_Mart",
