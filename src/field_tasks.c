@@ -55,7 +55,11 @@ static void PacifidlogBridgePerStepCallback(u8);
 static void SootopolisGymIcePerStepCallback(u8);
 static void CrackedFloorPerStepCallback(u8);
 static void IcefallCaveIcePerStepCallback(u8);
-#define METATILE_General_TallGrass_Nyx 0x00D // normales hohes Gras (Primaer-Tileset)
+#define METATILE_Schnee_WinterGrass          0x2F2 // abgeschuetteltes Wintergras (Sekundaer-Tileset gTileset_Schnee)
+#define METATILE_Schnee_SnowGrassTreeTopL    0x2F0 // Schneegras unter einer Baumkrone (links)
+#define METATILE_Schnee_SnowGrassTreeTopR    0x2F1 // Schneegras unter einer Baumkrone (rechts)
+#define METATILE_Schnee_WinterGrassTreeTopL  0x2F3
+#define METATILE_Schnee_WinterGrassTreeTopR  0x2F4
 static void SnowGrassPerStepCallback(u8);
 static void Task_MuddySlope(u8);
 
@@ -815,7 +819,17 @@ static void SnowGrassPerStepCallback(u8 taskId)
     tPrevX = x;
     tPrevY = y;
     if (MetatileBehavior_IsSnowGrass(MapGridGetMetatileBehaviorAt(x, y)))
-        StartSnowFieldEffect(x, y, METATILE_General_TallGrass_Nyx, 4);
+    {
+        // abgeschuetteltes Wintergras aus dem Schnee-Tileset (dunkleres, kuehleres Gruen auf Schneeboden)
+        u16 metatileId = MapGridGetMetatileIdAt(x, y);
+        u16 winterGrass = METATILE_Schnee_WinterGrass;
+
+        if (metatileId == METATILE_Schnee_SnowGrassTreeTopL)
+            winterGrass = METATILE_Schnee_WinterGrassTreeTopL;
+        else if (metatileId == METATILE_Schnee_SnowGrassTreeTopR)
+            winterGrass = METATILE_Schnee_WinterGrassTreeTopR;
+        StartSnowFieldEffect(x, y, winterGrass, 4);
+    }
 }
 
 #undef tPrevX
