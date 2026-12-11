@@ -1632,3 +1632,14 @@ const struct Tileset gTileset_Wolkenpfad =
     .metatileAttributes = gMetatileAttributes_Wolkenpfad,
     .callback = InitTilesetAnim_Wolkenpfad,
 };
+
+const struct Tileset gTileset_FirnArena =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_FirnArena,
+    .palettes = gTilesetPalettes_FirnArena,
+    .metatiles = gMetatiles_FirnArena,
+    .metatileAttributes = gMetatileAttributes_FirnArena,
+    .callback = InitTilesetAnim_SootopolisGym,
+};

@@ -435,3 +435,5 @@ const u16 gMetatiles_Schnee[] = INCBIN_U16("data/tilesets/secondary/schnee/metat
 const u16 gMetatileAttributes_Schnee[] = INCBIN_U16("data/tilesets/secondary/schnee/metatile_attributes.bin");
 const u16 gMetatiles_Wolkenpfad[] = INCBIN_U16("data/tilesets/secondary/wolkenpfad/metatiles.bin");
 const u16 gMetatileAttributes_Wolkenpfad[] = INCBIN_U16("data/tilesets/secondary/wolkenpfad/metatile_attributes.bin");
+const u16 gMetatiles_FirnArena[] = INCBIN_U16("data/tilesets/secondary/firn_arena/metatiles.bin");
+const u16 gMetatileAttributes_FirnArena[] = INCBIN_U16("data/tilesets/secondary/firn_arena/metatile_attributes.bin");
