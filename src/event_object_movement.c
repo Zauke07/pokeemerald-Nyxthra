@@ -888,6 +888,7 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_DP_YoungCouple,    OBJ_EVENT_PAL_TAG_DP_YOUNG_COUPLEF},
     {gObjectEventPal_DP_YoungCouple,    OBJ_EVENT_PAL_TAG_DP_YOUNG_COUPLEM},
     {gObjectEventPal_DP_Youngster,      OBJ_EVENT_PAL_TAG_DP_YOUNGSTER},
+    {gObjectEventPal_LenkaReif,         OBJ_EVENT_PAL_TAG_LENKA_REIF},
 #ifdef BUGFIX
     {NULL,                                  OBJ_EVENT_PAL_TAG_NONE},
 #else

@@ -949,6 +949,8 @@ const u32 gTrainerFrontPic_DP_School_Kid_M[] = INCBIN_U32("graphics/trainers/fro
 const u16 gTrainerPalette_DP_School_Kid_M[] = INCBIN_U16("graphics/trainers/palettes/DP_school_kid_m.gbapal");
 const u32 gTrainerFrontPic_DP_Scientist[] = INCBIN_U32("graphics/trainers/front_pics/DP_scientist.4bpp.smol");
 const u16 gTrainerPalette_DP_Scientist[] = INCBIN_U16("graphics/trainers/palettes/DP_scientist.gbapal");
+const u32 gTrainerFrontPic_LenkaReif[] = INCBIN_U32("graphics/trainers/front_pics/lenka_reif.4bpp.smol");
+const u16 gTrainerPalette_LenkaReif[] = INCBIN_U16("graphics/trainers/palettes/lenka_reif.gbapal");
 const u32 gTrainerFrontPic_DP_Skier_F[] = INCBIN_U32("graphics/trainers/front_pics/DP_skier_f.4bpp.smol");
 const u16 gTrainerPalette_DP_Skier_F[] = INCBIN_U16("graphics/trainers/palettes/DP_skier_f.gbapal");
 const u32 gTrainerFrontPic_DP_Skier_M[] = INCBIN_U32("graphics/trainers/front_pics/DP_skier_m.4bpp.smol");
@@ -2316,6 +2318,7 @@ const struct TrainerPicInfo gTrainerPicInfo[TRAINER_PIC_COUNT] =
     [TRAINER_PIC_DP_SCHOOL_KID_F] = { .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_DP_School_Kid_F, gTrainerPalette_DP_School_Kid_F) },
     [TRAINER_PIC_DP_SCHOOL_KID_M] = { .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_DP_School_Kid_M, gTrainerPalette_DP_School_Kid_M) },
     [TRAINER_PIC_DP_SCIENTIST] = { .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_DP_Scientist, gTrainerPalette_DP_Scientist) },
+    [TRAINER_PIC_LENKA_REIF] = { .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_LenkaReif, gTrainerPalette_LenkaReif) },
     [TRAINER_PIC_DP_SKIER_F] = { .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_DP_Skier_F, gTrainerPalette_DP_Skier_F) },
     [TRAINER_PIC_DP_SKIER_M] = { .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_DP_Skier_M, gTrainerPalette_DP_Skier_M) },
     [TRAINER_PIC_DP_SOCIALITE] = { .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_DP_Socialite, gTrainerPalette_DP_Socialite) },

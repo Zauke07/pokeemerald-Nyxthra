@@ -13820,6 +13820,25 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DP_Youngster = {
     .affineAnims = gDummySpriteAffineAnimTable,
 };
 
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LenkaReif = {
+    .tileTag = TAG_NONE,
+    .paletteTag = OBJ_EVENT_PAL_TAG_LENKA_REIF,
+    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
+    .size = 256,
+    .width = 16,
+    .height = 32,
+    .paletteSlot = PALSLOT_NPC_1,
+    .shadowSize = SHADOW_SIZE_M,
+    .inanimate = FALSE,
+    .compressed = FALSE,
+    .tracks = TRACKS_FOOT,
+    .oam = &gObjectEventBaseOam_16x32,
+    .subspriteTables = sOamTables_16x32,
+    .anims = sAnimTable_Standard,
+    .images = sPicTable_LenkaReif,
+    .affineAnims = gDummySpriteAffineAnimTable,
+};
+
 // CALEM (Nutzt Brendan-Grafiken als Platzhalter)
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_RivalCalemMachBike = {
     .tileTag = TAG_NONE,

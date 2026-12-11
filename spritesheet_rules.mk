@@ -6571,4 +6571,8 @@ $(OBJEVENTGFXDIR)/people/DP_young_couple_m.4bpp: %.4bpp: %.png
 $(OBJEVENTGFXDIR)/people/DP_youngster.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 2 -mheight 4
 
+# Nyxthra: Arenaleiterin Lenka Reif (Firnstadt)
+$(OBJEVENTGFXDIR)/people/lenka_reif.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 2 -mheight 4
+
 #End platinum

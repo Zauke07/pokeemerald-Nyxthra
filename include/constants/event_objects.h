@@ -959,6 +959,7 @@ enum
     OBJ_EVENT_GFX_JESSIE_ROCKET,
     OBJ_EVENT_GFX_LUGIA_SHADOW,
     OBJ_EVENT_GFX_BLACK_HOLE,
+    OBJ_EVENT_GFX_LENKA_REIF, // Nyxthra: Arenaleiterin Firnstadt
     
     NUM_OBJ_EVENT_GFX,
 };
@@ -1420,6 +1421,7 @@ enum
 #define OBJ_EVENT_PAL_TAG_BIG_SNORLAX             0x12B5
 #define OBJ_EVENT_PAL_TAG_JESSIE_ROCKET           0x12B6
 #define OBJ_EVENT_PAL_TAG_DARKRAI                 0x12B7
+#define OBJ_EVENT_PAL_TAG_LENKA_REIF              0x12F0 // Nyxthra
 
 #if OW_FOLLOWERS_POKEBALLS
 // Vanilla

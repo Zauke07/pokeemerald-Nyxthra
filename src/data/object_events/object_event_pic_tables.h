@@ -5572,6 +5572,10 @@ static const struct SpriteFrameImage sPicTable_DP_YoungCoupleM[] = {
 static const struct SpriteFrameImage sPicTable_DP_Youngster[] = {
     overworld_ascending_frames(gObjectEventPic_DP_Youngster, 2, 4),
 };
+
+static const struct SpriteFrameImage sPicTable_LenkaReif[] = {
+    overworld_ascending_frames(gObjectEventPic_LenkaReif, 2, 4),
+};
 //End Platinum
 
 static const struct SpriteFrameImage sPicTable_OldMan1[] = {
