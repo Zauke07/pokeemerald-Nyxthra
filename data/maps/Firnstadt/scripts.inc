@@ -45,10 +45,6 @@ Firnstadt_EventScript_ArenaSchild::
 	msgbox Firnstadt_Text_ArenaSchild, MSGBOX_SIGN
 	end
 
-Firnstadt_EventScript_ArenaTuer::
-	msgbox Firnstadt_Text_ArenaTuer, MSGBOX_SIGN
-	end
-
 Firnstadt_EventScript_Laden::
 	msgbox Firnstadt_Text_Laden, MSGBOX_SIGN
 	end
@@ -78,13 +74,9 @@ Firnstadt_Text_Ortsschild:
 	.string "Die Stadt im ewigen Schnee$"
 
 Firnstadt_Text_ArenaSchild:
-	.string "POKéMON-ARENA FIRNSTADT\n"
-	.string "Arenaleitung: ???\p"
-	.string "Wegen Bauarbeiten geschlossen!$"
-
-Firnstadt_Text_ArenaTuer:
-	.string "Die Tür ist mit Brettern vernagelt.\n"
-	.string "Die ARENA ist noch im Bau.$"
+	.string "Arena von Firnstadt -\n"
+	.string "Leiterin: Lenka Reif\p"
+	.string "“Eis hält nur, wo man es wärmt.”$"
 
 Firnstadt_Text_Laden:
 	.string "Ein Schild hängt an der Tür:\p"
@@ -96,12 +88,13 @@ Firnstadt_Text_Verschlossen:
 	.string "Niemand scheint zu Hause zu sein.$"
 
 Firnstadt_Text_Bauarbeiter:
-	.string "Halt, hier ist Baustelle!\p"
-	.string "Die ARENA von FIRNSTADT wird gerade\n"
-	.string "gebaut. Bei dem Schnee dauert das\l"
-	.string "leider etwas länger...\p"
-	.string "Komm später wieder, dann ist auch\n"
-	.string "der Arenaleiter da!$"
+	.string "Geschafft! Die Arena ist endlich\n"
+	.string "fertig und hat geöffnet!\p"
+	.string "Lenka Reif ist die neue Leiterin.\n"
+	.string "Drinnen wartet ein kniffliges Rätsel\l"
+	.string "aus Wärme und Licht auf dich.\p"
+	.string "Wir haben extra Wärmeplatten\n"
+	.string "eingebaut. Viel Glück!$"
 
 Firnstadt_Text_Alter:
 	.string "Hier oben schmilzt der Schnee nie.\p"
