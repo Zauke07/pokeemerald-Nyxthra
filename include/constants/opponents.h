@@ -4044,7 +4044,12 @@
 #define TRAINER_NYX_SCHNEE_4                (TRAINER_NYX_FIRST + 3)
 #define TRAINER_NYX_SCHNEE_5                (TRAINER_NYX_FIRST + 4)
 #define TRAINER_NYX_SCHNEE_6                (TRAINER_NYX_FIRST + 5)
-#define NYX_NEW_TRAINERS_COUNT              6
+#define TRAINER_NYX_FIRNGYM_1               (TRAINER_NYX_FIRST + 6)
+#define TRAINER_NYX_FIRNGYM_2               (TRAINER_NYX_FIRST + 7)
+#define TRAINER_NYX_FIRNGYM_3               (TRAINER_NYX_FIRST + 8)
+#define TRAINER_NYX_FIRNGYM_4               (TRAINER_NYX_FIRST + 9)
+#define TRAINER_NYX_LENKA                   (TRAINER_NYX_FIRST + 10)
+#define NYX_NEW_TRAINERS_COUNT              11
 // ---------------------------------------------------------------------------
 
 #if IS_FRLG

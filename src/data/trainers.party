@@ -74904,3 +74904,158 @@ IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Ancient Power
 - Ice Shard
 
+
+=== TRAINER_NYX_FIRNGYM_1 ===
+Name: Ella
+Class: Cooltrainer
+Pic: DP Skier F
+Gender: Female
+Music: Cool
+Double Battle: No
+AI: Check Bad Move / Try To Faint
+
+Glalie
+Level: 52
+IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+- Ice Fang
+- Crunch
+- Earthquake
+- Ice Shard
+
+Sealeo
+Level: 52
+IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+- Aurora Beam
+- Brine
+- Body Slam
+- Encore
+
+=== TRAINER_NYX_FIRNGYM_2 ===
+Name: Timo
+Class: Cooltrainer
+Pic: DP Skier M
+Gender: Male
+Music: Cool
+Double Battle: No
+AI: Check Bad Move / Try To Faint
+
+Weavile
+Level: 53
+IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+- Ice Punch
+- Night Slash
+- Low Kick
+- Ice Shard
+
+Beartic
+Level: 53
+IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+- Icicle Crash
+- Superpower
+- Aqua Jet
+- Swords Dance
+
+=== TRAINER_NYX_FIRNGYM_3 ===
+Name: Greta
+Class: Cooltrainer
+Pic: DP Ace Trainer Snow F
+Gender: Female
+Music: Cool
+Double Battle: No
+AI: Check Bad Move / Try To Faint
+
+Jynx
+Level: 54
+IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+- Lovely Kiss
+- Ice Beam
+- Psychic
+- Focus Blast
+
+Lapras
+Level: 54
+IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
+- Freeze-Dry
+- Surf
+- Thunderbolt
+- Sing
+
+=== TRAINER_NYX_FIRNGYM_4 ===
+Name: Sven
+Class: Cooltrainer
+Pic: DP Ace Trainer Snow M
+Gender: Male
+Music: Cool
+Double Battle: No
+AI: Check Bad Move / Try To Faint
+
+Cryogonal
+Level: 55
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Freeze-Dry
+- Recover
+- Rapid Spin
+- Reflect
+
+Glaceon
+Level: 55
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Ice Beam
+- Shadow Ball
+- Calm Mind
+- Water Pulse
+
+=== TRAINER_NYX_LENKA ===
+Name: Lenka
+Class: Leader
+Pic: Lenka Reif
+Gender: Female
+Music: Female
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+Froslass
+Level: 56
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+Ability: Cursed Body
+- Ice Beam
+- Shadow Ball
+- Will-O-Wisp
+- Ice Shard
+
+Cloyster @ White Herb
+Level: 56
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+Ability: Skill Link
+- Icicle Spear
+- Rock Blast
+- Shell Smash
+- Liquidation
+
+Abomasnow
+Level: 57
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+Ability: Snow Warning
+- Blizzard
+- Giga Drain
+- Earthquake
+- Ice Shard
+
+Avalugg
+Level: 58
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+Ability: Sturdy
+- Avalanche
+- Body Press
+- Iron Defense
+- Recover
+
+Mamoswine @ Never-Melt Ice
+Level: 61
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Thick Fat
+- Earthquake
+- Icicle Crash
+- Stone Edge
+- Ice Shard
