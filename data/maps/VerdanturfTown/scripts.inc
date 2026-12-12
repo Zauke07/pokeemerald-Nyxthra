@@ -126,4 +126,13 @@ VerdanturfTown_Text_RusturfTunnelSign::
 	.string "Laufen sind.\n"
 	.string "Baustopp wegen Heul-Attacken.”$"
 
+@ Nyxthra: Schild vor der Gewächshaus-Arena (Arena 12)
+VerdanturfTown_EventScript_GymSign::
+	msgbox VerdanturfTown_Text_GymSign, MSGBOX_SIGN
+	end
 
+VerdanturfTown_Text_GymSign:
+	.string "Gewächshaus-Arena von Wiesenflur -\n"
+	.string "Leiter: Boris Windhalm\p"
+	.string "“Der Wind trägt jeden Samen dorthin,\n"
+	.string "wo er wachsen soll.”$"
