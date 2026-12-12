@@ -437,3 +437,5 @@ const u16 gMetatiles_Wolkenpfad[] = INCBIN_U16("data/tilesets/secondary/wolkenpf
 const u16 gMetatileAttributes_Wolkenpfad[] = INCBIN_U16("data/tilesets/secondary/wolkenpfad/metatile_attributes.bin");
 const u16 gMetatiles_FirnArena[] = INCBIN_U16("data/tilesets/secondary/firn_arena/metatiles.bin");
 const u16 gMetatileAttributes_FirnArena[] = INCBIN_U16("data/tilesets/secondary/firn_arena/metatile_attributes.bin");
+const u16 gMetatiles_WerftArena[] = INCBIN_U16("data/tilesets/secondary/werft_arena/metatiles.bin");
+const u16 gMetatileAttributes_WerftArena[] = INCBIN_U16("data/tilesets/secondary/werft_arena/metatile_attributes.bin");

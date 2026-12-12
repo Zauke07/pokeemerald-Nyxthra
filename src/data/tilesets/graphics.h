@@ -3249,3 +3249,26 @@ const u16 gTilesetPalettes_FirnArena[][16] =
     INCGFX_U16("data/tilesets/secondary/firn_arena/palettes/14.pal", ".gbapal"),
     INCGFX_U16("data/tilesets/secondary/firn_arena/palettes/15.pal", ".gbapal"),
 };
+
+// Nyxthra: Arena Graphitport (Basis Sootopolis-Arena, Stahlhallen-Look + Werft-Raetsel)
+const u32 gTilesetTiles_WerftArena[] = INCGFX_U32("data/tilesets/secondary/werft_arena/tiles.png", ".4bpp.fastSmol", "-num_tiles 484 -Wnum_tiles");
+
+const u16 gTilesetPalettes_WerftArena[][16] =
+{
+    INCGFX_U16("data/tilesets/secondary/werft_arena/palettes/00.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/werft_arena/palettes/01.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/werft_arena/palettes/02.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/werft_arena/palettes/03.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/werft_arena/palettes/04.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/werft_arena/palettes/05.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/werft_arena/palettes/06.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/werft_arena/palettes/07.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/werft_arena/palettes/08.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/werft_arena/palettes/09.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/werft_arena/palettes/10.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/werft_arena/palettes/11.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/werft_arena/palettes/12.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/werft_arena/palettes/13.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/werft_arena/palettes/14.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/werft_arena/palettes/15.pal", ".gbapal"),
+};
