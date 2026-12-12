@@ -6579,4 +6579,8 @@ $(OBJEVENTGFXDIR)/people/lenka_reif.4bpp: %.4bpp: %.png
 $(OBJEVENTGFXDIR)/people/hagen_nietfeld.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 2 -mheight 4
 
+# Nyxthra: Arenaleiter Boris Windhalm (Wiesenflur)
+$(OBJEVENTGFXDIR)/people/boris_windhalm.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 2 -mheight 4
+
 #End platinum

@@ -75222,3 +75222,166 @@ Ability: Clear Body
 - Zen Headbutt
 - Earthquake
 - Bullet Punch
+
+=== TRAINER_NYX_VERDANTGYM_1 ===
+Name: Anton
+Class: Gardener
+Pic: DP Rancher
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+Venusaur @ Black Sludge
+Level: 117
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Chlorophyll
+- Giga Drain
+- Sludge Bomb
+- Earth Power
+- Sleep Powder
+
+Breloom @ Toxic Orb
+Level: 118
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Poison Heal
+- Spore
+- Seed Bomb
+- Mach Punch
+- Rock Tomb
+
+=== TRAINER_NYX_VERDANTGYM_2 ===
+Name: Theodor
+Class: Botanist
+Pic: DP Scientist
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+Roserade @ Focus Sash
+Level: 118
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Technician
+- Giga Drain
+- Sludge Bomb
+- Shadow Ball
+- Extrasensory
+
+Amoonguss @ Black Sludge
+Level: 119
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Regenerator
+- Spore
+- Giga Drain
+- Sludge Bomb
+- Clear Smog
+
+=== TRAINER_NYX_VERDANTGYM_3 ===
+Name: Ronja
+Class: Pkmn Ranger
+Pic: DP Pokemon Ranger F
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+Leafeon @ Life Orb
+Level: 119
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Chlorophyll
+- Leaf Blade
+- X-Scissor
+- Knock Off
+- Swords Dance
+
+Torterra @ Leftovers
+Level: 120
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Shell Armor
+- Wood Hammer
+- Earthquake
+- Stone Edge
+- Crunch
+
+=== TRAINER_NYX_VERDANTGYM_4 ===
+Name: Lavinia
+Class: Aroma Lady
+Pic: DP Aroma Lady
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+Meganium @ Leftovers
+Level: 120
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Leaf Guard
+- Petal Blizzard
+- Earthquake
+- Leech Seed
+- Synthesis
+
+Lilligant @ Life Orb
+Level: 121
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Own Tempo
+- Quiver Dance
+- Petal Dance
+- Sleep Powder
+- Energy Ball
+
+=== TRAINER_NYX_BORIS ===
+Name: Boris
+Class: Leader
+Pic: Boris Windhalm
+Gender: Male
+Music: Male
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+Shiftry @ Focus Sash
+Level: 121
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Chlorophyll
+- Leaf Blade
+- Knock Off
+- Sucker Punch
+- Swords Dance
+
+Exeggutor @ Sitrus Berry
+Level: 122
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Harvest
+- Giga Drain
+- Psychic
+- Sleep Powder
+- Leech Seed
+
+Tangrowth @ Rocky Helmet
+Level: 123
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Regenerator
+- Power Whip
+- Knock Off
+- Earthquake
+- Leech Seed
+
+Decidueye @ Choice Band
+Level: 124
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Long Reach
+- Spirit Shackle
+- Leaf Blade
+- Brave Bird
+- Sucker Punch
+
+Sceptile @ Life Orb
+Level: 126
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Unburden
+- Leaf Storm
+- Dragon Pulse
+- Focus Blast
+- Earthquake

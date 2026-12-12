@@ -961,6 +961,7 @@ enum
     OBJ_EVENT_GFX_BLACK_HOLE,
     OBJ_EVENT_GFX_LENKA_REIF, // Nyxthra: Arenaleiterin Firnstadt
     OBJ_EVENT_GFX_HAGEN_NIETFELD, // Nyxthra: Arenaleiter Graphitport
+    OBJ_EVENT_GFX_BORIS_WINDHALM, // Nyxthra: Arenaleiter Wiesenflur
     
     NUM_OBJ_EVENT_GFX,
 };
@@ -1424,6 +1425,7 @@ enum
 #define OBJ_EVENT_PAL_TAG_DARKRAI                 0x12B7
 #define OBJ_EVENT_PAL_TAG_LENKA_REIF              0x12F0 // Nyxthra
 #define OBJ_EVENT_PAL_TAG_HAGEN_NIETFELD          0x12F1 // Nyxthra
+#define OBJ_EVENT_PAL_TAG_BORIS_WINDHALM          0x12F2 // Nyxthra
 
 #if OW_FOLLOWERS_POKEBALLS
 // Vanilla

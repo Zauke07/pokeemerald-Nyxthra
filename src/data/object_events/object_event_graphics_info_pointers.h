@@ -409,6 +409,7 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DP_YoungCou
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DP_Youngster;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LenkaReif;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_HagenNietfeld;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_BorisWindhalm;
 
 // CALEM
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Calem;
@@ -1770,6 +1771,7 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_DP_YOUNGSTER] =               &gObjectEventGraphicsInfo_DP_Youngster,
     [OBJ_EVENT_GFX_LENKA_REIF] =                 &gObjectEventGraphicsInfo_LenkaReif,
     [OBJ_EVENT_GFX_HAGEN_NIETFELD] =             &gObjectEventGraphicsInfo_HagenNietfeld,
+    [OBJ_EVENT_GFX_BORIS_WINDHALM] =             &gObjectEventGraphicsInfo_BorisWindhalm,
     [OBJ_EVENT_GFX_CALEM_SURFING] = &gObjectEventGraphicsInfo_CalemSurfing,
     [OBJ_EVENT_GFX_CALEM_FIELD_MOVE] = &gObjectEventGraphicsInfo_CalemFieldMove,
     [OBJ_EVENT_GFX_CALEM_FISHING] = &gObjectEventGraphicsInfo_CalemFishing,

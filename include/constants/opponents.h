@@ -4054,7 +4054,12 @@
 #define TRAINER_NYX_SLATEGYM_3              (TRAINER_NYX_FIRST + 13)
 #define TRAINER_NYX_SLATEGYM_4              (TRAINER_NYX_FIRST + 14)
 #define TRAINER_NYX_HAGEN                   (TRAINER_NYX_FIRST + 15)
-#define NYX_NEW_TRAINERS_COUNT              16
+#define TRAINER_NYX_VERDANTGYM_1            (TRAINER_NYX_FIRST + 16)
+#define TRAINER_NYX_VERDANTGYM_2            (TRAINER_NYX_FIRST + 17)
+#define TRAINER_NYX_VERDANTGYM_3            (TRAINER_NYX_FIRST + 18)
+#define TRAINER_NYX_VERDANTGYM_4            (TRAINER_NYX_FIRST + 19)
+#define TRAINER_NYX_BORIS                   (TRAINER_NYX_FIRST + 20)
+#define NYX_NEW_TRAINERS_COUNT              21
 // ---------------------------------------------------------------------------
 
 #if IS_FRLG

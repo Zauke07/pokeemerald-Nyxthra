@@ -432,6 +432,7 @@ enum __attribute__((packed)) TrainerPicID
     TRAINER_PIC_PLASMA_GHETSIS,
     TRAINER_PIC_LENKA_REIF, // Nyxthra
     TRAINER_PIC_HAGEN_NIETFELD, // Nyxthra
+    TRAINER_PIC_BORIS_WINDHALM, // Nyxthra
     TRAINER_PIC_PLAYER_AVATAR,
     TRAINER_PIC_PLAYER_OPPOSITE_AVATAR,
 
@@ -876,6 +877,8 @@ enum TrainerClassID
     TRAINER_CLASS_CRANE_OPERATOR,  // Nyxthra: Kranfuehrer
     TRAINER_CLASS_SMITH,           // Nyxthra: Schmied
     TRAINER_CLASS_WELDER,          // Nyxthra: Schweisserin
+    TRAINER_CLASS_GARDENER,        // Nyxthra: Gaertner
+    TRAINER_CLASS_BOTANIST,        // Nyxthra: Botaniker
 
     TRAINER_CLASS_COUNT,
 };
