@@ -39,6 +39,7 @@ static void TilesetAnim_BattleFrontierOutsideEast(u16);
 static void TilesetAnim_Underwater(u16);
 static void TilesetAnim_SootopolisGym(u16);
 static void TilesetAnim_WerftArena(u16);
+static void TilesetAnim_WiesenArena(u16);
 static void TilesetAnim_Cave(u16);
 static void TilesetAnim_EliteFour(u16);
 static void TilesetAnim_MauvilleGym(u16);
@@ -472,6 +473,19 @@ const u16 *const gTilesetAnims_WerftArena_Molten[] = {
     gTilesetAnims_WerftArena_Molten_Frame3,
 };
 
+// Nyxthra: Arena Wiesenflur (Wassergraeben)
+const u16 gTilesetAnims_WiesenArena_Water_Frame0[] = INCGFX_U16("data/tilesets/secondary/wiesen_arena/anim/water/0.png", ".4bpp");
+const u16 gTilesetAnims_WiesenArena_Water_Frame1[] = INCGFX_U16("data/tilesets/secondary/wiesen_arena/anim/water/1.png", ".4bpp");
+const u16 gTilesetAnims_WiesenArena_Water_Frame2[] = INCGFX_U16("data/tilesets/secondary/wiesen_arena/anim/water/2.png", ".4bpp");
+const u16 gTilesetAnims_WiesenArena_Water_Frame3[] = INCGFX_U16("data/tilesets/secondary/wiesen_arena/anim/water/3.png", ".4bpp");
+
+const u16 *const gTilesetAnims_WiesenArena_Water[] = {
+    gTilesetAnims_WiesenArena_Water_Frame0,
+    gTilesetAnims_WiesenArena_Water_Frame1,
+    gTilesetAnims_WiesenArena_Water_Frame2,
+    gTilesetAnims_WiesenArena_Water_Frame3,
+};
+
 const u16 gTilesetAnims_EliteFour_FloorLight_Frame0[] = INCGFX_U16("data/tilesets/secondary/elite_four/anim/floor_light/0.png", ".4bpp");
 const u16 gTilesetAnims_EliteFour_FloorLight_Frame1[] = INCGFX_U16("data/tilesets/secondary/elite_four/anim/floor_light/1.png", ".4bpp");
 const u16 gTilesetAnims_EliteFour_WallLights_Frame0[] = INCGFX_U16("data/tilesets/secondary/elite_four/anim/wall_lights/0.png", ".4bpp");
@@ -825,6 +839,13 @@ void InitTilesetAnim_WerftArena(void)
     sSecondaryTilesetAnimCallback = TilesetAnim_WerftArena;
 }
 
+void InitTilesetAnim_WiesenArena(void)
+{
+    sSecondaryTilesetAnimCounter = 0;
+    sSecondaryTilesetAnimCounterMax = 240;
+    sSecondaryTilesetAnimCallback = TilesetAnim_WiesenArena;
+}
+
 void InitTilesetAnim_Cave(void)
 {
     sSecondaryTilesetAnimCounter = 0;
@@ -1117,6 +1138,15 @@ static void TilesetAnim_WerftArena(u16 timer)
         AppendTilesetAnimToBuffer(gTilesetAnims_WerftArena_Belts[(timer / 5) % 4], (u16 *)(BG_VRAM + TILE_OFFSET_4BPP(NUM_TILES_IN_PRIMARY + 184)), 16 * TILE_SIZE_4BPP);
     if (timer % 12 == 2)
         AppendTilesetAnimToBuffer(gTilesetAnims_WerftArena_Molten[(timer / 12) % 4], (u16 *)(BG_VRAM + TILE_OFFSET_4BPP(NUM_TILES_IN_PRIMARY + 200)), 8 * TILE_SIZE_4BPP);
+}
+
+static void TilesetAnim_WiesenArena(u16 timer)
+{
+    // Wasserfaelle der Sootopolis-Basis bleiben als Brunnen erhalten
+    if (timer % 8 == 0)
+        QueueAnimTiles_SootopolisGym_Waterfalls(timer / 8);
+    if (timer % 10 == 3)
+        AppendTilesetAnimToBuffer(gTilesetAnims_WiesenArena_Water[(timer / 10) % 4], (u16 *)(BG_VRAM + TILE_OFFSET_4BPP(NUM_TILES_IN_PRIMARY + 184)), 8 * TILE_SIZE_4BPP);
 }
 
 static void TilesetAnim_EliteFour(u16 timer)

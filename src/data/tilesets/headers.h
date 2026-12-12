@@ -1654,3 +1654,14 @@ const struct Tileset gTileset_WerftArena =
     .metatileAttributes = gMetatileAttributes_WerftArena,
     .callback = InitTilesetAnim_WerftArena,
 };
+
+const struct Tileset gTileset_WiesenArena =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_WiesenArena,
+    .palettes = gTilesetPalettes_WiesenArena,
+    .metatiles = gMetatiles_WiesenArena,
+    .metatileAttributes = gMetatileAttributes_WiesenArena,
+    .callback = InitTilesetAnim_WiesenArena,
+};
