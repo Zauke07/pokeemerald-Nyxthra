@@ -1546,3 +1546,13 @@ SlateportCity_Text_HarborEthanAfter:
 	.string "offen. Team ROCKET gibt nicht auf.\p"
 	.string "Vielleicht laufen wir uns wieder\n"
 	.string "über den Weg. Bis dann!$"
+
+@ Nyxthra: Schild vor der Werft-Arena (Arena 11)
+SlateportCity_EventScript_GymSign::
+	msgbox SlateportCity_Text_GymSign, MSGBOX_SIGN
+	end
+
+SlateportCity_Text_GymSign:
+	.string "Werft-Arena von Graphitport City -\n"
+	.string "Leiter: Hagen Nietfeld\p"
+	.string "“Eine Naht prüft man unter Last.”$"
