@@ -9800,6 +9800,17 @@
       "border_filepath": "data/layouts/Firnstadt_Gym/border.bin",
       "blockdata_filepath": "data/layouts/Firnstadt_Gym/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SLATEPORT_CITY_GYM",
+      "name": "SlateportCity_Gym_Layout",
+      "width": 21,
+      "height": 37,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_WerftArena",
+      "border_filepath": "data/layouts/SlateportCity_Gym/border.bin",
+      "blockdata_filepath": "data/layouts/SlateportCity_Gym/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

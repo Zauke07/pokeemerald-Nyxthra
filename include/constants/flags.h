@@ -721,7 +721,7 @@
 #define FLAG_FIRNGYM_GATE2  0x294 // Nyxthra: Arena Firnstadt
 #define FLAG_FIRNGYM_GATE3  0x295 // Nyxthra: Arena Firnstadt
 #define FLAG_FIRNGYM_GOT_TM  0x296 // Nyxthra: Arena Firnstadt
-#define FLAG_UNUSED_0x297  0x297 // Unused Flag
+#define FLAG_SLATEGYM_GOT_TM  0x297 // Nyxthra: Arena Graphitport, TM23 Eisenschweif erhalten
 #define FLAG_UNUSED_0x298  0x298 // Unused Flag
 #define FLAG_UNUSED_0x299  0x299 // Unused Flag
 #define FLAG_UNUSED_0x29A  0x29A // Unused Flag
