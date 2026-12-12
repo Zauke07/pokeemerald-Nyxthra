@@ -6575,4 +6575,8 @@ $(OBJEVENTGFXDIR)/people/DP_youngster.4bpp: %.4bpp: %.png
 $(OBJEVENTGFXDIR)/people/lenka_reif.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 2 -mheight 4
 
+# Nyxthra: Arenaleiter Hagen Nietfeld (Graphitport)
+$(OBJEVENTGFXDIR)/people/hagen_nietfeld.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 2 -mheight 4
+
 #End platinum

@@ -75059,3 +75059,166 @@ Ability: Thick Fat
 - Icicle Crash
 - Stone Edge
 - Ice Shard
+
+=== TRAINER_NYX_SLATEGYM_1 ===
+Name: Jonas
+Class: Shipwright
+Pic: DP Worker
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+Aggron @ Shuca Berry
+Level: 102
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Rock Head
+- Head Smash
+- Heavy Slam
+- Earthquake
+- Rock Polish
+
+Bronzong @ Leftovers
+Level: 103
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Levitate
+- Gyro Ball
+- Psychic
+- Earthquake
+- Stealth Rock
+
+=== TRAINER_NYX_SLATEGYM_2 ===
+Name: Kurt
+Class: Crane Operator
+Pic: Hiker
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+Magnezone @ Choice Specs
+Level: 103
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Magnet Pull
+- Thunderbolt
+- Flash Cannon
+- Volt Switch
+- Tri Attack
+
+Corviknight @ Leftovers
+Level: 104
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Pressure
+- Brave Bird
+- Iron Head
+- Bulk Up
+- Roost
+
+=== TRAINER_NYX_SLATEGYM_3 ===
+Name: Mareike
+Class: Welder
+Pic: DP Battle Girl
+Gender: Female
+Music: Intense
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+Skarmory @ Rocky Helmet
+Level: 104
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Sturdy
+- Brave Bird
+- Iron Head
+- Spikes
+- Roost
+
+Excadrill @ Life Orb
+Level: 105
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Mold Breaker
+- Iron Head
+- Earthquake
+- Rock Slide
+- Swords Dance
+
+=== TRAINER_NYX_SLATEGYM_4 ===
+Name: Ferdinand
+Class: Smith
+Pic: DP Black Belt
+Gender: Male
+Music: Intense
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+Lucario @ Life Orb
+Level: 105
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Inner Focus
+- Close Combat
+- Meteor Mash
+- Extreme Speed
+- Swords Dance
+
+Empoleon @ Sitrus Berry
+Level: 106
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Torrent
+- Hydro Pump
+- Flash Cannon
+- Ice Beam
+- Grass Knot
+
+=== TRAINER_NYX_HAGEN ===
+Name: Hagen
+Class: Leader
+Pic: Hagen Nietfeld
+Gender: Male
+Music: Male
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+Steelix @ Leftovers
+Level: 106
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Sturdy
+- Heavy Slam
+- Earthquake
+- Stone Edge
+- Stealth Rock
+
+Ferrothorn @ Rocky Helmet
+Level: 107
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Iron Barbs
+- Gyro Ball
+- Power Whip
+- Leech Seed
+- Spikes
+
+Klinklang @ Sitrus Berry
+Level: 108
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Clear Body
+- Shift Gear
+- Gear Grind
+- Wild Charge
+- Rock Slide
+
+Scizor @ Life Orb
+Level: 109
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Technician
+- Bullet Punch
+- U-turn
+- Superpower
+- Swords Dance
+
+Metagross @ Weakness Policy
+Level: 111
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Clear Body
+- Meteor Mash
+- Zen Headbutt
+- Earthquake
+- Bullet Punch
