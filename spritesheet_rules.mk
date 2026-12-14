@@ -6583,4 +6583,52 @@ $(OBJEVENTGFXDIR)/people/hagen_nietfeld.4bpp: %.4bpp: %.png
 $(OBJEVENTGFXDIR)/people/boris_windhalm.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 2 -mheight 4
 
+# Nyxthra: Werft-Trainer Gießer
+$(OBJEVENTGFXDIR)/people/werft_giesser.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 2 -mheight 4
+
+# Nyxthra: Werft-Trainer Schweißer
+$(OBJEVENTGFXDIR)/people/werft_schweisser.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 2 -mheight 4
+
+# Nyxthra: Werft-Trainer Gießerin
+$(OBJEVENTGFXDIR)/people/werft_giesserin.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 2 -mheight 4
+
+# Nyxthra: Werft-Trainer Hochöfner
+$(OBJEVENTGFXDIR)/people/werft_hochoefner.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 2 -mheight 4
+
+# Nyxthra: Werft-Trainer Werftarbeiter
+$(OBJEVENTGFXDIR)/people/werft_werftarbeiter.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 2 -mheight 4
+
+# Nyxthra: Werft-Trainer Kranführer
+$(OBJEVENTGFXDIR)/people/werft_kranfuehrer.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 2 -mheight 4
+
+# Nyxthra: Werft-Trainer Schweißerin
+$(OBJEVENTGFXDIR)/people/werft_schweisserin.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 2 -mheight 4
+
+# Nyxthra: Werft-Trainer Schmied
+$(OBJEVENTGFXDIR)/people/werft_schmied.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 2 -mheight 4
+
+# Nyxthra: Werft-Trainer Schiffsbauer
+$(OBJEVENTGFXDIR)/people/werft_schiffsbauer.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 2 -mheight 4
+
+# Nyxthra: Werft-Trainer Lotse
+$(OBJEVENTGFXDIR)/people/werft_lotse.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 2 -mheight 4
+
+# Nyxthra: Werft-Trainer Nieterin
+$(OBJEVENTGFXDIR)/people/werft_nieterin.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 2 -mheight 4
+
+# Nyxthra: Werft-Trainer Dockarbeiter
+$(OBJEVENTGFXDIR)/people/werft_dockarbeiter.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 2 -mheight 4
+
 #End platinum

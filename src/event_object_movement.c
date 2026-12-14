@@ -891,6 +891,18 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_LenkaReif,         OBJ_EVENT_PAL_TAG_LENKA_REIF},
     {gObjectEventPal_HagenNietfeld,     OBJ_EVENT_PAL_TAG_HAGEN_NIETFELD},
     {gObjectEventPal_BorisWindhalm,     OBJ_EVENT_PAL_TAG_BORIS_WINDHALM},
+    {gObjectEventPal_WerftGiesser, OBJ_EVENT_PAL_TAG_WERFT_GIESSER},
+    {gObjectEventPal_WerftSchweisser, OBJ_EVENT_PAL_TAG_WERFT_SCHWEISSER},
+    {gObjectEventPal_WerftGiesserin, OBJ_EVENT_PAL_TAG_WERFT_GIESSERIN},
+    {gObjectEventPal_WerftHochoefner, OBJ_EVENT_PAL_TAG_WERFT_HOCHOEFNER},
+    {gObjectEventPal_WerftWerftarbeiter, OBJ_EVENT_PAL_TAG_WERFT_WERFTARBEITER},
+    {gObjectEventPal_WerftKranfuehrer, OBJ_EVENT_PAL_TAG_WERFT_KRANFUEHRER},
+    {gObjectEventPal_WerftSchweisserin, OBJ_EVENT_PAL_TAG_WERFT_SCHWEISSERIN},
+    {gObjectEventPal_WerftSchmied, OBJ_EVENT_PAL_TAG_WERFT_SCHMIED},
+    {gObjectEventPal_WerftSchiffsbauer, OBJ_EVENT_PAL_TAG_WERFT_SCHIFFSBAUER},
+    {gObjectEventPal_WerftLotse, OBJ_EVENT_PAL_TAG_WERFT_LOTSE},
+    {gObjectEventPal_WerftNieterin, OBJ_EVENT_PAL_TAG_WERFT_NIETERIN},
+    {gObjectEventPal_WerftDockarbeiter, OBJ_EVENT_PAL_TAG_WERFT_DOCKARBEITER},
 #ifdef BUGFIX
     {NULL,                                  OBJ_EVENT_PAL_TAG_NONE},
 #else

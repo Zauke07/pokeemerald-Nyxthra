@@ -955,6 +955,30 @@ const u32 gTrainerFrontPic_HagenNietfeld[] = INCBIN_U32("graphics/trainers/front
 const u16 gTrainerPalette_HagenNietfeld[] = INCBIN_U16("graphics/trainers/palettes/hagen_nietfeld.gbapal");
 const u32 gTrainerFrontPic_BorisWindhalm[] = INCBIN_U32("graphics/trainers/front_pics/boris_windhalm.4bpp.smol");
 const u16 gTrainerPalette_BorisWindhalm[] = INCBIN_U16("graphics/trainers/palettes/boris_windhalm.gbapal");
+const u32 gTrainerFrontPic_WerftGiesser[] = INCBIN_U32("graphics/trainers/front_pics/werft_giesser.4bpp.smol");
+const u16 gTrainerPalette_WerftGiesser[] = INCBIN_U16("graphics/trainers/palettes/werft_giesser.gbapal");
+const u32 gTrainerFrontPic_WerftSchweisser[] = INCBIN_U32("graphics/trainers/front_pics/werft_schweisser.4bpp.smol");
+const u16 gTrainerPalette_WerftSchweisser[] = INCBIN_U16("graphics/trainers/palettes/werft_schweisser.gbapal");
+const u32 gTrainerFrontPic_WerftGiesserin[] = INCBIN_U32("graphics/trainers/front_pics/werft_giesserin.4bpp.smol");
+const u16 gTrainerPalette_WerftGiesserin[] = INCBIN_U16("graphics/trainers/palettes/werft_giesserin.gbapal");
+const u32 gTrainerFrontPic_WerftHochoefner[] = INCBIN_U32("graphics/trainers/front_pics/werft_hochoefner.4bpp.smol");
+const u16 gTrainerPalette_WerftHochoefner[] = INCBIN_U16("graphics/trainers/palettes/werft_hochoefner.gbapal");
+const u32 gTrainerFrontPic_WerftWerftarbeiter[] = INCBIN_U32("graphics/trainers/front_pics/werft_werftarbeiter.4bpp.smol");
+const u16 gTrainerPalette_WerftWerftarbeiter[] = INCBIN_U16("graphics/trainers/palettes/werft_werftarbeiter.gbapal");
+const u32 gTrainerFrontPic_WerftKranfuehrer[] = INCBIN_U32("graphics/trainers/front_pics/werft_kranfuehrer.4bpp.smol");
+const u16 gTrainerPalette_WerftKranfuehrer[] = INCBIN_U16("graphics/trainers/palettes/werft_kranfuehrer.gbapal");
+const u32 gTrainerFrontPic_WerftSchweisserin[] = INCBIN_U32("graphics/trainers/front_pics/werft_schweisserin.4bpp.smol");
+const u16 gTrainerPalette_WerftSchweisserin[] = INCBIN_U16("graphics/trainers/palettes/werft_schweisserin.gbapal");
+const u32 gTrainerFrontPic_WerftSchmied[] = INCBIN_U32("graphics/trainers/front_pics/werft_schmied.4bpp.smol");
+const u16 gTrainerPalette_WerftSchmied[] = INCBIN_U16("graphics/trainers/palettes/werft_schmied.gbapal");
+const u32 gTrainerFrontPic_WerftSchiffsbauer[] = INCBIN_U32("graphics/trainers/front_pics/werft_schiffsbauer.4bpp.smol");
+const u16 gTrainerPalette_WerftSchiffsbauer[] = INCBIN_U16("graphics/trainers/palettes/werft_schiffsbauer.gbapal");
+const u32 gTrainerFrontPic_WerftLotse[] = INCBIN_U32("graphics/trainers/front_pics/werft_lotse.4bpp.smol");
+const u16 gTrainerPalette_WerftLotse[] = INCBIN_U16("graphics/trainers/palettes/werft_lotse.gbapal");
+const u32 gTrainerFrontPic_WerftNieterin[] = INCBIN_U32("graphics/trainers/front_pics/werft_nieterin.4bpp.smol");
+const u16 gTrainerPalette_WerftNieterin[] = INCBIN_U16("graphics/trainers/palettes/werft_nieterin.gbapal");
+const u32 gTrainerFrontPic_WerftDockarbeiter[] = INCBIN_U32("graphics/trainers/front_pics/werft_dockarbeiter.4bpp.smol");
+const u16 gTrainerPalette_WerftDockarbeiter[] = INCBIN_U16("graphics/trainers/palettes/werft_dockarbeiter.gbapal");
 const u32 gTrainerFrontPic_DP_Skier_F[] = INCBIN_U32("graphics/trainers/front_pics/DP_skier_f.4bpp.smol");
 const u16 gTrainerPalette_DP_Skier_F[] = INCBIN_U16("graphics/trainers/palettes/DP_skier_f.gbapal");
 const u32 gTrainerFrontPic_DP_Skier_M[] = INCBIN_U32("graphics/trainers/front_pics/DP_skier_m.4bpp.smol");
@@ -2325,6 +2349,18 @@ const struct TrainerPicInfo gTrainerPicInfo[TRAINER_PIC_COUNT] =
     [TRAINER_PIC_LENKA_REIF] = { .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_LenkaReif, gTrainerPalette_LenkaReif) },
     [TRAINER_PIC_HAGEN_NIETFELD] = { .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_HagenNietfeld, gTrainerPalette_HagenNietfeld) },
     [TRAINER_PIC_BORIS_WINDHALM] = { .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_BorisWindhalm, gTrainerPalette_BorisWindhalm) },
+    [TRAINER_PIC_WERFT_GIESSER] = { .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_WerftGiesser, gTrainerPalette_WerftGiesser) },
+    [TRAINER_PIC_WERFT_SCHWEISSER] = { .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_WerftSchweisser, gTrainerPalette_WerftSchweisser) },
+    [TRAINER_PIC_WERFT_GIESSERIN] = { .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_WerftGiesserin, gTrainerPalette_WerftGiesserin) },
+    [TRAINER_PIC_WERFT_HOCHOEFNER] = { .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_WerftHochoefner, gTrainerPalette_WerftHochoefner) },
+    [TRAINER_PIC_WERFT_WERFTARBEITER] = { .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_WerftWerftarbeiter, gTrainerPalette_WerftWerftarbeiter) },
+    [TRAINER_PIC_WERFT_KRANFUEHRER] = { .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_WerftKranfuehrer, gTrainerPalette_WerftKranfuehrer) },
+    [TRAINER_PIC_WERFT_SCHWEISSERIN] = { .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_WerftSchweisserin, gTrainerPalette_WerftSchweisserin) },
+    [TRAINER_PIC_WERFT_SCHMIED] = { .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_WerftSchmied, gTrainerPalette_WerftSchmied) },
+    [TRAINER_PIC_WERFT_SCHIFFSBAUER] = { .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_WerftSchiffsbauer, gTrainerPalette_WerftSchiffsbauer) },
+    [TRAINER_PIC_WERFT_LOTSE] = { .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_WerftLotse, gTrainerPalette_WerftLotse) },
+    [TRAINER_PIC_WERFT_NIETERIN] = { .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_WerftNieterin, gTrainerPalette_WerftNieterin) },
+    [TRAINER_PIC_WERFT_DOCKARBEITER] = { .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_WerftDockarbeiter, gTrainerPalette_WerftDockarbeiter) },
     [TRAINER_PIC_DP_SKIER_F] = { .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_DP_Skier_F, gTrainerPalette_DP_Skier_F) },
     [TRAINER_PIC_DP_SKIER_M] = { .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_DP_Skier_M, gTrainerPalette_DP_Skier_M) },
     [TRAINER_PIC_DP_SOCIALITE] = { .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_DP_Socialite, gTrainerPalette_DP_Socialite) },

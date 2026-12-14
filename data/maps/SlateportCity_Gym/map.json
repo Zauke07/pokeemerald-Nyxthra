@@ -31,7 +31,7 @@
     },
     {
       "local_id": "LOCALID_SLATEGYM_JONAS",
-      "graphics_id": "OBJ_EVENT_GFX_DP_WORKER",
+      "graphics_id": "OBJ_EVENT_GFX_WERFT_GIESSER",
       "x": 16,
       "y": 23,
       "elevation": 3,
@@ -45,7 +45,7 @@
     },
     {
       "local_id": "LOCALID_SLATEGYM_KURT",
-      "graphics_id": "OBJ_EVENT_GFX_HIKER",
+      "graphics_id": "OBJ_EVENT_GFX_WERFT_SCHWEISSER",
       "x": 5,
       "y": 17,
       "elevation": 3,
@@ -59,7 +59,7 @@
     },
     {
       "local_id": "LOCALID_SLATEGYM_MAREIKE",
-      "graphics_id": "OBJ_EVENT_GFX_DP_BATTLE_GIRL",
+      "graphics_id": "OBJ_EVENT_GFX_WERFT_GIESSERIN",
       "x": 23,
       "y": 14,
       "elevation": 3,
@@ -73,7 +73,7 @@
     },
     {
       "local_id": "LOCALID_SLATEGYM_FERDINAND",
-      "graphics_id": "OBJ_EVENT_GFX_DP_BLACK_BELT",
+      "graphics_id": "OBJ_EVENT_GFX_WERFT_HOCHOEFNER",
       "x": 10,
       "y": 4,
       "elevation": 3,

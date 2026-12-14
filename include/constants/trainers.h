@@ -433,6 +433,18 @@ enum __attribute__((packed)) TrainerPicID
     TRAINER_PIC_LENKA_REIF, // Nyxthra
     TRAINER_PIC_HAGEN_NIETFELD, // Nyxthra
     TRAINER_PIC_BORIS_WINDHALM, // Nyxthra
+    TRAINER_PIC_WERFT_GIESSER, // Nyxthra: Werft-Trainer
+    TRAINER_PIC_WERFT_SCHWEISSER, // Nyxthra: Werft-Trainer
+    TRAINER_PIC_WERFT_GIESSERIN, // Nyxthra: Werft-Trainer
+    TRAINER_PIC_WERFT_HOCHOEFNER, // Nyxthra: Werft-Trainer
+    TRAINER_PIC_WERFT_WERFTARBEITER, // Nyxthra: Werft-Trainer
+    TRAINER_PIC_WERFT_KRANFUEHRER, // Nyxthra: Werft-Trainer
+    TRAINER_PIC_WERFT_SCHWEISSERIN, // Nyxthra: Werft-Trainer
+    TRAINER_PIC_WERFT_SCHMIED, // Nyxthra: Werft-Trainer
+    TRAINER_PIC_WERFT_SCHIFFSBAUER, // Nyxthra: Werft-Trainer
+    TRAINER_PIC_WERFT_LOTSE, // Nyxthra: Werft-Trainer
+    TRAINER_PIC_WERFT_NIETERIN, // Nyxthra: Werft-Trainer
+    TRAINER_PIC_WERFT_DOCKARBEITER, // Nyxthra: Werft-Trainer
     TRAINER_PIC_PLAYER_AVATAR,
     TRAINER_PIC_PLAYER_OPPOSITE_AVATAR,
 
@@ -879,6 +891,14 @@ enum TrainerClassID
     TRAINER_CLASS_WELDER,          // Nyxthra: Schweisserin
     TRAINER_CLASS_GARDENER,        // Nyxthra: Gaertner
     TRAINER_CLASS_BOTANIST,        // Nyxthra: Botaniker
+    TRAINER_CLASS_GIESSER, // Nyxthra: Gießer
+    TRAINER_CLASS_SCHWEISSER, // Nyxthra: Schweißer
+    TRAINER_CLASS_GIESSERIN, // Nyxthra: Gießerin
+    TRAINER_CLASS_HOCHOEFNER, // Nyxthra: Hochöfner
+    TRAINER_CLASS_SCHIFFSBAUER, // Nyxthra: Schiffsbauer
+    TRAINER_CLASS_LOTSE, // Nyxthra: Lotse
+    TRAINER_CLASS_NIETERIN, // Nyxthra: Nieterin
+    TRAINER_CLASS_DOCKARBEITER, // Nyxthra: Dockarbeiter
 
     TRAINER_CLASS_COUNT,
 };

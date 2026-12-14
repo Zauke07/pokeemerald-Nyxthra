@@ -410,6 +410,18 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DP_Youngste
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LenkaReif;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_HagenNietfeld;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_BorisWindhalm;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_WerftGiesser;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_WerftSchweisser;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_WerftGiesserin;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_WerftHochoefner;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_WerftWerftarbeiter;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_WerftKranfuehrer;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_WerftSchweisserin;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_WerftSchmied;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_WerftSchiffsbauer;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_WerftLotse;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_WerftNieterin;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_WerftDockarbeiter;
 
 // CALEM
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Calem;
@@ -1772,6 +1784,18 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_LENKA_REIF] =                 &gObjectEventGraphicsInfo_LenkaReif,
     [OBJ_EVENT_GFX_HAGEN_NIETFELD] =             &gObjectEventGraphicsInfo_HagenNietfeld,
     [OBJ_EVENT_GFX_BORIS_WINDHALM] =             &gObjectEventGraphicsInfo_BorisWindhalm,
+    [OBJ_EVENT_GFX_WERFT_GIESSER] = &gObjectEventGraphicsInfo_WerftGiesser,
+    [OBJ_EVENT_GFX_WERFT_SCHWEISSER] = &gObjectEventGraphicsInfo_WerftSchweisser,
+    [OBJ_EVENT_GFX_WERFT_GIESSERIN] = &gObjectEventGraphicsInfo_WerftGiesserin,
+    [OBJ_EVENT_GFX_WERFT_HOCHOEFNER] = &gObjectEventGraphicsInfo_WerftHochoefner,
+    [OBJ_EVENT_GFX_WERFT_WERFTARBEITER] = &gObjectEventGraphicsInfo_WerftWerftarbeiter,
+    [OBJ_EVENT_GFX_WERFT_KRANFUEHRER] = &gObjectEventGraphicsInfo_WerftKranfuehrer,
+    [OBJ_EVENT_GFX_WERFT_SCHWEISSERIN] = &gObjectEventGraphicsInfo_WerftSchweisserin,
+    [OBJ_EVENT_GFX_WERFT_SCHMIED] = &gObjectEventGraphicsInfo_WerftSchmied,
+    [OBJ_EVENT_GFX_WERFT_SCHIFFSBAUER] = &gObjectEventGraphicsInfo_WerftSchiffsbauer,
+    [OBJ_EVENT_GFX_WERFT_LOTSE] = &gObjectEventGraphicsInfo_WerftLotse,
+    [OBJ_EVENT_GFX_WERFT_NIETERIN] = &gObjectEventGraphicsInfo_WerftNieterin,
+    [OBJ_EVENT_GFX_WERFT_DOCKARBEITER] = &gObjectEventGraphicsInfo_WerftDockarbeiter,
     [OBJ_EVENT_GFX_CALEM_SURFING] = &gObjectEventGraphicsInfo_CalemSurfing,
     [OBJ_EVENT_GFX_CALEM_FIELD_MOVE] = &gObjectEventGraphicsInfo_CalemFieldMove,
     [OBJ_EVENT_GFX_CALEM_FISHING] = &gObjectEventGraphicsInfo_CalemFishing,

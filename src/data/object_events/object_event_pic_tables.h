@@ -5584,6 +5584,54 @@ static const struct SpriteFrameImage sPicTable_HagenNietfeld[] = {
 static const struct SpriteFrameImage sPicTable_BorisWindhalm[] = {
     overworld_ascending_frames(gObjectEventPic_BorisWindhalm, 2, 4),
 };
+
+static const struct SpriteFrameImage sPicTable_WerftGiesser[] = {
+    overworld_ascending_frames(gObjectEventPic_WerftGiesser, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_WerftSchweisser[] = {
+    overworld_ascending_frames(gObjectEventPic_WerftSchweisser, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_WerftGiesserin[] = {
+    overworld_ascending_frames(gObjectEventPic_WerftGiesserin, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_WerftHochoefner[] = {
+    overworld_ascending_frames(gObjectEventPic_WerftHochoefner, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_WerftWerftarbeiter[] = {
+    overworld_ascending_frames(gObjectEventPic_WerftWerftarbeiter, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_WerftKranfuehrer[] = {
+    overworld_ascending_frames(gObjectEventPic_WerftKranfuehrer, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_WerftSchweisserin[] = {
+    overworld_ascending_frames(gObjectEventPic_WerftSchweisserin, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_WerftSchmied[] = {
+    overworld_ascending_frames(gObjectEventPic_WerftSchmied, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_WerftSchiffsbauer[] = {
+    overworld_ascending_frames(gObjectEventPic_WerftSchiffsbauer, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_WerftLotse[] = {
+    overworld_ascending_frames(gObjectEventPic_WerftLotse, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_WerftNieterin[] = {
+    overworld_ascending_frames(gObjectEventPic_WerftNieterin, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_WerftDockarbeiter[] = {
+    overworld_ascending_frames(gObjectEventPic_WerftDockarbeiter, 2, 4),
+};
 //End Platinum
 
 static const struct SpriteFrameImage sPicTable_OldMan1[] = {

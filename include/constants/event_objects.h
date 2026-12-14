@@ -962,6 +962,18 @@ enum
     OBJ_EVENT_GFX_LENKA_REIF, // Nyxthra: Arenaleiterin Firnstadt
     OBJ_EVENT_GFX_HAGEN_NIETFELD, // Nyxthra: Arenaleiter Graphitport
     OBJ_EVENT_GFX_BORIS_WINDHALM, // Nyxthra: Arenaleiter Wiesenflur
+    OBJ_EVENT_GFX_WERFT_GIESSER, // Nyxthra: Werft-Trainer
+    OBJ_EVENT_GFX_WERFT_SCHWEISSER, // Nyxthra: Werft-Trainer
+    OBJ_EVENT_GFX_WERFT_GIESSERIN, // Nyxthra: Werft-Trainer
+    OBJ_EVENT_GFX_WERFT_HOCHOEFNER, // Nyxthra: Werft-Trainer
+    OBJ_EVENT_GFX_WERFT_WERFTARBEITER, // Nyxthra: Werft-Trainer
+    OBJ_EVENT_GFX_WERFT_KRANFUEHRER, // Nyxthra: Werft-Trainer
+    OBJ_EVENT_GFX_WERFT_SCHWEISSERIN, // Nyxthra: Werft-Trainer
+    OBJ_EVENT_GFX_WERFT_SCHMIED, // Nyxthra: Werft-Trainer
+    OBJ_EVENT_GFX_WERFT_SCHIFFSBAUER, // Nyxthra: Werft-Trainer
+    OBJ_EVENT_GFX_WERFT_LOTSE, // Nyxthra: Werft-Trainer
+    OBJ_EVENT_GFX_WERFT_NIETERIN, // Nyxthra: Werft-Trainer
+    OBJ_EVENT_GFX_WERFT_DOCKARBEITER, // Nyxthra: Werft-Trainer
     
     NUM_OBJ_EVENT_GFX,
 };
@@ -1426,6 +1438,18 @@ enum
 #define OBJ_EVENT_PAL_TAG_LENKA_REIF              0x12F0 // Nyxthra
 #define OBJ_EVENT_PAL_TAG_HAGEN_NIETFELD          0x12F1 // Nyxthra
 #define OBJ_EVENT_PAL_TAG_BORIS_WINDHALM          0x12F2 // Nyxthra
+#define OBJ_EVENT_PAL_TAG_WERFT_GIESSER             0x12F3 // Nyxthra
+#define OBJ_EVENT_PAL_TAG_WERFT_SCHWEISSER          0x12F4 // Nyxthra
+#define OBJ_EVENT_PAL_TAG_WERFT_GIESSERIN           0x12F5 // Nyxthra
+#define OBJ_EVENT_PAL_TAG_WERFT_HOCHOEFNER          0x12F6 // Nyxthra
+#define OBJ_EVENT_PAL_TAG_WERFT_WERFTARBEITER       0x12F7 // Nyxthra
+#define OBJ_EVENT_PAL_TAG_WERFT_KRANFUEHRER         0x12F8 // Nyxthra
+#define OBJ_EVENT_PAL_TAG_WERFT_SCHWEISSERIN        0x12F9 // Nyxthra
+#define OBJ_EVENT_PAL_TAG_WERFT_SCHMIED             0x12FA // Nyxthra
+#define OBJ_EVENT_PAL_TAG_WERFT_SCHIFFSBAUER        0x12FB // Nyxthra
+#define OBJ_EVENT_PAL_TAG_WERFT_LOTSE               0x12FC // Nyxthra
+#define OBJ_EVENT_PAL_TAG_WERFT_NIETERIN            0x12FD // Nyxthra
+#define OBJ_EVENT_PAL_TAG_WERFT_DOCKARBEITER        0x12FE // Nyxthra
 
 #if OW_FOLLOWERS_POKEBALLS
 // Vanilla

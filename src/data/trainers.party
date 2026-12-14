@@ -75062,8 +75062,8 @@ Ability: Thick Fat
 
 === TRAINER_NYX_SLATEGYM_1 ===
 Name: Jonas
-Class: Shipwright
-Pic: DP Worker
+Class: Giesser
+Pic: Werft Giesser
 Gender: Male
 Music: Hiker
 Double Battle: No
@@ -75089,8 +75089,8 @@ Ability: Levitate
 
 === TRAINER_NYX_SLATEGYM_2 ===
 Name: Kurt
-Class: Crane Operator
-Pic: Hiker
+Class: Schweisser
+Pic: Werft Schweisser
 Gender: Male
 Music: Hiker
 Double Battle: No
@@ -75116,8 +75116,8 @@ Ability: Pressure
 
 === TRAINER_NYX_SLATEGYM_3 ===
 Name: Mareike
-Class: Welder
-Pic: DP Battle Girl
+Class: Giesserin
+Pic: Werft Giesserin
 Gender: Female
 Music: Intense
 Double Battle: No
@@ -75143,8 +75143,8 @@ Ability: Mold Breaker
 
 === TRAINER_NYX_SLATEGYM_4 ===
 Name: Ferdinand
-Class: Smith
-Pic: DP Black Belt
+Class: Hochoefner
+Pic: Werft Hochoefner
 Gender: Male
 Music: Intense
 Double Battle: No
