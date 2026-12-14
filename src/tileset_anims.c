@@ -1137,7 +1137,7 @@ static void TilesetAnim_WerftArena(u16 timer)
     if (timer % 5 == 1)
         AppendTilesetAnimToBuffer(gTilesetAnims_WerftArena_Belts[(timer / 5) % 4], (u16 *)(BG_VRAM + TILE_OFFSET_4BPP(NUM_TILES_IN_PRIMARY + 184)), 16 * TILE_SIZE_4BPP);
     if (timer % 12 == 2)
-        AppendTilesetAnimToBuffer(gTilesetAnims_WerftArena_Molten[(timer / 12) % 4], (u16 *)(BG_VRAM + TILE_OFFSET_4BPP(NUM_TILES_IN_PRIMARY + 200)), 8 * TILE_SIZE_4BPP);
+        AppendTilesetAnimToBuffer(gTilesetAnims_WerftArena_Molten[(timer / 12) % 4], (u16 *)(BG_VRAM + TILE_OFFSET_4BPP(NUM_TILES_IN_PRIMARY + 200)), 12 * TILE_SIZE_4BPP);
 }
 
 static void TilesetAnim_WiesenArena(u16 timer)

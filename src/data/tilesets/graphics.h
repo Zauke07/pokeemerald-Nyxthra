@@ -3251,7 +3251,7 @@ const u16 gTilesetPalettes_FirnArena[][16] =
 };
 
 // Nyxthra: Arena Graphitport (Basis Sootopolis-Arena, Stahlhallen-Look + Werft-Raetsel)
-const u32 gTilesetTiles_WerftArena[] = INCGFX_U32("data/tilesets/secondary/werft_arena/tiles.png", ".4bpp.fastSmol", "-num_tiles 484 -Wnum_tiles");
+const u32 gTilesetTiles_WerftArena[] = INCGFX_U32("data/tilesets/secondary/werft_arena/tiles.png", ".4bpp.fastSmol", "-num_tiles 224 -Wnum_tiles");
 
 const u16 gTilesetPalettes_WerftArena[][16] =
 {
