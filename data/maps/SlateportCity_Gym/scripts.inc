@@ -226,7 +226,7 @@ SlateportCity_Gym_Text_JonasIntro:
 	.string "gehst, musst du an mir vorbei!$"
 
 SlateportCity_Gym_Text_JonasDefeat:
-	.string "Da ist mir glatt der Hammer aus\n"
+	.string "Da ist mir glatt die Gießpfanne\n"
 	.string "der Hand gefallen…$"
 
 SlateportCity_Gym_Text_JonasPost:
@@ -234,13 +234,18 @@ SlateportCity_Gym_Text_JonasPost:
 	.string "Parkbucht. Probier es ruhig aus!$"
 
 SlateportCity_Gym_Text_KurtIntro:
-	.string "Ich steuere hier die Kräne. Und dich\n"
-	.string "steuere ich gleich auch!$"
+	.string "Vorsicht, Funkenflug! Ich bin\n"
+	.string "Schweißer, und meine Pokémon\l"
+	.string "glühen heißer als jeder Lichtbogen!$"
 
 SlateportCity_Gym_Text_KurtDefeat:
-	.string "Kurs verloren, Last abgeworfen…$"
+	.string "Meine Schweißnaht ist gerissen…\n"
+	.string "Du hast sauberer geschweißt!$"
 
 SlateportCity_Gym_Text_KurtPost:
+	.string "Eine Schweißnaht hält nur, wenn\n"
+	.string "man sie sauber zieht. Genauso musst\l"
+	.string "du deinen Weg hier planen.\p"
 	.string "Die Drehscheibe am Hubband schickt\n"
 	.string "dich nach Norden, wenn du den Hebel\l"
 	.string "umlegst.\p"
@@ -249,10 +254,11 @@ SlateportCity_Gym_Text_KurtPost:
 
 SlateportCity_Gym_Text_MareikeIntro:
 	.string "Bis hierher hast du es geschafft?\n"
-	.string "Dann prüfe ich jetzt deine Naht!$"
+	.string "Dann gieße ich dir jetzt ein!$"
 
 SlateportCity_Gym_Text_MareikeDefeat:
-	.string "Die Naht hält… aber meine nicht.$"
+	.string "Ausgekühlt… Mein Stahl war\n"
+	.string "wohl noch nicht hart genug.$"
 
 SlateportCity_Gym_Text_MareikePost:
 	.string "Der Magnet hier an der Wand holt den\n"
@@ -262,11 +268,12 @@ SlateportCity_Gym_Text_FerdinandIntro:
 	.string "Über die Schmelzrinne bist du also\n"
 	.string "gekommen. Respekt!\p"
 	.string "Aber Hagen bekommst du nur zu sehen,\n"
-	.string "wenn du an meinem Amboss vorbeikommst!$"
+	.string "wenn du die Glut meines Hochofens\l"
+	.string "überstehst!$"
 
 SlateportCity_Gym_Text_FerdinandDefeat:
-	.string "Du hast mich weichgeklopft wie\n"
-	.string "glühendes Eisen…$"
+	.string "Ausgeglüht wie Schlacke aus\n"
+	.string "dem Hochofen… Stark!$"
 
 SlateportCity_Gym_Text_FerdinandPost:
 	.string "Hagen redet nicht viel. Aber wenn er\n"
