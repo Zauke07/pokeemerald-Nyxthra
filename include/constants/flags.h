@@ -723,12 +723,12 @@
 #define FLAG_FIRNGYM_GOT_TM  0x296 // Nyxthra: Arena Firnstadt
 #define FLAG_SLATEGYM_GOT_TM  0x297 // Nyxthra: Arena Graphitport, TM23 Eisenschweif erhalten
 #define FLAG_VERDANTGYM_GOT_TM  0x298 // Nyxthra: Arena Wiesenflur, TM89 Grasfeld erhalten
-#define FLAG_UNUSED_0x299  0x299 // Unused Flag
-#define FLAG_UNUSED_0x29A  0x29A // Unused Flag
-#define FLAG_UNUSED_0x29B  0x29B // Unused Flag
-#define FLAG_UNUSED_0x29C  0x29C // Unused Flag
-#define FLAG_UNUSED_0x29D  0x29D // Unused Flag
-#define FLAG_UNUSED_0x29E  0x29E // Unused Flag
+#define FLAG_ITEM_BRANDUNGSGROTTE_LIFE_ORB 0x299 // Nyxthra: Item-Ball
+#define FLAG_ITEM_BRANDUNGSGROTTE_ABILITY_PATCH 0x29A // Nyxthra: Item-Ball
+#define FLAG_ITEM_BRANDUNGSGROTTE_GOLD_BOTTLE_CAP 0x29B // Nyxthra: Item-Ball
+#define FLAG_ITEM_STERNENHOEHLE_CHOICE_SPECS 0x29C // Nyxthra: Item-Ball
+#define FLAG_ITEM_STERNENHOEHLE_CHOICE_BAND 0x29D // Nyxthra: Item-Ball
+#define FLAG_ITEM_STERNENHOEHLE_LEFTOVERS 0x29E // Nyxthra: Item-Ball
 #define FLAG_UNUSED_0x29F  0x29F // Unused Flag
 #define FLAG_UNUSED_0x2A0  0x2A0 // Unused Flag
 #define FLAG_UNUSED_0x2A1  0x2A1 // Unused Flag

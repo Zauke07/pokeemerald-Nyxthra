@@ -1879,6 +1879,8 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/maps/Firnpfad/scripts.inc"
 	.include "data/maps/Route136/scripts.inc"
 	.include "data/maps/Route137/scripts.inc"
+	.include "data/maps/Sternenhoehle/scripts.inc"
+	.include "data/maps/Brandungsgrotte/scripts.inc"
 	.include "data/maps/Route135/scripts.inc"
 	.include "data/maps/Wissenssee/scripts.inc"
 	.include "data/maps/Firnstadt/scripts.inc"

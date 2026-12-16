@@ -1833,6 +1833,22 @@
       "y": 14,
       "width": 2,
       "height": 1
+    },
+    {
+      "id": "MAPSEC_BRANDUNGSGROTTE",
+      "name": "Brandungsgrotte",
+      "x": 15,
+      "y": 14,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "MAPSEC_STERNENHOEHLE",
+      "name": "Sternenhöhle",
+      "x": 14,
+      "y": 14,
+      "width": 1,
+      "height": 1
     }
   ]
 }

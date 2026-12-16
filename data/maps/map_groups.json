@@ -516,7 +516,9 @@
     "Route119_Mistery",
     "GraniteCave_B5F",
     "GraniteCave_B6F",
-    "FieryPath_Chamber"
+    "FieryPath_Chamber",
+    "Brandungsgrotte",
+    "Sternenhoehle"
   ],
   "gMapGroup_IndoorDynamic": [
     "SecretBase_RedCave1",
