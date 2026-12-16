@@ -147,7 +147,10 @@
     "Wolkenpfad",
     "Firnpfad",
     "Wissenssee",
-    "Firnstadt"
+    "Firnstadt",
+    "Route135",
+    "Route136",
+    "Route137"
   ],
   "gMapGroup_IndoorLittleroot": [
     "LittlerootTown_BrendansHouse_1F",

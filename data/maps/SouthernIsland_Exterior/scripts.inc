@@ -19,6 +19,7 @@ SouthernIsland_Exterior_EventScript_Sailor::
 	hideobjectat LOCALID_SOUTHERN_ISLAND_SAILOR, MAP_SOUTHERN_ISLAND_EXTERIOR
 	setvar VAR_0x8004, LOCALID_SOUTHERN_ISLAND_SS_TIDAL
 	call Common_EventScript_FerryDepartIsland
+	setflag FLAG_HIDE_SOUTHERN_ISLAND_SHIP
 	warp MAP_LILYCOVE_CITY_HARBOR, 8, 11
 	waitstate
 	release
