@@ -1,6 +1,6 @@
 """Add trainers to the Nyx extended trainer range (see docs/nyxthra/trainer_flags.md).
 
-    add_trainers([{const, name, cls, pic, gender, music, mons: [(species, level[, item])], double?}])
+    add_trainers([{const, name, cls, pic, gender, music, mons: [(species, level[, item])], double?, ivs?, items?}])
     trainer_script(map, label, const, intro_lines, defeat_lines, after_lines) -> (script, texts)
 """
 import re, os
@@ -18,12 +18,14 @@ def add_trainers(trainers):
         if re.search(rf"#define {t['const']}\b", s): continue
         new_defs += f"#define {t['const']:<35s} (TRAINER_NYX_FIRST + {count})\n"; count += 1
         block = [f"=== {t['const']} ===", f"Name: {t['name']}", f"Class: {t['cls']}", f"Pic: {t['pic']}",
-                 f"Gender: {t['gender']}", f"Music: {t['music']}",
-                 f"Double Battle: {'Yes' if t.get('double') else 'No'}",
+                 f"Gender: {t['gender']}", f"Music: {t['music']}"]
+        if t.get("items"): block.append(f"Items: {t['items']}")
+        block += [f"Double Battle: {'Yes' if t.get('double') else 'No'}",
                  "AI: Check Bad Move / Try To Faint / Check Viability"]
         for mon in t["mons"]:
             head = f"{mon[0]} @ {mon[2]}" if len(mon) > 2 and mon[2] else mon[0]
-            block += ["", head, f"Level: {mon[1]}", "IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe"]
+            iv = t.get("ivs", 20)
+            block += ["", head, f"Level: {mon[1]}", f"IVs: {iv} HP / {iv} Atk / {iv} Def / {iv} SpA / {iv} SpD / {iv} Spe"]
         party = party.rstrip("\n") + "\n\n" + "\n".join(block) + "\n"
     assert count <= NYX_CAPACITY, f"Nyx-Trainer-Kapazitaet ueberschritten: {count}"
     s = re.sub(r"(#define NYX_NEW_TRAINERS_COUNT\s+)\d+", lambda m: f"{new_defs}{m.group(1)}{count}", s)

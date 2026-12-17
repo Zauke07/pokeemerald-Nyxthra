@@ -152,7 +152,8 @@
     "Route136",
     "Route137",
     "Route138",
-    "Perlhafen"
+    "Perlhafen",
+    "Nebelriff"
   ],
   "gMapGroup_IndoorLittleroot": [
     "LittlerootTown_BrendansHouse_1F",
@@ -529,7 +530,10 @@
     "GraniteCave_B6F",
     "FieryPath_Chamber",
     "Brandungsgrotte",
-    "Sternenhoehle"
+    "Sternenhoehle",
+    "Allianzbasis_Eingang",
+    "Allianzbasis_Labor",
+    "Allianzbasis_Maschinenhalle"
   ],
   "gMapGroup_IndoorDynamic": [
     "SecretBase_RedCave1",

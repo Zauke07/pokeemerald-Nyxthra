@@ -9899,6 +9899,17 @@
       "border_filepath": "data/layouts/Perlhafen/border.bin",
       "blockdata_filepath": "data/layouts/Perlhafen/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_NEBELRIFF",
+      "name": "Nebelriff_Layout",
+      "width": 48,
+      "height": 40,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Lilycove",
+      "border_filepath": "data/layouts/Nebelriff/border.bin",
+      "blockdata_filepath": "data/layouts/Nebelriff/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

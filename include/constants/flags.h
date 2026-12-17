@@ -733,18 +733,18 @@
 #define FLAG_DUELLBERG_ACTIVE 0x2A0 // Nyxthra: im Duellberg-Bereich/Ruheraum (kein Speichern, kein Blackout)
 #define FLAG_DUELLBERG_CHAMPION 0x2A1 // Nyxthra: Brandon im Duellberg besiegt
 #define FLAG_DUELLBERG_SHINY 0x2A2 // Nyxthra: Duellberg-Shiny (Grandiras) abgeholt
-#define FLAG_UNUSED_0x2A3  0x2A3 // Unused Flag
-#define FLAG_UNUSED_0x2A4  0x2A4 // Unused Flag
-#define FLAG_UNUSED_0x2A5  0x2A5 // Unused Flag
-#define FLAG_UNUSED_0x2A6  0x2A6 // Unused Flag
-#define FLAG_UNUSED_0x2A7  0x2A7 // Unused Flag
-#define FLAG_UNUSED_0x2A8  0x2A8 // Unused Flag
-#define FLAG_UNUSED_0x2A9  0x2A9 // Unused Flag
-#define FLAG_UNUSED_0x2AA  0x2AA // Unused Flag
-#define FLAG_UNUSED_0x2AB  0x2AB // Unused Flag
-#define FLAG_UNUSED_0x2AC  0x2AC // Unused Flag
-#define FLAG_UNUSED_0x2AD  0x2AD // Unused Flag
-#define FLAG_UNUSED_0x2AE  0x2AE // Unused Flag
+#define FLAG_ALLIANZ_PLASMA_DONE 0x2A3 // Nyxthra: Herzsperre-Allianz
+#define FLAG_ALLIANZ_FLARE_DONE 0x2A4 // Nyxthra: Herzsperre-Allianz
+#define FLAG_ALLIANZ_GALACTIC_DONE 0x2A5 // Nyxthra: Herzsperre-Allianz
+#define FLAG_ALLIANZ_BESIEGT 0x2A6 // Nyxthra: Herzsperre-Allianz
+#define FLAG_HIDE_ALLIANZ_PLASMA 0x2A7 // Nyxthra: Herzsperre-Allianz
+#define FLAG_HIDE_ALLIANZ_FLARE 0x2A8 // Nyxthra: Herzsperre-Allianz
+#define FLAG_HIDE_ALLIANZ_GALACTIC 0x2A9 // Nyxthra: Herzsperre-Allianz
+#define FLAG_HIDE_LIGA_WACHE 0x2AA // Nyxthra: Herzsperre-Allianz
+#define FLAG_HIDE_ALLIANZ_JUPITER 0x2AB // Nyxthra: Herzsperre-Allianz
+#define FLAG_HIDE_ALLIANZ_GCIS 0x2AC // Nyxthra: Herzsperre-Allianz
+#define FLAG_ITEM_ALLIANZBASIS_EXPERT_BELT 0x2AD // Nyxthra: Herzsperre-Allianz
+#define FLAG_ITEM_ALLIANZBASIS_WEAKNESS_POLICY 0x2AE // Nyxthra: Herzsperre-Allianz
 #define FLAG_UNUSED_0x2AF  0x2AF // Unused Flag
 #define FLAG_UNUSED_0x2B0  0x2B0 // Unused Flag
 #define FLAG_UNUSED_0x2B1  0x2B1 // Unused Flag

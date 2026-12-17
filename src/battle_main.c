@@ -382,6 +382,12 @@ const struct TrainerClass gTrainerClasses[TRAINER_CLASS_COUNT] =
     [TRAINER_CLASS_JESSIE_ROCKET] = { _("Team Rocket"), 10, BALL_ULTRA },
     [TRAINER_CLASS_ROCKET_ADMIN] = { _("Rocket Vors."), 10 },
     [TRAINER_CLASS_ROCKET_LEADER] = { _("Rocket Boss"), 20, BALL_MASTER },
+    [TRAINER_CLASS_TEAM_GALACTIC_LEADER] = { _("Galactic-Boss"), 20, BALL_ULTRA },
+    [TRAINER_CLASS_GALACTIC_ADMIN] = { _("Commander"), 15, BALL_ULTRA },
+    [TRAINER_CLASS_TEAM_PLASMA] = { _("Team Plasma"), 10, BALL_ULTRA },
+    [TRAINER_CLASS_PLASMA_BOSS] = { _("Plasma-Boss"), 20, BALL_ULTRA },
+    [TRAINER_CLASS_TEAM_FLARE] = { _("Team Flare"), 10, BALL_ULTRA },
+    [TRAINER_CLASS_FLARE_BOSS] = { _("Flare-Boss"), 20, BALL_ULTRA },
 
     [TRAINER_CLASS_YOUNGSTER_FRLG] =       { _("Teenager"), 4 },
     [TRAINER_CLASS_BUG_CATCHER_FRLG] =     { _("Käfersammler"), 3 },

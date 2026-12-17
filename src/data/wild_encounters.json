@@ -37972,6 +37972,95 @@
               }
             ]
           }
+        },
+        {
+          "map": "MAP_NEBELRIFF",
+          "base_label": "gNebelriff",
+          "water_mons": {
+            "encounter_rate": 4,
+            "mons": [
+              {
+                "min_level": 40,
+                "max_level": 44,
+                "species": "SPECIES_JELLICENT"
+              },
+              {
+                "min_level": 42,
+                "max_level": 46,
+                "species": "SPECIES_KABUTOPS"
+              },
+              {
+                "min_level": 42,
+                "max_level": 46,
+                "species": "SPECIES_TOXAPEX"
+              },
+              {
+                "min_level": 44,
+                "max_level": 48,
+                "species": "SPECIES_SWANNA"
+              },
+              {
+                "min_level": 45,
+                "max_level": 49,
+                "species": "SPECIES_OMASTAR"
+              }
+            ]
+          },
+          "fishing_mons": {
+            "encounter_rate": 30,
+            "mons": [
+              {
+                "min_level": 32,
+                "max_level": 36,
+                "species": "SPECIES_SEISMITOAD"
+              },
+              {
+                "min_level": 32,
+                "max_level": 36,
+                "species": "SPECIES_GASTRODON_EAST"
+              },
+              {
+                "min_level": 36,
+                "max_level": 40,
+                "species": "SPECIES_JELLICENT"
+              },
+              {
+                "min_level": 36,
+                "max_level": 40,
+                "species": "SPECIES_CLAWITZER"
+              },
+              {
+                "min_level": 36,
+                "max_level": 40,
+                "species": "SPECIES_SWANNA"
+              },
+              {
+                "min_level": 42,
+                "max_level": 46,
+                "species": "SPECIES_TOXAPEX"
+              },
+              {
+                "min_level": 42,
+                "max_level": 46,
+                "species": "SPECIES_KABUTOPS"
+              },
+              {
+                "min_level": 42,
+                "max_level": 46,
+                "species": "SPECIES_CARRACOSTA"
+              },
+              {
+                "min_level": 44,
+                "max_level": 48,
+                "species": "SPECIES_POLITOED"
+              },
+              {
+                "min_level": 46,
+                "max_level": 50,
+                "species": "SPECIES_KINGDRA"
+              }
+            ]
+          }
         }
       ]
     },

@@ -899,6 +899,11 @@ enum TrainerClassID
     TRAINER_CLASS_LOTSE, // Nyxthra: Lotse
     TRAINER_CLASS_NIETERIN, // Nyxthra: Nieterin
     TRAINER_CLASS_DOCKARBEITER, // Nyxthra: Dockarbeiter
+    TRAINER_CLASS_GALACTIC_ADMIN, // Nyxthra: Galactic-Commander
+    TRAINER_CLASS_TEAM_PLASMA,    // Nyxthra: Herzsperre-Allianz
+    TRAINER_CLASS_PLASMA_BOSS,
+    TRAINER_CLASS_TEAM_FLARE,
+    TRAINER_CLASS_FLARE_BOSS,
 
     TRAINER_CLASS_COUNT,
 };

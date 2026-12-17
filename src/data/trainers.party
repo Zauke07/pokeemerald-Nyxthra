@@ -78311,3 +78311,606 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 REGIGIGAS @ Weakness Policy
 Level: 200
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+
+=== TRAINER_NYX_ALLIANZ_PLASMA_1 ===
+Name: Rüpel
+Class: Team Plasma
+Pic: Plasma Grunt M
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+LIEPARD
+Level: 44
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+WATCHOG
+Level: 44
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SEISMITOAD
+Level: 45
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+=== TRAINER_NYX_ALLIANZ_PLASMA_2 ===
+Name: Rüpel
+Class: Team Plasma
+Pic: Plasma Grunt F
+Gender: Female
+Music: Suspicious
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+GARBODOR
+Level: 45
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SCRAFTY
+Level: 45
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+=== TRAINER_NYX_ALLIANZ_PLASMA_3 ===
+Name: Rüpel
+Class: Team Plasma
+Pic: Plasma Grunt M
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+KROOKODILE
+Level: 46
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+COFAGRIGUS
+Level: 45
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+LIEPARD
+Level: 45
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+=== TRAINER_NYX_ALLIANZ_GCIS_1 ===
+Name: G-Cis
+Class: Plasma Boss
+Pic: Plasma Ghetsis
+Gender: Male
+Music: Intense
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+COFAGRIGUS @ Sitrus Berry
+Level: 47
+IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+
+SEISMITOAD
+Level: 47
+IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+
+EELEKTROSS @ Leftovers
+Level: 48
+IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+
+ZWEILOUS @ Life Orb
+Level: 50
+IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+
+=== TRAINER_NYX_ALLIANZ_FLARE_1 ===
+Name: Rüpel
+Class: Team Flare
+Pic: Flare Grunt M
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+HOUNDOOM
+Level: 45
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+PYROAR
+Level: 45
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+=== TRAINER_NYX_ALLIANZ_FLARE_2 ===
+Name: Rüpel
+Class: Team Flare
+Pic: Flare Grunt F
+Gender: Female
+Music: Suspicious
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+MALAMAR
+Level: 46
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SWALOT
+Level: 46
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+MANECTRIC
+Level: 46
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+=== TRAINER_NYX_ALLIANZ_FLARE_3 ===
+Name: Rüpel
+Class: Team Flare
+Pic: Flare Grunt M
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+MIGHTYENA
+Level: 46
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+TOXICROAK
+Level: 46
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+HOUNDOOM
+Level: 47
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+=== TRAINER_NYX_ALLIANZ_FLORDELIS_1 ===
+Name: Flordelis
+Class: Flare Boss
+Pic: Flare Lysandre
+Gender: Male
+Music: Intense
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+PYROAR @ Charcoal
+Level: 48
+IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+
+TALONFLAME
+Level: 48
+IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+
+HONCHKROW @ Sitrus Berry
+Level: 48
+IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+
+GYARADOS @ Leftovers
+Level: 49
+IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+
+=== TRAINER_NYX_ALLIANZ_GALACTIC_1 ===
+Name: Rüpel
+Class: Team Galactic
+Pic: Galactic Grunt M
+Gender: Male
+Music: Galactic
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+SKUNTANK
+Level: 46
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+GOLBAT
+Level: 46
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+=== TRAINER_NYX_ALLIANZ_GALACTIC_2 ===
+Name: Rüpel
+Class: Team Galactic
+Pic: Galactic Grunt F
+Gender: Female
+Music: Galactic
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+PURUGLY
+Level: 47
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+BRONZONG
+Level: 47
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+=== TRAINER_NYX_ALLIANZ_GALACTIC_3 ===
+Name: Rüpel
+Class: Team Galactic
+Pic: Galactic Grunt M
+Gender: Male
+Music: Galactic
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+TOXICROAK
+Level: 47
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+CROBAT
+Level: 47
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SKUNTANK
+Level: 48
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+=== TRAINER_NYX_ALLIANZ_SATURN ===
+Name: Saturn
+Class: Galactic Admin
+Pic: DP Saturn
+Gender: Male
+Music: Galactic
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+ALAKAZAM
+Level: 49
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+
+BRONZONG
+Level: 49
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+
+TOXICROAK @ Black Sludge
+Level: 50
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+
+=== TRAINER_NYX_ALLIANZ_MARS ===
+Name: Mars
+Class: Galactic Admin
+Pic: DP Mars
+Gender: Female
+Music: Galactic
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+BRONZONG
+Level: 49
+IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+
+CROBAT @ Sitrus Berry
+Level: 50
+IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+
+PURUGLY
+Level: 50
+IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+
+MISMAGIUS @ Spell Tag
+Level: 50
+IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
+
+=== TRAINER_NYX_ALLIANZ_BASIS_1 ===
+Name: Rüpel
+Class: Team Plasma
+Pic: Plasma Grunt M
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+KROOKODILE
+Level: 48
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SCRAFTY
+Level: 48
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+GARBODOR
+Level: 48
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+=== TRAINER_NYX_ALLIANZ_BASIS_2 ===
+Name: Rüpel
+Class: Team Galactic
+Pic: Galactic Grunt F
+Gender: Female
+Music: Galactic
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+PURUGLY
+Level: 48
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SKUNTANK
+Level: 49
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+=== TRAINER_NYX_ALLIANZ_BASIS_3 ===
+Name: Rüpel
+Class: Team Flare
+Pic: Flare Grunt M
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+PYROAR
+Level: 48
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+HOUNDOOM
+Level: 49
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+MIGHTYENA
+Level: 48
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+=== TRAINER_NYX_ALLIANZ_BASIS_4 ===
+Name: Rüpel
+Class: Team Flare
+Pic: Flare Grunt F
+Gender: Female
+Music: Suspicious
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+MALAMAR
+Level: 49
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+MANECTRIC
+Level: 49
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+=== TRAINER_NYX_ALLIANZ_BASIS_5 ===
+Name: Rüpel
+Class: Team Plasma
+Pic: Plasma Grunt F
+Gender: Female
+Music: Suspicious
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+LIEPARD
+Level: 49
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SEISMITOAD
+Level: 49
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+COFAGRIGUS
+Level: 49
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+=== TRAINER_NYX_ALLIANZ_BASIS_6 ===
+Name: Rüpel
+Class: Team Galactic
+Pic: Galactic Grunt M
+Gender: Male
+Music: Galactic
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+CROBAT
+Level: 49
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+BRONZONG
+Level: 49
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+TOXICROAK
+Level: 49
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+=== TRAINER_NYX_ALLIANZ_BASIS_7 ===
+Name: Rüpel
+Class: Team Flare
+Pic: Flare Grunt M
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+SWALOT
+Level: 49
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+TOXICROAK
+Level: 50
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+=== TRAINER_NYX_ALLIANZ_BASIS_8 ===
+Name: Rüpel
+Class: Team Galactic
+Pic: Galactic Grunt F
+Gender: Female
+Music: Galactic
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+BRONZONG
+Level: 50
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+PURUGLY
+Level: 50
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+=== TRAINER_NYX_ALLIANZ_BASIS_9 ===
+Name: Rüpel
+Class: Team Plasma
+Pic: Plasma Grunt M
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+EELEKTROSS
+Level: 50
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+WATCHOG
+Level: 49
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+KROOKODILE
+Level: 50
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+=== TRAINER_NYX_ALLIANZ_BASIS_10 ===
+Name: Rüpel
+Class: Team Galactic
+Pic: Galactic Grunt M
+Gender: Male
+Music: Galactic
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+SKUNTANK
+Level: 50
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+GOLBAT
+Level: 50
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+HONCHKROW
+Level: 50
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+=== TRAINER_NYX_ALLIANZ_BASIS_11 ===
+Name: Rüpel
+Class: Team Plasma
+Pic: Plasma Grunt F
+Gender: Female
+Music: Suspicious
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+GARBODOR
+Level: 50
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+LIEPARD
+Level: 50
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+SCRAFTY
+Level: 50
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+
+=== TRAINER_NYX_ALLIANZ_JUPITER ===
+Name: Jupiter
+Class: Galactic Admin
+Pic: DP Jupiter
+Gender: Female
+Music: Galactic
+Items: Hyper Potion / Hyper Potion
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+BANETTE
+Level: 51
+IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
+
+SKUNTANK @ Black Sludge
+Level: 52
+IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
+
+BRONZONG
+Level: 52
+IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
+
+CROBAT @ Sitrus Berry
+Level: 53
+IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
+
+=== TRAINER_NYX_ALLIANZ_FLORDELIS_2 ===
+Name: Flordelis
+Class: Flare Boss
+Pic: Flare Lysandre
+Gender: Male
+Music: Intense
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+PYROAR @ Charcoal
+Level: 52
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+
+MIENSHAO
+Level: 52
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+
+HONCHKROW @ Sitrus Berry
+Level: 52
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+
+TYRANTRUM
+Level: 53
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+
+GYARADOS @ Leftovers
+Level: 53
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+
+=== TRAINER_NYX_ALLIANZ_GCIS_2 ===
+Name: G-Cis
+Class: Plasma Boss
+Pic: Plasma Ghetsis
+Gender: Male
+Music: Intense
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+COFAGRIGUS
+Level: 52
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+
+SEISMITOAD @ Sitrus Berry
+Level: 52
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+
+EELEKTROSS @ Leftovers
+Level: 53
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+
+BISHARP
+Level: 53
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+
+ZWEILOUS @ Life Orb
+Level: 54
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+
+=== TRAINER_NYX_ALLIANZ_ZYRUS ===
+Name: Zyrus
+Class: Team Galactic Leader
+Pic: Galactic Cyrus
+Gender: Male
+Music: Galactic
+Items: Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+HOUNDOOM
+Level: 53
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+
+HONCHKROW @ Sitrus Berry
+Level: 54
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+
+CROBAT
+Level: 54
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+
+GYARADOS @ Leftovers
+Level: 54
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+
+WEAVILE @ Life Orb
+Level: 55
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe

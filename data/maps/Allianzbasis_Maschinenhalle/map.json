@@ -1,0 +1,154 @@
+{
+  "id": "MAP_ALLIANZBASIS_MASCHINENHALLE",
+  "name": "Allianzbasis_Maschinenhalle",
+  "layout": "LAYOUT_AQUA_HIDEOUT_UNUSED_RUBY_MAP3",
+  "music": "MUS_DP_GALACTIC_HQ",
+  "region_map_section": "MAPSEC_NEBELRIFF",
+  "requires_flash": false,
+  "weather": "WEATHER_NONE",
+  "map_type": "MAP_TYPE_UNDERGROUND",
+  "allow_cycling": false,
+  "allow_escaping": false,
+  "allow_running": true,
+  "show_map_name": true,
+  "battle_scene": "MAP_BATTLE_SCENE_AQUA",
+  "connections": null,
+  "object_events": [
+    {
+      "graphics_id": "OBJ_EVENT_GFX_TEAM_GALACTIC_GRUNT_M",
+      "x": 24,
+      "y": 7,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_sight_or_berry_tree_id": "4",
+      "script": "Allianzbasis_Maschinenhalle_EventScript_Ruepel10",
+      "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_TEAM_PLASMA_GRUNT_F",
+      "x": 28,
+      "y": 11,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_sight_or_berry_tree_id": "4",
+      "script": "Allianzbasis_Maschinenhalle_EventScript_Ruepel11",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_ALLIANZ_JUPITER",
+      "graphics_id": "OBJ_EVENT_GFX_DP_JUPITER",
+      "x": 17,
+      "y": 13,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Allianzbasis_Maschinenhalle_EventScript_Jupiter",
+      "flag": "FLAG_HIDE_ALLIANZ_JUPITER"
+    },
+    {
+      "local_id": "LOCALID_ALLIANZ_GCIS",
+      "graphics_id": "OBJ_EVENT_GFX_TEAM_PLASMA_GHETSIS",
+      "x": 2,
+      "y": 14,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Allianzbasis_Maschinenhalle_EventScript_Duo",
+      "flag": "FLAG_HIDE_ALLIANZ_GCIS"
+    },
+    {
+      "local_id": "LOCALID_ALLIANZ_FLORDELIS",
+      "graphics_id": "OBJ_EVENT_GFX_TEAM_FLARE_LYSANDER",
+      "x": 1,
+      "y": 15,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Allianzbasis_Maschinenhalle_EventScript_Duo",
+      "flag": "FLAG_HIDE_ALLIANZ_GCIS"
+    },
+    {
+      "local_id": "LOCALID_ALLIANZ_ZYRUS",
+      "graphics_id": "OBJ_EVENT_GFX_TEAM_GALACTIC_CYRUS",
+      "x": 31,
+      "y": 18,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Allianzbasis_Maschinenhalle_EventScript_Zyrus",
+      "flag": "FLAG_ALLIANZ_BESIEGT"
+    },
+    {
+      "local_id": "LOCALID_ALLIANZ_LATIAS",
+      "graphics_id": "OBJ_EVENT_GFX_LATIAS",
+      "x": 30,
+      "y": 20,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "0x0",
+      "flag": "FLAG_ALLIANZ_BESIEGT"
+    }
+  ],
+  "warp_events": [
+    {
+      "x": 18,
+      "y": 1,
+      "elevation": 3,
+      "dest_map": "MAP_ALLIANZBASIS_LABOR",
+      "dest_warp_id": "1"
+    },
+    {
+      "x": 17,
+      "y": 13,
+      "elevation": 3,
+      "dest_map": "MAP_ALLIANZBASIS_MASCHINENHALLE",
+      "dest_warp_id": "2"
+    },
+    {
+      "x": 12,
+      "y": 13,
+      "elevation": 3,
+      "dest_map": "MAP_ALLIANZBASIS_MASCHINENHALLE",
+      "dest_warp_id": "1"
+    },
+    {
+      "x": 2,
+      "y": 14,
+      "elevation": 3,
+      "dest_map": "MAP_ALLIANZBASIS_MASCHINENHALLE",
+      "dest_warp_id": "4"
+    },
+    {
+      "x": 31,
+      "y": 16,
+      "elevation": 3,
+      "dest_map": "MAP_ALLIANZBASIS_MASCHINENHALLE",
+      "dest_warp_id": "3"
+    }
+  ],
+  "coord_events": [],
+  "bg_events": [],
+  "region": "REGION_HOENN"
+}

@@ -5338,6 +5338,16 @@ u16 GetBattleBGM(void)
             return MUS_VS_CHAMPION;
         case TRAINER_CLASS_TEAM_GALACTIC:
             return MUS_DP_VS_GALACTIC;
+        case TRAINER_CLASS_TEAM_GALACTIC_LEADER:
+            return MUS_DP_VS_GALACTIC_BOSS;
+        case TRAINER_CLASS_GALACTIC_ADMIN:
+            return MUS_DP_VS_GALACTIC_COMMANDER;
+        case TRAINER_CLASS_PLASMA_BOSS:
+        case TRAINER_CLASS_FLARE_BOSS:
+            return MUS_VS_AQUA_MAGMA_LEADER;
+        case TRAINER_CLASS_TEAM_PLASMA:
+        case TRAINER_CLASS_TEAM_FLARE:
+            return MUS_VS_AQUA_MAGMA;
         case TRAINER_CLASS_ASH:
             return MUS_DP_VS_CHAMPION;
         default:

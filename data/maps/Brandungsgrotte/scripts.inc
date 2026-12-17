@@ -1,5 +1,10 @@
 Brandungsgrotte_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, Brandungsgrotte_OnTransitionAllianz
 	.byte 0
+
+Brandungsgrotte_OnTransitionAllianz:
+	call Allianz_EventScript_SetzeFlags
+	end
 
 @ --- Trainer ---
 Brandungsgrotte_EventScript_Bernd::
@@ -50,4 +55,105 @@ Brandungsgrotte_Text_KenjiDefeat:
 Brandungsgrotte_Text_KenjiAfter:
 	.string "Wer gegen das Meer kämpft,\n"
 	.string "lernt Demut.$"
+
+@ === Allianz (generiert: build_allianz.py) ===
+Brandungsgrotte_EventScript_AllianzRuepel1::
+	trainerbattle_single TRAINER_NYX_ALLIANZ_FLARE_1, Brandungsgrotte_Text_AllianzRuepel1Intro, Brandungsgrotte_Text_AllianzRuepel1Defeat
+	msgbox Brandungsgrotte_Text_AllianzRuepel1After, MSGBOX_AUTOCLOSE
+	end
+
+Brandungsgrotte_EventScript_AllianzRuepel2::
+	trainerbattle_single TRAINER_NYX_ALLIANZ_FLARE_2, Brandungsgrotte_Text_AllianzRuepel2Intro, Brandungsgrotte_Text_AllianzRuepel2Defeat
+	msgbox Brandungsgrotte_Text_AllianzRuepel2After, MSGBOX_AUTOCLOSE
+	end
+
+Brandungsgrotte_EventScript_AllianzRuepel3::
+	trainerbattle_single TRAINER_NYX_ALLIANZ_FLARE_3, Brandungsgrotte_Text_AllianzRuepel3Intro, Brandungsgrotte_Text_AllianzRuepel3Defeat
+	msgbox Brandungsgrotte_Text_AllianzRuepel3After, MSGBOX_AUTOCLOSE
+	end
+
+Brandungsgrotte_EventScript_AllianzFlordelis::
+	lock
+	faceplayer
+	msgbox Brandungsgrotte_Text_AllianzFlordelisIntro, MSGBOX_DEFAULT
+	trainerbattle_no_intro TRAINER_NYX_ALLIANZ_FLORDELIS_1, Brandungsgrotte_Text_AllianzFlordelisDefeat
+	msgbox Brandungsgrotte_Text_AllianzFlordelisAfter, MSGBOX_DEFAULT
+	closemessage
+	setflag FLAG_ALLIANZ_FLARE_DONE
+	fadescreen FADE_TO_BLACK
+	removeobject LOCALID_BRANDUNGSGROTTE_FLARE_1
+	removeobject LOCALID_BRANDUNGSGROTTE_FLARE_2
+	removeobject LOCALID_BRANDUNGSGROTTE_FLARE_3
+	removeobject LOCALID_BRANDUNGSGROTTE_FLORDELIS
+	setflag FLAG_HIDE_ALLIANZ_FLARE
+	fadescreen FADE_FROM_BLACK
+	msgbox Brandungsgrotte_Text_AllianzFlordelisWeg, MSGBOX_DEFAULT
+	call Allianz_EventScript_Fortschritt
+	release
+	end
+
+Brandungsgrotte_Text_AllianzRuepel1Intro:
+	.string "Team FLARE sorgt für eine schöne\n"
+	.string "Zukunft. Nur leider nicht für\p"
+	.string "dich!$"
+
+Brandungsgrotte_Text_AllianzRuepel1Defeat:
+	.string "Das ist überhaupt nicht stylisch!$"
+
+Brandungsgrotte_Text_AllianzRuepel1After:
+	.string "Die Maschine tief in der Grotte\n"
+	.string "gehört FLORDELIS.$"
+
+Brandungsgrotte_Text_AllianzRuepel2Intro:
+	.string "Schick, dass du hier bist. Leider\n"
+	.string "bist du gleich wieder weg!$"
+
+Brandungsgrotte_Text_AllianzRuepel2Defeat:
+	.string "Wie uncool…$"
+
+Brandungsgrotte_Text_AllianzRuepel2After:
+	.string "Die Kraft der Brandung speist die\n"
+	.string "HERZSPERRE. Genial, oder?$"
+
+Brandungsgrotte_Text_AllianzRuepel3Intro:
+	.string "Hier kommt keiner durch, der\n"
+	.string "nicht in Rot gekleidet ist!$"
+
+Brandungsgrotte_Text_AllianzRuepel3Defeat:
+	.string "Mein Outfit ist ruiniert!$"
+
+Brandungsgrotte_Text_AllianzRuepel3After:
+	.string "FLORDELIS ist weiter oben. Er\n"
+	.string "hasst Störungen.$"
+
+Brandungsgrotte_Text_AllianzFlordelisIntro:
+	.string "Willkommen, junger Trainer.\p"
+	.string "Diese Maschine sammelt die Kraft\n"
+	.string "der Brandung. Sie wird die\p"
+	.string "HERZSPERRE antreiben.\p"
+	.string "Eine Welt, in der Pokémon nur\n"
+	.string "gehorchen. Ist das nicht\p"
+	.string "wunderschön?\p"
+	.string "Zeig mir, ob deine Welt schöner\n"
+	.string "ist!$"
+
+Brandungsgrotte_Text_AllianzFlordelisDefeat:
+	.string "Wie… betrüblich.$"
+
+Brandungsgrotte_Text_AllianzFlordelisAfter:
+	.string "Du bist stark. Doch die Maschine\n"
+	.string "hat längst genug Energie\p"
+	.string "gesammelt.\p"
+	.string "Team GALACTIC holt\n"
+	.string "Meteoritenkraft aus der\p"
+	.string "STERNENHÖHLE. G-CIS sammelt\n"
+	.string "Pokémon in PERLHAFEN.\p"
+	.string "Wir treffen uns im NEBELRIFF,\n"
+	.string "nördlich der Insel im Süden. Dort\p"
+	.string "wird alles vollendet.\p"
+	.string "Team FLARE, Abmarsch!$"
+
+Brandungsgrotte_Text_AllianzFlordelisWeg:
+	.string "Team FLARE ist verschwunden. Die\n"
+	.string "Maschine ist verstummt.$"
 

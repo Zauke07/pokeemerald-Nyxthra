@@ -1358,9 +1358,9 @@ enum BattleTransition GetTrainerBattleTransition(void)
         || trainerClass == TRAINER_CLASS_AQUA_ADMIN)
         return B_TRANSITION_AQUA;
 
-    if (trainerClass == TRAINER_CLASS_TEAM_GALACTIC)
-        //|| trainerClass == TRAINER_CLASS_GALACTIC_LEADER
-        //|| trainerClass == TRAINER_CLASS_GALACTIC_ADMIN)
+    if (trainerClass == TRAINER_CLASS_TEAM_GALACTIC
+        || trainerClass == TRAINER_CLASS_TEAM_GALACTIC_LEADER
+        || trainerClass == TRAINER_CLASS_GALACTIC_ADMIN)
         return B_TRANSITION_GALACTIC;
 
     if (trainerClass == TRAINER_CLASS_CHATGPT)
