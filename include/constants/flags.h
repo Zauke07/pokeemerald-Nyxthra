@@ -729,7 +729,7 @@
 #define FLAG_ITEM_STERNENHOEHLE_CHOICE_SPECS 0x29C // Nyxthra: Item-Ball
 #define FLAG_ITEM_STERNENHOEHLE_CHOICE_BAND 0x29D // Nyxthra: Item-Ball
 #define FLAG_ITEM_STERNENHOEHLE_LEFTOVERS 0x29E // Nyxthra: Item-Ball
-#define FLAG_UNUSED_0x29F  0x29F // Unused Flag
+#define FLAG_ITEM_ROUTE138_PP_MAX 0x29F // Nyxthra: Item-Ball
 #define FLAG_UNUSED_0x2A0  0x2A0 // Unused Flag
 #define FLAG_UNUSED_0x2A1  0x2A1 // Unused Flag
 #define FLAG_UNUSED_0x2A2  0x2A2 // Unused Flag

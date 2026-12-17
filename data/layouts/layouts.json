@@ -9877,6 +9877,28 @@
       "border_filepath": "data/layouts/Sternenhoehle/border.bin",
       "blockdata_filepath": "data/layouts/Sternenhoehle/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ROUTE138",
+      "name": "Route138_Layout",
+      "width": 48,
+      "height": 30,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Mossdeep",
+      "border_filepath": "data/layouts/Route138/border.bin",
+      "blockdata_filepath": "data/layouts/Route138/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_PERLHAFEN",
+      "name": "Perlhafen_Layout",
+      "width": 40,
+      "height": 36,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Mossdeep",
+      "border_filepath": "data/layouts/Perlhafen/border.bin",
+      "blockdata_filepath": "data/layouts/Perlhafen/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

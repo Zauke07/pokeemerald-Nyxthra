@@ -150,7 +150,9 @@
     "Firnstadt",
     "Route135",
     "Route136",
-    "Route137"
+    "Route137",
+    "Route138",
+    "Perlhafen"
   ],
   "gMapGroup_IndoorLittleroot": [
     "LittlerootTown_BrendansHouse_1F",
@@ -223,7 +225,13 @@
     "PacifidlogTown_House2",
     "PacifidlogTown_House3",
     "PacifidlogTown_House4",
-    "PacifidlogTown_House5"
+    "PacifidlogTown_House5",
+    "Perlhafen_PokemonCenter_1F",
+    "Perlhafen_Mart",
+    "Perlhafen_Fischerhaus",
+    "Perlhafen_Perlenhaus",
+    "Perlhafen_Taucherhaus",
+    "Perlhafen_Hafenmeisterei"
   ],
   "gMapGroup_IndoorPetalburg": [
     "PetalburgCity_WallysHouse",

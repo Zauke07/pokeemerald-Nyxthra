@@ -355,6 +355,14 @@
       "y": 16,
       "respawn_map": "MAP_FIRNSTADT_POKEMON_CENTER_1F",
       "respawn_npc": "LOCALID_FIRNSTADT_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_PERLHAFEN",
+      "map": "MAP_PERLHAFEN",
+      "x": 10,
+      "y": 15,
+      "respawn_map": "MAP_PERLHAFEN_POKEMON_CENTER_1F",
+      "respawn_npc": "0"
     }
   ]
 }
