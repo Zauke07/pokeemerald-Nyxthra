@@ -207,7 +207,7 @@
 #define VAR_VERDANTGYM_STATE                             0x40B8 // Nyxthra: Arena Wiesenflur, Sonnenhebel/Ventile (Bits)
 #define VAR_MT_PYRE_STATE                                0x40B9
 #define VAR_NEW_MAUVILLE_STATE                           0x40BA
-#define VAR_UNUSED_0x40BB                                0x40BB // Unused Var
+#define VAR_DUELLBERG_CLEARED                                0x40BB // Nyxthra: geschaffte Duellberg-Bereiche (0-10)
 #define VAR_BRAVO_TRAINER_BATTLE_TOWER_ON                0x40BC
 #define VAR_JAGGED_PASS_ASH_WEATHER                      0x40BD
 #define VAR_GLASS_WORKSHOP_STATE                         0x40BE
@@ -240,7 +240,7 @@
 #define VAR_HAS_TALKED_TO_SEAFLOOR_CAVERN_ENTRANCE_GRUNT 0x40D9
 #define VAR_REGISTER_BIRCH_STATE                         0x40DA
 #define VAR_PROTAGONIST_CHALLENGE_PROGRESS               0x40DB // Challenge House Fortschritt (0-17: aktueller Gegner, 18: alle besiegt)
-#define VAR_UNUSED_0x40DC                                0x40DC // Unused Var
+#define VAR_DUELLBERG_AREA                                0x40DC // Nyxthra: aktueller Duellberg-Bereich (0-9)
 #define VAR_GIFT_PICHU_SLOT                              0x40DD
 #define VAR_GIFT_UNUSED_1                                0x40DE // Var is written to, but never read
 #define VAR_GIFT_UNUSED_2                                0x40DF // Var is written to, but never read
@@ -249,6 +249,7 @@
 #define VAR_GIFT_UNUSED_5                                0x40E2 // Var is written to, but never read
 #define VAR_GIFT_UNUSED_6                                0x40E3 // Var is written to, but never read
 #define VAR_GIFT_UNUSED_7                                0x40E4 // var is written to, but never read
+#define VAR_DUELLBERG_STEP                               VAR_GIFT_UNUSED_7 // Nyxthra: Kampf im aktuellen Bereich (0-9)
 #define VAR_UNUSED_0x40E5                                0x40E5 // Unused Var
 #define VAR_METEORFALLS_B1F_3R_COLD_SPOT_TRIGGERED       VAR_UNUSED_0x40E5
 #define VAR_DAILY_SLOTS                                  0x40E6
@@ -268,7 +269,7 @@
 #define VAR_ROXANNE_CALL_STEP_COUNTER                    0x40F4
 #define VAR_SCOTT_BF_CALL_STEP_COUNTER                   0x40F5
 #define VAR_RIVAL_RAYQUAZA_CALL_STEP_COUNTER             0x40F6
-#define VAR_UNUSED_0x40F7                                0x40F7 // Unused Var
+#define VAR_DUELLBERG_RESULT                                0x40F7 // Nyxthra: 0 nichts, 1 verloren, 2 Bereich geschafft, 3 Brandon besiegt
 #define VAR_GYM_TRAINERS_DEFEATED                        0x40F8 
 #define VAR_GYM_TRAINERS_PREV                            0x40F9 
 #define VAR_NYX_TRAINER_BITS_0                           0x40FA // Nyxthra: Besiegt-Bits erweiterte Trainer 0-15

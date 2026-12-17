@@ -1,0 +1,1685 @@
+Duellberg_Arena_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, Duellberg_Arena_OnTransition
+	map_script MAP_SCRIPT_ON_FRAME_TABLE, Duellberg_Arena_OnFrame
+	.byte 0
+
+Duellberg_Arena_OnTransition:
+	setflag FLAG_TEMP_11
+	setflag FLAG_DUELLBERG_ACTIVE
+	end
+
+Duellberg_Arena_OnFrame:
+	map_script_2 VAR_TEMP_0, 0, Duellberg_Arena_EventScript_Start
+	.2byte 0
+
+Duellberg_Arena_EventScript_Start::
+	lockall
+	setvar VAR_TEMP_0, 1
+	applymovement LOCALID_PLAYER, Common_Movement_FaceUp
+	waitmovement 0
+	copyvar VAR_0x8004, VAR_DUELLBERG_AREA
+	addvar VAR_0x8004, 1
+	buffernumberstring STR_VAR_1, VAR_0x8004
+	msgbox Duellberg_Arena_Text_Start, MSGBOX_DEFAULT
+Duellberg_Arena_EventScript_Schleife::
+	call Duellberg_Arena_EventScript_Kampf
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_ne VAR_RESULT, B_OUTCOME_WON, Duellberg_Arena_EventScript_Verloren
+	call Duellberg_Arena_EventScript_GegnerWeg
+	addvar VAR_DUELLBERG_STEP, 1
+	goto_if_ge VAR_DUELLBERG_STEP, 10, Duellberg_Arena_EventScript_Geschafft
+	copyvar VAR_0x8004, VAR_DUELLBERG_STEP
+	addvar VAR_0x8004, 1
+	buffernumberstring STR_VAR_1, VAR_0x8004
+	msgbox Duellberg_Arena_Text_Naechster, MSGBOX_DEFAULT
+	goto Duellberg_Arena_EventScript_Schleife
+
+Duellberg_Arena_EventScript_Verloren::
+	call Duellberg_Arena_EventScript_GegnerWeg
+	msgbox Duellberg_Arena_Text_Verloren, MSGBOX_DEFAULT
+	setvar VAR_DUELLBERG_RESULT, 1
+	clearflag FLAG_DUELLBERG_ACTIVE
+	warp MAP_DUELLBERG_HALLE, 9, 10
+	waitstate
+	releaseall
+	end
+
+Duellberg_Arena_EventScript_Geschafft::
+	copyvar VAR_0x8004, VAR_DUELLBERG_AREA
+	addvar VAR_0x8004, 1
+	goto_if_le VAR_0x8004, VAR_DUELLBERG_CLEARED, Duellberg_Arena_EventScript_SchonGeschafft
+	copyvar VAR_DUELLBERG_CLEARED, VAR_0x8004
+Duellberg_Arena_EventScript_SchonGeschafft::
+	goto_if_eq VAR_DUELLBERG_AREA, 9, Duellberg_Arena_EventScript_Bezwungen
+	setvar VAR_DUELLBERG_RESULT, 2
+	warp MAP_DUELLBERG_RUHERAUM, 9, 10
+	waitstate
+	releaseall
+	end
+
+Duellberg_Arena_EventScript_Bezwungen::
+	setvar VAR_DUELLBERG_RESULT, 3
+	clearflag FLAG_DUELLBERG_ACTIVE
+	warp MAP_DUELLBERG_HALLE, 9, 10
+	waitstate
+	releaseall
+	end
+
+Duellberg_Arena_EventScript_GegnerWeg::
+	removeobject LOCALID_DUELLBERG_GEGNER
+	setflag FLAG_TEMP_11
+	return
+
+Duellberg_Arena_EventScript_GegnerKommt::
+	clearflag FLAG_TEMP_11
+	addobject LOCALID_DUELLBERG_GEGNER
+	applymovement LOCALID_DUELLBERG_GEGNER, Duellberg_Arena_Movement_Rein
+	waitmovement 0
+	return
+
+Duellberg_Arena_Movement_Rein:
+	walk_down
+	step_end
+
+Duellberg_Arena_EventScript_Kampf::
+	switch VAR_DUELLBERG_AREA
+	case 0, Duellberg_Arena_EventScript_Bereich1
+	case 1, Duellberg_Arena_EventScript_Bereich2
+	case 2, Duellberg_Arena_EventScript_Bereich3
+	case 3, Duellberg_Arena_EventScript_Bereich4
+	case 4, Duellberg_Arena_EventScript_Bereich5
+	case 5, Duellberg_Arena_EventScript_Bereich6
+	case 6, Duellberg_Arena_EventScript_Bereich7
+	case 7, Duellberg_Arena_EventScript_Bereich8
+	case 8, Duellberg_Arena_EventScript_Bereich9
+	case 9, Duellberg_Arena_EventScript_Bereich10
+	return
+
+Duellberg_Arena_EventScript_Bereich1::
+	switch VAR_DUELLBERG_STEP
+	case 0, Duellberg_Arena_EventScript_Trainer1
+	case 1, Duellberg_Arena_EventScript_Trainer2
+	case 2, Duellberg_Arena_EventScript_Trainer3
+	case 3, Duellberg_Arena_EventScript_Trainer4
+	case 4, Duellberg_Arena_EventScript_Trainer5
+	case 5, Duellberg_Arena_EventScript_Trainer6
+	case 6, Duellberg_Arena_EventScript_Trainer7
+	case 7, Duellberg_Arena_EventScript_Trainer8
+	case 8, Duellberg_Arena_EventScript_Trainer9
+	case 9, Duellberg_Arena_EventScript_Trainer10
+	return
+
+Duellberg_Arena_EventScript_Bereich2::
+	switch VAR_DUELLBERG_STEP
+	case 0, Duellberg_Arena_EventScript_Trainer11
+	case 1, Duellberg_Arena_EventScript_Trainer12
+	case 2, Duellberg_Arena_EventScript_Trainer13
+	case 3, Duellberg_Arena_EventScript_Trainer14
+	case 4, Duellberg_Arena_EventScript_Trainer15
+	case 5, Duellberg_Arena_EventScript_Trainer16
+	case 6, Duellberg_Arena_EventScript_Trainer17
+	case 7, Duellberg_Arena_EventScript_Trainer18
+	case 8, Duellberg_Arena_EventScript_Trainer19
+	case 9, Duellberg_Arena_EventScript_Trainer20
+	return
+
+Duellberg_Arena_EventScript_Bereich3::
+	switch VAR_DUELLBERG_STEP
+	case 0, Duellberg_Arena_EventScript_Trainer21
+	case 1, Duellberg_Arena_EventScript_Trainer22
+	case 2, Duellberg_Arena_EventScript_Trainer23
+	case 3, Duellberg_Arena_EventScript_Trainer24
+	case 4, Duellberg_Arena_EventScript_Trainer25
+	case 5, Duellberg_Arena_EventScript_Trainer26
+	case 6, Duellberg_Arena_EventScript_Trainer27
+	case 7, Duellberg_Arena_EventScript_Trainer28
+	case 8, Duellberg_Arena_EventScript_Trainer29
+	case 9, Duellberg_Arena_EventScript_Trainer30
+	return
+
+Duellberg_Arena_EventScript_Bereich4::
+	switch VAR_DUELLBERG_STEP
+	case 0, Duellberg_Arena_EventScript_Trainer31
+	case 1, Duellberg_Arena_EventScript_Trainer32
+	case 2, Duellberg_Arena_EventScript_Trainer33
+	case 3, Duellberg_Arena_EventScript_Trainer34
+	case 4, Duellberg_Arena_EventScript_Trainer35
+	case 5, Duellberg_Arena_EventScript_Trainer36
+	case 6, Duellberg_Arena_EventScript_Trainer37
+	case 7, Duellberg_Arena_EventScript_Trainer38
+	case 8, Duellberg_Arena_EventScript_Trainer39
+	case 9, Duellberg_Arena_EventScript_Trainer40
+	return
+
+Duellberg_Arena_EventScript_Bereich5::
+	switch VAR_DUELLBERG_STEP
+	case 0, Duellberg_Arena_EventScript_Trainer41
+	case 1, Duellberg_Arena_EventScript_Trainer42
+	case 2, Duellberg_Arena_EventScript_Trainer43
+	case 3, Duellberg_Arena_EventScript_Trainer44
+	case 4, Duellberg_Arena_EventScript_Trainer45
+	case 5, Duellberg_Arena_EventScript_Trainer46
+	case 6, Duellberg_Arena_EventScript_Trainer47
+	case 7, Duellberg_Arena_EventScript_Trainer48
+	case 8, Duellberg_Arena_EventScript_Trainer49
+	case 9, Duellberg_Arena_EventScript_Trainer50
+	return
+
+Duellberg_Arena_EventScript_Bereich6::
+	switch VAR_DUELLBERG_STEP
+	case 0, Duellberg_Arena_EventScript_Trainer51
+	case 1, Duellberg_Arena_EventScript_Trainer52
+	case 2, Duellberg_Arena_EventScript_Trainer53
+	case 3, Duellberg_Arena_EventScript_Trainer54
+	case 4, Duellberg_Arena_EventScript_Trainer55
+	case 5, Duellberg_Arena_EventScript_Trainer56
+	case 6, Duellberg_Arena_EventScript_Trainer57
+	case 7, Duellberg_Arena_EventScript_Trainer58
+	case 8, Duellberg_Arena_EventScript_Trainer59
+	case 9, Duellberg_Arena_EventScript_Trainer60
+	return
+
+Duellberg_Arena_EventScript_Bereich7::
+	switch VAR_DUELLBERG_STEP
+	case 0, Duellberg_Arena_EventScript_Trainer61
+	case 1, Duellberg_Arena_EventScript_Trainer62
+	case 2, Duellberg_Arena_EventScript_Trainer63
+	case 3, Duellberg_Arena_EventScript_Trainer64
+	case 4, Duellberg_Arena_EventScript_Trainer65
+	case 5, Duellberg_Arena_EventScript_Trainer66
+	case 6, Duellberg_Arena_EventScript_Trainer67
+	case 7, Duellberg_Arena_EventScript_Trainer68
+	case 8, Duellberg_Arena_EventScript_Trainer69
+	case 9, Duellberg_Arena_EventScript_Trainer70
+	return
+
+Duellberg_Arena_EventScript_Bereich8::
+	switch VAR_DUELLBERG_STEP
+	case 0, Duellberg_Arena_EventScript_Trainer71
+	case 1, Duellberg_Arena_EventScript_Trainer72
+	case 2, Duellberg_Arena_EventScript_Trainer73
+	case 3, Duellberg_Arena_EventScript_Trainer74
+	case 4, Duellberg_Arena_EventScript_Trainer75
+	case 5, Duellberg_Arena_EventScript_Trainer76
+	case 6, Duellberg_Arena_EventScript_Trainer77
+	case 7, Duellberg_Arena_EventScript_Trainer78
+	case 8, Duellberg_Arena_EventScript_Trainer79
+	case 9, Duellberg_Arena_EventScript_Trainer80
+	return
+
+Duellberg_Arena_EventScript_Bereich9::
+	switch VAR_DUELLBERG_STEP
+	case 0, Duellberg_Arena_EventScript_Trainer81
+	case 1, Duellberg_Arena_EventScript_Trainer82
+	case 2, Duellberg_Arena_EventScript_Trainer83
+	case 3, Duellberg_Arena_EventScript_Trainer84
+	case 4, Duellberg_Arena_EventScript_Trainer85
+	case 5, Duellberg_Arena_EventScript_Trainer86
+	case 6, Duellberg_Arena_EventScript_Trainer87
+	case 7, Duellberg_Arena_EventScript_Trainer88
+	case 8, Duellberg_Arena_EventScript_Trainer89
+	case 9, Duellberg_Arena_EventScript_Trainer90
+	return
+
+Duellberg_Arena_EventScript_Bereich10::
+	switch VAR_DUELLBERG_STEP
+	case 0, Duellberg_Arena_EventScript_Trainer91
+	case 1, Duellberg_Arena_EventScript_Trainer92
+	case 2, Duellberg_Arena_EventScript_Trainer93
+	case 3, Duellberg_Arena_EventScript_Trainer94
+	case 4, Duellberg_Arena_EventScript_Trainer95
+	case 5, Duellberg_Arena_EventScript_Trainer96
+	case 6, Duellberg_Arena_EventScript_Trainer97
+	case 7, Duellberg_Arena_EventScript_Trainer98
+	case 8, Duellberg_Arena_EventScript_Trainer99
+	case 9, Duellberg_Arena_EventScript_Trainer100
+	return
+
+Duellberg_Arena_EventScript_Trainer1::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_LASS
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro1, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_1, Duellberg_Arena_Text_Niederlage1
+	return
+
+Duellberg_Arena_EventScript_Trainer2::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_BLACK_BELT
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro2, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_2, Duellberg_Arena_Text_Niederlage2
+	return
+
+Duellberg_Arena_EventScript_Trainer3::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_PICNICKER
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro3, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_3, Duellberg_Arena_Text_Niederlage3
+	return
+
+Duellberg_Arena_EventScript_Trainer4::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_BEAUTY
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro4, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_4, Duellberg_Arena_Text_Niederlage4
+	return
+
+Duellberg_Arena_EventScript_Trainer5::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_PSYCHIC_M
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro5, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_5, Duellberg_Arena_Text_Niederlage5
+	return
+
+Duellberg_Arena_EventScript_Trainer6::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_SAILOR
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro6, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_6, Duellberg_Arena_Text_Niederlage6
+	return
+
+Duellberg_Arena_EventScript_Trainer7::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_SAILOR
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro7, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_7, Duellberg_Arena_Text_Niederlage7
+	return
+
+Duellberg_Arena_EventScript_Trainer8::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_HIKER
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro8, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_8, Duellberg_Arena_Text_Niederlage8
+	return
+
+Duellberg_Arena_EventScript_Trainer9::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_POKEFAN_F
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro9, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_9, Duellberg_Arena_Text_Niederlage9
+	return
+
+Duellberg_Arena_EventScript_Trainer10::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_EXPERT_M
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro10, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_10, Duellberg_Arena_Text_Niederlage10
+	return
+
+Duellberg_Arena_EventScript_Trainer11::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_POKEFAN_M
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro11, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_11, Duellberg_Arena_Text_Niederlage11
+	return
+
+Duellberg_Arena_EventScript_Trainer12::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_BLACK_BELT
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro12, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_12, Duellberg_Arena_Text_Niederlage12
+	return
+
+Duellberg_Arena_EventScript_Trainer13::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_BEAUTY
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro13, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_13, Duellberg_Arena_Text_Niederlage13
+	return
+
+Duellberg_Arena_EventScript_Trainer14::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_BEAUTY
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro14, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_14, Duellberg_Arena_Text_Niederlage14
+	return
+
+Duellberg_Arena_EventScript_Trainer15::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_PSYCHIC_M
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro15, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_15, Duellberg_Arena_Text_Niederlage15
+	return
+
+Duellberg_Arena_EventScript_Trainer16::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_PICNICKER
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro16, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_16, Duellberg_Arena_Text_Niederlage16
+	return
+
+Duellberg_Arena_EventScript_Trainer17::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_COOLTRAINER_F
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro17, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_17, Duellberg_Arena_Text_Niederlage17
+	return
+
+Duellberg_Arena_EventScript_Trainer18::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_EXPERT_F
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro18, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_18, Duellberg_Arena_Text_Niederlage18
+	return
+
+Duellberg_Arena_EventScript_Trainer19::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_CAMPER
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro19, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_19, Duellberg_Arena_Text_Niederlage19
+	return
+
+Duellberg_Arena_EventScript_Trainer20::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_COOLTRAINER_F
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro20, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_20, Duellberg_Arena_Text_Niederlage20
+	return
+
+Duellberg_Arena_EventScript_Trainer21::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_COOLTRAINER_M
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro21, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_21, Duellberg_Arena_Text_Niederlage21
+	return
+
+Duellberg_Arena_EventScript_Trainer22::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_GENTLEMAN
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro22, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_22, Duellberg_Arena_Text_Niederlage22
+	return
+
+Duellberg_Arena_EventScript_Trainer23::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_EXPERT_F
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro23, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_23, Duellberg_Arena_Text_Niederlage23
+	return
+
+Duellberg_Arena_EventScript_Trainer24::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_PICNICKER
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro24, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_24, Duellberg_Arena_Text_Niederlage24
+	return
+
+Duellberg_Arena_EventScript_Trainer25::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_YOUNGSTER
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro25, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_25, Duellberg_Arena_Text_Niederlage25
+	return
+
+Duellberg_Arena_EventScript_Trainer26::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_BEAUTY
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro26, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_26, Duellberg_Arena_Text_Niederlage26
+	return
+
+Duellberg_Arena_EventScript_Trainer27::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_FISHERMAN
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro27, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_27, Duellberg_Arena_Text_Niederlage27
+	return
+
+Duellberg_Arena_EventScript_Trainer28::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_LASS
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro28, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_28, Duellberg_Arena_Text_Niederlage28
+	return
+
+Duellberg_Arena_EventScript_Trainer29::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_HIKER
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro29, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_29, Duellberg_Arena_Text_Niederlage29
+	return
+
+Duellberg_Arena_EventScript_Trainer30::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_COOLTRAINER_F
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro30, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_30, Duellberg_Arena_Text_Niederlage30
+	return
+
+Duellberg_Arena_EventScript_Trainer31::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_RICH_BOY
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro31, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_31, Duellberg_Arena_Text_Niederlage31
+	return
+
+Duellberg_Arena_EventScript_Trainer32::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_MANIAC
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro32, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_32, Duellberg_Arena_Text_Niederlage32
+	return
+
+Duellberg_Arena_EventScript_Trainer33::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_POKEFAN_M
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro33, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_33, Duellberg_Arena_Text_Niederlage33
+	return
+
+Duellberg_Arena_EventScript_Trainer34::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_POKEFAN_M
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro34, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_34, Duellberg_Arena_Text_Niederlage34
+	return
+
+Duellberg_Arena_EventScript_Trainer35::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_BUG_CATCHER
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro35, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_35, Duellberg_Arena_Text_Niederlage35
+	return
+
+Duellberg_Arena_EventScript_Trainer36::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_BUG_CATCHER
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro36, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_36, Duellberg_Arena_Text_Niederlage36
+	return
+
+Duellberg_Arena_EventScript_Trainer37::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_POKEFAN_F
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro37, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_37, Duellberg_Arena_Text_Niederlage37
+	return
+
+Duellberg_Arena_EventScript_Trainer38::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_LASS
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro38, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_38, Duellberg_Arena_Text_Niederlage38
+	return
+
+Duellberg_Arena_EventScript_Trainer39::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_SAILOR
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro39, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_39, Duellberg_Arena_Text_Niederlage39
+	return
+
+Duellberg_Arena_EventScript_Trainer40::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_EXPERT_F
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro40, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_40, Duellberg_Arena_Text_Niederlage40
+	return
+
+Duellberg_Arena_EventScript_Trainer41::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_BEAUTY
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro41, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_41, Duellberg_Arena_Text_Niederlage41
+	return
+
+Duellberg_Arena_EventScript_Trainer42::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_COOLTRAINER_M
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro42, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_42, Duellberg_Arena_Text_Niederlage42
+	return
+
+Duellberg_Arena_EventScript_Trainer43::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_BEAUTY
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro43, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_43, Duellberg_Arena_Text_Niederlage43
+	return
+
+Duellberg_Arena_EventScript_Trainer44::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_MANIAC
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro44, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_44, Duellberg_Arena_Text_Niederlage44
+	return
+
+Duellberg_Arena_EventScript_Trainer45::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_MANIAC
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro45, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_45, Duellberg_Arena_Text_Niederlage45
+	return
+
+Duellberg_Arena_EventScript_Trainer46::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_MANIAC
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro46, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_46, Duellberg_Arena_Text_Niederlage46
+	return
+
+Duellberg_Arena_EventScript_Trainer47::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_COOLTRAINER_M
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro47, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_47, Duellberg_Arena_Text_Niederlage47
+	return
+
+Duellberg_Arena_EventScript_Trainer48::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_FISHERMAN
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro48, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_48, Duellberg_Arena_Text_Niederlage48
+	return
+
+Duellberg_Arena_EventScript_Trainer49::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_YOUNGSTER
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro49, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_49, Duellberg_Arena_Text_Niederlage49
+	return
+
+Duellberg_Arena_EventScript_Trainer50::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_EXPERT_F
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro50, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_50, Duellberg_Arena_Text_Niederlage50
+	return
+
+Duellberg_Arena_EventScript_Trainer51::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_BEAUTY
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro51, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_51, Duellberg_Arena_Text_Niederlage51
+	return
+
+Duellberg_Arena_EventScript_Trainer52::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_BEAUTY
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro52, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_52, Duellberg_Arena_Text_Niederlage52
+	return
+
+Duellberg_Arena_EventScript_Trainer53::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_MANIAC
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro53, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_53, Duellberg_Arena_Text_Niederlage53
+	return
+
+Duellberg_Arena_EventScript_Trainer54::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_LASS
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro54, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_54, Duellberg_Arena_Text_Niederlage54
+	return
+
+Duellberg_Arena_EventScript_Trainer55::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_MANIAC
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro55, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_55, Duellberg_Arena_Text_Niederlage55
+	return
+
+Duellberg_Arena_EventScript_Trainer56::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_EXPERT_M
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro56, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_56, Duellberg_Arena_Text_Niederlage56
+	return
+
+Duellberg_Arena_EventScript_Trainer57::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_POKEFAN_M
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro57, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_57, Duellberg_Arena_Text_Niederlage57
+	return
+
+Duellberg_Arena_EventScript_Trainer58::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_HIKER
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro58, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_58, Duellberg_Arena_Text_Niederlage58
+	return
+
+Duellberg_Arena_EventScript_Trainer59::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_BEAUTY
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro59, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_59, Duellberg_Arena_Text_Niederlage59
+	return
+
+Duellberg_Arena_EventScript_Trainer60::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_EXPERT_F
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro60, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_60, Duellberg_Arena_Text_Niederlage60
+	return
+
+Duellberg_Arena_EventScript_Trainer61::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_GENTLEMAN
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro61, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_61, Duellberg_Arena_Text_Niederlage61
+	return
+
+Duellberg_Arena_EventScript_Trainer62::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_HEX_MANIAC
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro62, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_62, Duellberg_Arena_Text_Niederlage62
+	return
+
+Duellberg_Arena_EventScript_Trainer63::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_RICH_BOY
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro63, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_63, Duellberg_Arena_Text_Niederlage63
+	return
+
+Duellberg_Arena_EventScript_Trainer64::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_POKEFAN_M
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro64, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_64, Duellberg_Arena_Text_Niederlage64
+	return
+
+Duellberg_Arena_EventScript_Trainer65::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_PSYCHIC_M
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro65, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_65, Duellberg_Arena_Text_Niederlage65
+	return
+
+Duellberg_Arena_EventScript_Trainer66::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_PICNICKER
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro66, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_66, Duellberg_Arena_Text_Niederlage66
+	return
+
+Duellberg_Arena_EventScript_Trainer67::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_GENTLEMAN
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro67, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_67, Duellberg_Arena_Text_Niederlage67
+	return
+
+Duellberg_Arena_EventScript_Trainer68::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_HEX_MANIAC
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro68, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_68, Duellberg_Arena_Text_Niederlage68
+	return
+
+Duellberg_Arena_EventScript_Trainer69::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_POKEFAN_F
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro69, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_69, Duellberg_Arena_Text_Niederlage69
+	return
+
+Duellberg_Arena_EventScript_Trainer70::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_COOLTRAINER_M
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro70, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_70, Duellberg_Arena_Text_Niederlage70
+	return
+
+Duellberg_Arena_EventScript_Trainer71::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_HIKER
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro71, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_71, Duellberg_Arena_Text_Niederlage71
+	return
+
+Duellberg_Arena_EventScript_Trainer72::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_BUG_CATCHER
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro72, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_72, Duellberg_Arena_Text_Niederlage72
+	return
+
+Duellberg_Arena_EventScript_Trainer73::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_COOLTRAINER_M
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro73, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_73, Duellberg_Arena_Text_Niederlage73
+	return
+
+Duellberg_Arena_EventScript_Trainer74::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_SAILOR
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro74, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_74, Duellberg_Arena_Text_Niederlage74
+	return
+
+Duellberg_Arena_EventScript_Trainer75::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_NINJA_BOY
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro75, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_75, Duellberg_Arena_Text_Niederlage75
+	return
+
+Duellberg_Arena_EventScript_Trainer76::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_MANIAC
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro76, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_76, Duellberg_Arena_Text_Niederlage76
+	return
+
+Duellberg_Arena_EventScript_Trainer77::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_YOUNGSTER
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro77, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_77, Duellberg_Arena_Text_Niederlage77
+	return
+
+Duellberg_Arena_EventScript_Trainer78::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_COOLTRAINER_M
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro78, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_78, Duellberg_Arena_Text_Niederlage78
+	return
+
+Duellberg_Arena_EventScript_Trainer79::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_CAMPER
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro79, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_79, Duellberg_Arena_Text_Niederlage79
+	return
+
+Duellberg_Arena_EventScript_Trainer80::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_COOLTRAINER_M
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro80, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_80, Duellberg_Arena_Text_Niederlage80
+	return
+
+Duellberg_Arena_EventScript_Trainer81::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_PSYCHIC_M
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro81, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_81, Duellberg_Arena_Text_Niederlage81
+	return
+
+Duellberg_Arena_EventScript_Trainer82::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_PICNICKER
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro82, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_82, Duellberg_Arena_Text_Niederlage82
+	return
+
+Duellberg_Arena_EventScript_Trainer83::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_GENTLEMAN
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro83, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_83, Duellberg_Arena_Text_Niederlage83
+	return
+
+Duellberg_Arena_EventScript_Trainer84::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_HIKER
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro84, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_84, Duellberg_Arena_Text_Niederlage84
+	return
+
+Duellberg_Arena_EventScript_Trainer85::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_POKEFAN_M
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro85, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_85, Duellberg_Arena_Text_Niederlage85
+	return
+
+Duellberg_Arena_EventScript_Trainer86::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_BEAUTY
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro86, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_86, Duellberg_Arena_Text_Niederlage86
+	return
+
+Duellberg_Arena_EventScript_Trainer87::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_LASS
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro87, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_87, Duellberg_Arena_Text_Niederlage87
+	return
+
+Duellberg_Arena_EventScript_Trainer88::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_EXPERT_M
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro88, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_88, Duellberg_Arena_Text_Niederlage88
+	return
+
+Duellberg_Arena_EventScript_Trainer89::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_BUG_CATCHER
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro89, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_89, Duellberg_Arena_Text_Niederlage89
+	return
+
+Duellberg_Arena_EventScript_Trainer90::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_COOLTRAINER_M
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro90, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_90, Duellberg_Arena_Text_Niederlage90
+	return
+
+Duellberg_Arena_EventScript_Trainer91::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_PICNICKER
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro91, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_91, Duellberg_Arena_Text_Niederlage91
+	return
+
+Duellberg_Arena_EventScript_Trainer92::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_EXPERT_F
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro92, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_92, Duellberg_Arena_Text_Niederlage92
+	return
+
+Duellberg_Arena_EventScript_Trainer93::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_POKEFAN_M
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro93, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_93, Duellberg_Arena_Text_Niederlage93
+	return
+
+Duellberg_Arena_EventScript_Trainer94::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_POKEFAN_F
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro94, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_94, Duellberg_Arena_Text_Niederlage94
+	return
+
+Duellberg_Arena_EventScript_Trainer95::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_YOUNGSTER
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro95, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_95, Duellberg_Arena_Text_Niederlage95
+	return
+
+Duellberg_Arena_EventScript_Trainer96::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_MANIAC
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro96, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_96, Duellberg_Arena_Text_Niederlage96
+	return
+
+Duellberg_Arena_EventScript_Trainer97::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_EXPERT_M
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro97, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_97, Duellberg_Arena_Text_Niederlage97
+	return
+
+Duellberg_Arena_EventScript_Trainer98::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_EXPERT_F
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro98, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_98, Duellberg_Arena_Text_Niederlage98
+	return
+
+Duellberg_Arena_EventScript_Trainer99::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_YOUNGSTER
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro99, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_99, Duellberg_Arena_Text_Niederlage99
+	return
+
+Duellberg_Arena_EventScript_Trainer100::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_BRANDON
+	call Duellberg_Arena_EventScript_GegnerKommt
+	msgbox Duellberg_Arena_Text_Intro100, MSGBOX_DEFAULT
+	setflag FLAG_DUELLBERG_ACTIVE
+	trainerbattle_no_intro TRAINER_DUELLBERG_100, Duellberg_Arena_Text_Niederlage100
+	return
+
+Duellberg_Arena_Text_Start:
+	.string "Bereich {STR_VAR_1} beginnt!\n"
+	.string "Zehn Trainer warten auf dich.$"
+
+Duellberg_Arena_Text_Naechster:
+	.string "Kampf {STR_VAR_1} von 10!$"
+
+Duellberg_Arena_Text_Verloren:
+	.string "Du hast verloren…\n"
+	.string "Zurück in die Eingangshalle!$"
+
+Duellberg_Arena_Text_Intro1:
+	.string "Keine Gnade auf dem Duellberg!$"
+
+Duellberg_Arena_Text_Niederlage1:
+	.string "Geh weiter, du hast es verdient.$"
+
+Duellberg_Arena_Text_Intro2:
+	.string "Der Duellberg ist kein Spielplatz!$"
+
+Duellberg_Arena_Text_Niederlage2:
+	.string "Wow… einfach wow.$"
+
+Duellberg_Arena_Text_Intro3:
+	.string "Du kommst nicht an mir vorbei!$"
+
+Duellberg_Arena_Text_Niederlage3:
+	.string "Respekt!$"
+
+Duellberg_Arena_Text_Intro4:
+	.string "Du kommst nicht an mir vorbei!$"
+
+Duellberg_Arena_Text_Niederlage4:
+	.string "Wow… einfach wow.$"
+
+Duellberg_Arena_Text_Intro5:
+	.string "Hier oben zählt nur Stärke. Los\n"
+	.string "geht's!$"
+
+Duellberg_Arena_Text_Niederlage5:
+	.string "Du bist wirklich stark.$"
+
+Duellberg_Arena_Text_Intro6:
+	.string "Na gut, dann zeig mal her!$"
+
+Duellberg_Arena_Text_Niederlage6:
+	.string "Geh weiter, du hast es verdient.$"
+
+Duellberg_Arena_Text_Intro7:
+	.string "Ich habe lange auf dich gewartet!$"
+
+Duellberg_Arena_Text_Niederlage7:
+	.string "Das war ein echter Kampf!$"
+
+Duellberg_Arena_Text_Intro8:
+	.string "Der Duellberg ist kein Spielplatz!$"
+
+Duellberg_Arena_Text_Niederlage8:
+	.string "Du bist wirklich stark.$"
+
+Duellberg_Arena_Text_Intro9:
+	.string "Ich habe lange auf dich gewartet!$"
+
+Duellberg_Arena_Text_Niederlage9:
+	.string "Nicht schlecht…$"
+
+Duellberg_Arena_Text_Intro10:
+	.string "Ich bin Lasse, Leiter von Bereich\n"
+	.string "1. Zeig, ob du weiter darfst!$"
+
+Duellberg_Arena_Text_Niederlage10:
+	.string "Nicht schlecht…$"
+
+Duellberg_Arena_Text_Intro11:
+	.string "Ich bin Oskar. Zeig mir, was du\n"
+	.string "kannst!$"
+
+Duellberg_Arena_Text_Niederlage11:
+	.string "Respekt!$"
+
+Duellberg_Arena_Text_Intro12:
+	.string "Kampf 2 von 10! Bist du bereit?$"
+
+Duellberg_Arena_Text_Niederlage12:
+	.string "Du bist wirklich stark.$"
+
+Duellberg_Arena_Text_Intro13:
+	.string "Ich bin Jule. Zeig mir, was du\n"
+	.string "kannst!$"
+
+Duellberg_Arena_Text_Niederlage13:
+	.string "Das hätte ich nicht gedacht!$"
+
+Duellberg_Arena_Text_Intro14:
+	.string "Ich bin Greta. Zeig mir, was du\n"
+	.string "kannst!$"
+
+Duellberg_Arena_Text_Niederlage14:
+	.string "Geh weiter, du hast es verdient.$"
+
+Duellberg_Arena_Text_Intro15:
+	.string "Der Duellberg ist kein Spielplatz!$"
+
+Duellberg_Arena_Text_Niederlage15:
+	.string "Nicht schlecht…$"
+
+Duellberg_Arena_Text_Intro16:
+	.string "Mein Team ist bereit. Und deins?$"
+
+Duellberg_Arena_Text_Niederlage16:
+	.string "Das hätte ich nicht gedacht!$"
+
+Duellberg_Arena_Text_Intro17:
+	.string "Keine Gnade auf dem Duellberg!$"
+
+Duellberg_Arena_Text_Niederlage17:
+	.string "Das war ein echter Kampf!$"
+
+Duellberg_Arena_Text_Intro18:
+	.string "Kampf 8 von 10! Bist du bereit?$"
+
+Duellberg_Arena_Text_Niederlage18:
+	.string "Das hätte ich nicht gedacht!$"
+
+Duellberg_Arena_Text_Intro19:
+	.string "Mein Team ist bereit. Und deins?$"
+
+Duellberg_Arena_Text_Niederlage19:
+	.string "Respekt!$"
+
+Duellberg_Arena_Text_Intro20:
+	.string "Ich bin Wiebke, Leiter von Bereich\n"
+	.string "2. Zeig, ob du weiter darfst!$"
+
+Duellberg_Arena_Text_Niederlage20:
+	.string "Nicht schlecht…$"
+
+Duellberg_Arena_Text_Intro21:
+	.string "Mein Team ist bereit. Und deins?$"
+
+Duellberg_Arena_Text_Niederlage21:
+	.string "Wow… einfach wow.$"
+
+Duellberg_Arena_Text_Intro22:
+	.string "Der Duellberg ist kein Spielplatz!$"
+
+Duellberg_Arena_Text_Niederlage22:
+	.string "Nicht schlecht…$"
+
+Duellberg_Arena_Text_Intro23:
+	.string "Der Duellberg ist kein Spielplatz!$"
+
+Duellberg_Arena_Text_Niederlage23:
+	.string "Respekt!$"
+
+Duellberg_Arena_Text_Intro24:
+	.string "Du kommst nicht an mir vorbei!$"
+
+Duellberg_Arena_Text_Niederlage24:
+	.string "Du bist wirklich stark.$"
+
+Duellberg_Arena_Text_Intro25:
+	.string "Ich trainiere seit Jahren für\n"
+	.string "diesen Kampf!$"
+
+Duellberg_Arena_Text_Niederlage25:
+	.string "Ich muss wohl noch trainieren…$"
+
+Duellberg_Arena_Text_Intro26:
+	.string "Ich habe lange auf dich gewartet!$"
+
+Duellberg_Arena_Text_Niederlage26:
+	.string "Das hätte ich nicht gedacht!$"
+
+Duellberg_Arena_Text_Intro27:
+	.string "Mein Team ist bereit. Und deins?$"
+
+Duellberg_Arena_Text_Niederlage27:
+	.string "Geh weiter, du hast es verdient.$"
+
+Duellberg_Arena_Text_Intro28:
+	.string "Ich trainiere seit Jahren für\n"
+	.string "diesen Kampf!$"
+
+Duellberg_Arena_Text_Niederlage28:
+	.string "Ich muss wohl noch trainieren…$"
+
+Duellberg_Arena_Text_Intro29:
+	.string "Na gut, dann zeig mal her!$"
+
+Duellberg_Arena_Text_Niederlage29:
+	.string "Respekt!$"
+
+Duellberg_Arena_Text_Intro30:
+	.string "Ich bin Paula, Leiter von Bereich\n"
+	.string "3. Zeig, ob du weiter darfst!$"
+
+Duellberg_Arena_Text_Niederlage30:
+	.string "Das war ein echter Kampf!$"
+
+Duellberg_Arena_Text_Intro31:
+	.string "Mein Team ist bereit. Und deins?$"
+
+Duellberg_Arena_Text_Niederlage31:
+	.string "Das hätte ich nicht gedacht!$"
+
+Duellberg_Arena_Text_Intro32:
+	.string "Hier oben zählt nur Stärke. Los\n"
+	.string "geht's!$"
+
+Duellberg_Arena_Text_Niederlage32:
+	.string "Ich muss wohl noch trainieren…$"
+
+Duellberg_Arena_Text_Intro33:
+	.string "Keine Gnade auf dem Duellberg!$"
+
+Duellberg_Arena_Text_Niederlage33:
+	.string "Respekt!$"
+
+Duellberg_Arena_Text_Intro34:
+	.string "Kampf 4 von 10! Bist du bereit?$"
+
+Duellberg_Arena_Text_Niederlage34:
+	.string "Ich muss wohl noch trainieren…$"
+
+Duellberg_Arena_Text_Intro35:
+	.string "Keine Gnade auf dem Duellberg!$"
+
+Duellberg_Arena_Text_Niederlage35:
+	.string "Das war ein echter Kampf!$"
+
+Duellberg_Arena_Text_Intro36:
+	.string "Ich trainiere seit Jahren für\n"
+	.string "diesen Kampf!$"
+
+Duellberg_Arena_Text_Niederlage36:
+	.string "Geh weiter, du hast es verdient.$"
+
+Duellberg_Arena_Text_Intro37:
+	.string "Mein Team ist bereit. Und deins?$"
+
+Duellberg_Arena_Text_Niederlage37:
+	.string "Du bist wirklich stark.$"
+
+Duellberg_Arena_Text_Intro38:
+	.string "Kampf 8 von 10! Bist du bereit?$"
+
+Duellberg_Arena_Text_Niederlage38:
+	.string "Ich muss wohl noch trainieren…$"
+
+Duellberg_Arena_Text_Intro39:
+	.string "Keine Gnade auf dem Duellberg!$"
+
+Duellberg_Arena_Text_Niederlage39:
+	.string "Nicht schlecht…$"
+
+Duellberg_Arena_Text_Intro40:
+	.string "Ich bin Lina, Leiter von Bereich\n"
+	.string "4. Zeig, ob du weiter darfst!$"
+
+Duellberg_Arena_Text_Niederlage40:
+	.string "Ich muss wohl noch trainieren…$"
+
+Duellberg_Arena_Text_Intro41:
+	.string "Keine Gnade auf dem Duellberg!$"
+
+Duellberg_Arena_Text_Niederlage41:
+	.string "Du bist wirklich stark.$"
+
+Duellberg_Arena_Text_Intro42:
+	.string "Ich bin Lukas. Zeig mir, was du\n"
+	.string "kannst!$"
+
+Duellberg_Arena_Text_Niederlage42:
+	.string "Das hätte ich nicht gedacht!$"
+
+Duellberg_Arena_Text_Intro43:
+	.string "Ich bin Alma. Zeig mir, was du\n"
+	.string "kannst!$"
+
+Duellberg_Arena_Text_Niederlage43:
+	.string "Wow… einfach wow.$"
+
+Duellberg_Arena_Text_Intro44:
+	.string "Mein Team ist bereit. Und deins?$"
+
+Duellberg_Arena_Text_Niederlage44:
+	.string "Wow… einfach wow.$"
+
+Duellberg_Arena_Text_Intro45:
+	.string "Ich habe lange auf dich gewartet!$"
+
+Duellberg_Arena_Text_Niederlage45:
+	.string "Das war ein echter Kampf!$"
+
+Duellberg_Arena_Text_Intro46:
+	.string "Ich habe lange auf dich gewartet!$"
+
+Duellberg_Arena_Text_Niederlage46:
+	.string "Das war ein echter Kampf!$"
+
+Duellberg_Arena_Text_Intro47:
+	.string "Ich habe lange auf dich gewartet!$"
+
+Duellberg_Arena_Text_Niederlage47:
+	.string "Ich muss wohl noch trainieren…$"
+
+Duellberg_Arena_Text_Intro48:
+	.string "Mein Team ist bereit. Und deins?$"
+
+Duellberg_Arena_Text_Niederlage48:
+	.string "Das hätte ich nicht gedacht!$"
+
+Duellberg_Arena_Text_Intro49:
+	.string "Ich bin Linus. Zeig mir, was du\n"
+	.string "kannst!$"
+
+Duellberg_Arena_Text_Niederlage49:
+	.string "Nicht schlecht…$"
+
+Duellberg_Arena_Text_Intro50:
+	.string "Ich bin Pia, Leiter von Bereich 5.\n"
+	.string "Zeig, ob du weiter darfst!$"
+
+Duellberg_Arena_Text_Niederlage50:
+	.string "Nicht schlecht…$"
+
+Duellberg_Arena_Text_Intro51:
+	.string "Ich bin Thea. Zeig mir, was du\n"
+	.string "kannst!$"
+
+Duellberg_Arena_Text_Niederlage51:
+	.string "Das war ein echter Kampf!$"
+
+Duellberg_Arena_Text_Intro52:
+	.string "Kampf 2 von 10! Bist du bereit?$"
+
+Duellberg_Arena_Text_Niederlage52:
+	.string "Ich muss wohl noch trainieren…$"
+
+Duellberg_Arena_Text_Intro53:
+	.string "Na gut, dann zeig mal her!$"
+
+Duellberg_Arena_Text_Niederlage53:
+	.string "Du bist wirklich stark.$"
+
+Duellberg_Arena_Text_Intro54:
+	.string "Keine Gnade auf dem Duellberg!$"
+
+Duellberg_Arena_Text_Niederlage54:
+	.string "Ich muss wohl noch trainieren…$"
+
+Duellberg_Arena_Text_Intro55:
+	.string "Du kommst nicht an mir vorbei!$"
+
+Duellberg_Arena_Text_Niederlage55:
+	.string "Das hätte ich nicht gedacht!$"
+
+Duellberg_Arena_Text_Intro56:
+	.string "Hier oben zählt nur Stärke. Los\n"
+	.string "geht's!$"
+
+Duellberg_Arena_Text_Niederlage56:
+	.string "Respekt!$"
+
+Duellberg_Arena_Text_Intro57:
+	.string "Ich trainiere seit Jahren für\n"
+	.string "diesen Kampf!$"
+
+Duellberg_Arena_Text_Niederlage57:
+	.string "Respekt!$"
+
+Duellberg_Arena_Text_Intro58:
+	.string "Kampf 8 von 10! Bist du bereit?$"
+
+Duellberg_Arena_Text_Niederlage58:
+	.string "Du bist wirklich stark.$"
+
+Duellberg_Arena_Text_Intro59:
+	.string "Mein Team ist bereit. Und deins?$"
+
+Duellberg_Arena_Text_Niederlage59:
+	.string "Geh weiter, du hast es verdient.$"
+
+Duellberg_Arena_Text_Intro60:
+	.string "Ich bin Nora, Leiter von Bereich\n"
+	.string "6. Zeig, ob du weiter darfst!$"
+
+Duellberg_Arena_Text_Niederlage60:
+	.string "Respekt!$"
+
+Duellberg_Arena_Text_Intro61:
+	.string "Ich trainiere seit Jahren für\n"
+	.string "diesen Kampf!$"
+
+Duellberg_Arena_Text_Niederlage61:
+	.string "Das war ein echter Kampf!$"
+
+Duellberg_Arena_Text_Intro62:
+	.string "Kampf 2 von 10! Bist du bereit?$"
+
+Duellberg_Arena_Text_Niederlage62:
+	.string "Nicht schlecht…$"
+
+Duellberg_Arena_Text_Intro63:
+	.string "Der Duellberg ist kein Spielplatz!$"
+
+Duellberg_Arena_Text_Niederlage63:
+	.string "Geh weiter, du hast es verdient.$"
+
+Duellberg_Arena_Text_Intro64:
+	.string "Ich habe lange auf dich gewartet!$"
+
+Duellberg_Arena_Text_Niederlage64:
+	.string "Wow… einfach wow.$"
+
+Duellberg_Arena_Text_Intro65:
+	.string "Keine Gnade auf dem Duellberg!$"
+
+Duellberg_Arena_Text_Niederlage65:
+	.string "Das hätte ich nicht gedacht!$"
+
+Duellberg_Arena_Text_Intro66:
+	.string "Ich habe lange auf dich gewartet!$"
+
+Duellberg_Arena_Text_Niederlage66:
+	.string "Wow… einfach wow.$"
+
+Duellberg_Arena_Text_Intro67:
+	.string "Mein Team ist bereit. Und deins?$"
+
+Duellberg_Arena_Text_Niederlage67:
+	.string "Das war ein echter Kampf!$"
+
+Duellberg_Arena_Text_Intro68:
+	.string "Kampf 8 von 10! Bist du bereit?$"
+
+Duellberg_Arena_Text_Niederlage68:
+	.string "Ich muss wohl noch trainieren…$"
+
+Duellberg_Arena_Text_Intro69:
+	.string "Der Duellberg ist kein Spielplatz!$"
+
+Duellberg_Arena_Text_Niederlage69:
+	.string "Wow… einfach wow.$"
+
+Duellberg_Arena_Text_Intro70:
+	.string "Ich bin Bastian, Leiter von\n"
+	.string "Bereich 7. Zeig, ob du weiter\p"
+	.string "darfst!$"
+
+Duellberg_Arena_Text_Niederlage70:
+	.string "Ich muss wohl noch trainieren…$"
+
+Duellberg_Arena_Text_Intro71:
+	.string "Na gut, dann zeig mal her!$"
+
+Duellberg_Arena_Text_Niederlage71:
+	.string "Das hätte ich nicht gedacht!$"
+
+Duellberg_Arena_Text_Intro72:
+	.string "Der Duellberg ist kein Spielplatz!$"
+
+Duellberg_Arena_Text_Niederlage72:
+	.string "Das war ein echter Kampf!$"
+
+Duellberg_Arena_Text_Intro73:
+	.string "Ich habe lange auf dich gewartet!$"
+
+Duellberg_Arena_Text_Niederlage73:
+	.string "Ich muss wohl noch trainieren…$"
+
+Duellberg_Arena_Text_Intro74:
+	.string "Du kommst nicht an mir vorbei!$"
+
+Duellberg_Arena_Text_Niederlage74:
+	.string "Das war ein echter Kampf!$"
+
+Duellberg_Arena_Text_Intro75:
+	.string "Der Duellberg ist kein Spielplatz!$"
+
+Duellberg_Arena_Text_Niederlage75:
+	.string "Geh weiter, du hast es verdient.$"
+
+Duellberg_Arena_Text_Intro76:
+	.string "Ich bin Lasse. Zeig mir, was du\n"
+	.string "kannst!$"
+
+Duellberg_Arena_Text_Niederlage76:
+	.string "Geh weiter, du hast es verdient.$"
+
+Duellberg_Arena_Text_Intro77:
+	.string "Na gut, dann zeig mal her!$"
+
+Duellberg_Arena_Text_Niederlage77:
+	.string "Du bist wirklich stark.$"
+
+Duellberg_Arena_Text_Intro78:
+	.string "Ich habe lange auf dich gewartet!$"
+
+Duellberg_Arena_Text_Niederlage78:
+	.string "Du bist wirklich stark.$"
+
+Duellberg_Arena_Text_Intro79:
+	.string "Hier oben zählt nur Stärke. Los\n"
+	.string "geht's!$"
+
+Duellberg_Arena_Text_Niederlage79:
+	.string "Geh weiter, du hast es verdient.$"
+
+Duellberg_Arena_Text_Intro80:
+	.string "Ich bin Finn, Leiter von Bereich\n"
+	.string "8. Zeig, ob du weiter darfst!$"
+
+Duellberg_Arena_Text_Niederlage80:
+	.string "Geh weiter, du hast es verdient.$"
+
+Duellberg_Arena_Text_Intro81:
+	.string "Kampf 1 von 10! Bist du bereit?$"
+
+Duellberg_Arena_Text_Niederlage81:
+	.string "Das war ein echter Kampf!$"
+
+Duellberg_Arena_Text_Intro82:
+	.string "Der Duellberg ist kein Spielplatz!$"
+
+Duellberg_Arena_Text_Niederlage82:
+	.string "Wow… einfach wow.$"
+
+Duellberg_Arena_Text_Intro83:
+	.string "Na gut, dann zeig mal her!$"
+
+Duellberg_Arena_Text_Niederlage83:
+	.string "Das war ein echter Kampf!$"
+
+Duellberg_Arena_Text_Intro84:
+	.string "Ich habe lange auf dich gewartet!$"
+
+Duellberg_Arena_Text_Niederlage84:
+	.string "Du bist wirklich stark.$"
+
+Duellberg_Arena_Text_Intro85:
+	.string "Der Duellberg ist kein Spielplatz!$"
+
+Duellberg_Arena_Text_Niederlage85:
+	.string "Geh weiter, du hast es verdient.$"
+
+Duellberg_Arena_Text_Intro86:
+	.string "Du kommst nicht an mir vorbei!$"
+
+Duellberg_Arena_Text_Niederlage86:
+	.string "Du bist wirklich stark.$"
+
+Duellberg_Arena_Text_Intro87:
+	.string "Ich bin Zoe. Zeig mir, was du\n"
+	.string "kannst!$"
+
+Duellberg_Arena_Text_Niederlage87:
+	.string "Geh weiter, du hast es verdient.$"
+
+Duellberg_Arena_Text_Intro88:
+	.string "Ich bin Kilian. Zeig mir, was du\n"
+	.string "kannst!$"
+
+Duellberg_Arena_Text_Niederlage88:
+	.string "Das hätte ich nicht gedacht!$"
+
+Duellberg_Arena_Text_Intro89:
+	.string "Hier oben zählt nur Stärke. Los\n"
+	.string "geht's!$"
+
+Duellberg_Arena_Text_Niederlage89:
+	.string "Nicht schlecht…$"
+
+Duellberg_Arena_Text_Intro90:
+	.string "Ich bin Malte, Leiter von Bereich\n"
+	.string "9. Zeig, ob du weiter darfst!$"
+
+Duellberg_Arena_Text_Niederlage90:
+	.string "Du bist wirklich stark.$"
+
+Duellberg_Arena_Text_Intro91:
+	.string "Du kommst nicht an mir vorbei!$"
+
+Duellberg_Arena_Text_Niederlage91:
+	.string "Respekt!$"
+
+Duellberg_Arena_Text_Intro92:
+	.string "Der Duellberg ist kein Spielplatz!$"
+
+Duellberg_Arena_Text_Niederlage92:
+	.string "Geh weiter, du hast es verdient.$"
+
+Duellberg_Arena_Text_Intro93:
+	.string "Ich trainiere seit Jahren für\n"
+	.string "diesen Kampf!$"
+
+Duellberg_Arena_Text_Niederlage93:
+	.string "Das war ein echter Kampf!$"
+
+Duellberg_Arena_Text_Intro94:
+	.string "Mein Team ist bereit. Und deins?$"
+
+Duellberg_Arena_Text_Niederlage94:
+	.string "Nicht schlecht…$"
+
+Duellberg_Arena_Text_Intro95:
+	.string "Hier oben zählt nur Stärke. Los\n"
+	.string "geht's!$"
+
+Duellberg_Arena_Text_Niederlage95:
+	.string "Geh weiter, du hast es verdient.$"
+
+Duellberg_Arena_Text_Intro96:
+	.string "Kampf 6 von 10! Bist du bereit?$"
+
+Duellberg_Arena_Text_Niederlage96:
+	.string "Du bist wirklich stark.$"
+
+Duellberg_Arena_Text_Intro97:
+	.string "Ich habe lange auf dich gewartet!$"
+
+Duellberg_Arena_Text_Niederlage97:
+	.string "Das war ein echter Kampf!$"
+
+Duellberg_Arena_Text_Intro98:
+	.string "Ich bin Hanna. Zeig mir, was du\n"
+	.string "kannst!$"
+
+Duellberg_Arena_Text_Niederlage98:
+	.string "Du bist wirklich stark.$"
+
+Duellberg_Arena_Text_Intro99:
+	.string "Kampf 9 von 10! Bist du bereit?$"
+
+Duellberg_Arena_Text_Niederlage99:
+	.string "Das war ein echter Kampf!$"
+
+Duellberg_Arena_Text_Intro100:
+	.string "Ich bin Brandon, der Pyramidenkönig.\n"
+	.string "Du hast 99 Trainer bezwungen.\p"
+	.string "Doch hier endet dein Weg!\n"
+	.string "Meine Regis kennen keine Gnade!$"
+
+Duellberg_Arena_Text_Niederlage100:
+	.string "Unglaublich…\n"
+	.string "Du hast den Duellberg bezwungen!$"
+

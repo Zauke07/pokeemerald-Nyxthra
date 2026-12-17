@@ -93,3 +93,28 @@ def level_problems(P, species, lo, hi):
     if v["evo_at"] is not None and lo > v["evo_at"] + 10:
         out.append(f"{species} Lv{lo}-{hi} > Entwicklung bei {v['evo_at']}")
     return out
+
+def base_stat_totals():
+    """{species: base stat total}. 'A ? B : C' stat expressions use the newest value (B)."""
+    out = {}
+    for p in sorted(glob.glob(f"{R}/src/data/pokemon/species_info/gen_*_families.h")):
+        t = open(p).read()
+        ms = list(re.finditer(r"\[SPECIES_([A-Z0-9_]+)\]\s*=\s*\n\s*\{", t))
+        mac = {dm.group(1): dm.group(2) for dm in re.finditer(r"#define\s+(\w+)\([^)]*\)((?:[^\n]*\\\n)+[^\n]*)", t)}
+        for i, m in enumerate(ms):
+            b = t[m.end():ms[i + 1].start() if i + 1 < len(ms) else len(t)]
+            end = re.search(r"\n    \},", b)
+            if end: b = b[:end.start()]
+            for call in set(re.findall(r"\b([A-Z][A-Z0-9_]+)\(", b)):
+                if call in mac: b += "\n" + mac[call]
+            total = 0
+            for st in ("baseHP", "baseAttack", "baseDefense", "baseSpeed", "baseSpAttack", "baseSpDefense"):
+                sm = re.search(r"\." + st + r"\s*=\s*([^,\n]+)", b)
+                if not sm: total = None; break
+                expr = sm.group(1)
+                if "?" in expr: expr = expr.split("?")[1].split(":")[0]
+                num = re.search(r"\d+", expr)
+                if not num: total = None; break
+                total += int(num.group())
+            if total: out.setdefault(m.group(1), total)
+    return out

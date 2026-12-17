@@ -289,7 +289,7 @@
 #define B_FLAG_TERA_ORB_CHARGED     0     // Wenn gesetzt, ist der Tera-Orb geladen. Wird nach Heilen automatisch gesetzt und nach Terakristallisieren geleert, sobald konfiguriert.
 #define B_FLAG_TERA_ORB_NO_COST     0     // Wenn gesetzt, verbraucht der Tera-Orb seine Ladung nicht beim Terakristallisieren. In S/V nach Ereignis mit Terapagos.
 #define B_FLAG_SLEEP_CLAUSE         0     // Wenn gesetzt, Schlafklausel aktiv: Hat die Seite bereits ein gegnerisches Pokémon eingeschläfert, darf kein weiteres eingeschläfert werden. KI benötigt AI_FLAG_CHECK_BAD_MOVE.
-#define B_FLAG_NO_WHITEOUT          0     // Wenn gesetzt, kann der Spieler gegen Trainer nicht ohnmächtig werden. Hinweis: Team wird nicht automatisch geheilt!
+#define B_FLAG_NO_WHITEOUT          FLAG_DUELLBERG_ACTIVE     // Wenn gesetzt, kann der Spieler gegen Trainer nicht ohnmächtig werden. Hinweis: Team wird nicht automatisch geheilt!
 
 // Var Settings
 // To use the following features, change the 0 for a var present in include/constants/vars.h, preferably an unused one.

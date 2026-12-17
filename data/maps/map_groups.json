@@ -383,7 +383,10 @@
     "Speicherort",
     "Baustelle",
     "Route111_Messlager",
-    "Tiefenstollen"
+    "Tiefenstollen",
+    "Duellberg_Halle",
+    "Duellberg_Ruheraum",
+    "Duellberg_Arena"
   ],
   "gMapGroup_IndoorRoute112": [
     "Route112_CableCarStation",
