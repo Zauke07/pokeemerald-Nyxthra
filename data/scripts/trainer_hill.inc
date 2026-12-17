@@ -25,7 +25,7 @@ TrainerHill_OnFrame:
 EventScript_TrainerHillTimer::
 	lockall
 	trainerhill_gettime
-	msgbox TrainerHill_Entrance_Text_ChallengeTime, MSGBOX_DEFAULT
+	msgbox TrainerHill_Text_ChallengeTime, MSGBOX_DEFAULT
 	releaseall
 	end
 
@@ -37,7 +37,7 @@ TrainerHill_1F_EventScript_DummyWarpToEntranceCounter::
 
 @ Never reached
 TrainerHill_1F_EventScript_WarpSilentToEntranceCounter::
-	warpsilent MAP_TRAINER_HILL_ENTRANCE, 9, 6
+	warpsilent MAP_DUELLBERG_HALLE, 9, 6
 	waitstate
 	end
 
@@ -49,7 +49,7 @@ TrainerHill_1F_EventScript_Lost::
 
 TrainerHill_EventScript_WarpToEntranceCounter::
 	setvar VAR_TEMP_1, 0
-	warp MAP_TRAINER_HILL_ENTRANCE, 9, 6
+	warp MAP_DUELLBERG_HALLE, 9, 6
 	waitstate
 	end
 
@@ -66,3 +66,6 @@ TrainerHill_EventScript_TrainerBattle::
 	waitbuttonpress
 	closemessage
 	end
+
+TrainerHill_Text_ChallengeTime:
+	.string "{STR_VAR_1} min. {STR_VAR_2}.{STR_VAR_3} s$"

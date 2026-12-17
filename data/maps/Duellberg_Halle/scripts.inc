@@ -24,17 +24,43 @@ Duellberg_Halle_EventScript_Bezwungen::
 	setvar VAR_DUELLBERG_RESULT, 0
 	special HealPlayerParty
 	msgbox Duellberg_Halle_Text_Bezwungen, MSGBOX_DEFAULT
-	goto_if_set FLAG_DUELLBERG_CHAMPION, Duellberg_Halle_EventScript_Ende
+	goto_if_set FLAG_DUELLBERG_CHAMPION, Duellberg_Halle_EventScript_ShinyPruefen
 	setflag FLAG_DUELLBERG_CHAMPION
 	giveitem ITEM_MASTER_BALL
 	msgbox Duellberg_Halle_Text_Belohnung, MSGBOX_DEFAULT
+Duellberg_Halle_EventScript_ShinyPruefen::
+	call_if_unset FLAG_DUELLBERG_SHINY, Duellberg_Halle_EventScript_Shiny
 Duellberg_Halle_EventScript_Ende::
 	releaseall
 	end
 
+Duellberg_Halle_EventScript_Shiny::
+	bufferspeciesname STR_VAR_1, SPECIES_KOMMO_O
+	msgbox Duellberg_Halle_Text_ShinyIntro, MSGBOX_DEFAULT
+	givemon SPECIES_KOMMO_O, 100, ball=ITEM_CHERISH_BALL, nature=NATURE_JOLLY, hpEv=4, atkEv=252, speedEv=252, hpIv=31, atkIv=31, defIv=31, speedIv=31, spAtkIv=31, spDefIv=31, move1=MOVE_DRAGON_DANCE, move2=MOVE_CLOSE_COMBAT, move3=MOVE_SCALE_SHOT, move4=MOVE_IRON_HEAD, shinyMode=SHINY_MODE_ALWAYS
+	goto_if_eq VAR_RESULT, MON_CANT_GIVE, Duellberg_Halle_EventScript_ShinyKeinPlatz
+	copyvar VAR_0x8005, VAR_RESULT
+	setflag FLAG_DUELLBERG_SHINY
+	playfanfare MUS_OBTAIN_ITEM
+	message Duellberg_Halle_Text_ShinyErhalten
+	waitmessage
+	waitfanfare
+	goto_if_ne VAR_0x8005, MON_GIVEN_TO_PC, Duellberg_Halle_EventScript_ShinyFertig
+	msgbox Duellberg_Halle_Text_ShinyPC, MSGBOX_DEFAULT
+	return
+Duellberg_Halle_EventScript_ShinyFertig::
+	waitbuttonpress
+	return
+Duellberg_Halle_EventScript_ShinyKeinPlatz::
+	msgbox Duellberg_Halle_Text_ShinyKeinPlatz, MSGBOX_DEFAULT
+	return
+
 Duellberg_Halle_EventScript_Empfang::
 	lockall
 	faceplayer
+	goto_if_unset FLAG_DUELLBERG_CHAMPION, Duellberg_Halle_EventScript_EmpfangNormal
+	call_if_unset FLAG_DUELLBERG_SHINY, Duellberg_Halle_EventScript_Shiny
+Duellberg_Halle_EventScript_EmpfangNormal::
 	msgbox Duellberg_Halle_Text_Willkommen, MSGBOX_DEFAULT
 Duellberg_Halle_EventScript_Auswahl::
 	message Duellberg_Halle_Text_WelcherBereich
@@ -198,6 +224,26 @@ Duellberg_Halle_Text_Bezwungen:
 Duellberg_Halle_Text_Belohnung:
 	.string "Als Belohnung bekommst du diesen\n"
 	.string "MEISTERBALL. Du hast ihn verdient!$"
+
+Duellberg_Halle_Text_ShinyIntro:
+	.string "Und das ist noch nicht alles!\p"
+	.string "Nimm dieses ganz besondere\n"
+	.string "{STR_VAR_1} mit. Es hat perfekte Werte\l"
+	.string "und schimmert in seltenen Farben!$"
+
+Duellberg_Halle_Text_ShinyErhalten:
+	.string "{PLAYER} erhält ein schillerndes\n"
+	.string "{STR_VAR_1}!$"
+
+Duellberg_Halle_Text_ShinyPC:
+	.string "Dein Team ist voll, darum wurde\n"
+	.string "{STR_VAR_1} auf den PC geschickt.$"
+
+Duellberg_Halle_Text_ShinyKeinPlatz:
+	.string "Oh, du hast gar keinen Platz mehr,\n"
+	.string "nicht mal auf dem PC!\p"
+	.string "Mach Platz und sprich mich dann\n"
+	.string "wieder an.$"
 
 Duellberg_Halle_Text_Maedchen:
 	.string "Ich bin bis Bereich 3 gekommen.\n"

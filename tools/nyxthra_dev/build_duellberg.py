@@ -198,6 +198,13 @@ for n, d in maps.items():
 MART = ["ITEM_ULTRA_BALL", "ITEM_HYPER_POTION", "ITEM_MAX_POTION", "ITEM_FULL_RESTORE", "ITEM_FULL_HEAL", "ITEM_REVIVE",
         "ITEM_MAX_REVIVE", "ITEM_ETHER", "ITEM_MAX_ETHER", "ITEM_ELIXIR", "ITEM_MAX_ELIXIR", "ITEM_X_ATTACK", "ITEM_X_DEFENSE",
         "ITEM_X_SP_ATK", "ITEM_X_SP_DEF", "ITEM_X_SPEED", "ITEM_X_ACCURACY", "ITEM_DIRE_HIT", "ITEM_GUARD_SPEC"]
+# first-clear rewards for areas 1-9 (area 10 = Brandon: Master Ball + shiny)
+REWARDS = [("ITEM_HYPER_POTION", 5), ("ITEM_RARE_CANDY", 3), ("ITEM_PP_UP", 3), ("ITEM_ABILITY_CAPSULE", 1),
+           ("ITEM_EXP_CANDY_XL", 5), ("ITEM_BOTTLE_CAP", 3), ("ITEM_PP_MAX", 3), ("ITEM_GOLD_BOTTLE_CAP", 1),
+           ("ITEM_ABILITY_PATCH", 1)]
+SHINY = ("givemon SPECIES_KOMMO_O, 100, ball=ITEM_CHERISH_BALL, nature=NATURE_JOLLY, hpEv=4, atkEv=252, speedEv=252, "
+         "hpIv=31, atkIv=31, defIv=31, speedIv=31, spAtkIv=31, spDefIv=31, move1=MOVE_DRAGON_DANCE, "
+         "move2=MOVE_CLOSE_COMBAT, move3=MOVE_SCALE_SHOT, move4=MOVE_IRON_HEAD, shinyMode=SHINY_MODE_ALWAYS")
 def common_npcs(p):
     return (f"{p}_EventScript_Schwester::\n\tsetvar VAR_0x800B, LOCALID_{p.upper()}_NURSE\n"
             f"\tcall Common_EventScript_PkmnCenterNurse\n\twaitmessage\n\twaitbuttonpress\n\trelease\n\tend\n\n"
@@ -215,11 +222,26 @@ halle = ("Duellberg_Halle_MapScripts::\n"
     "\tmsgbox Duellberg_Halle_Text_Verloren, MSGBOX_DEFAULT\n\tgoto Duellberg_Halle_EventScript_Auswahl\n\n"
     "Duellberg_Halle_EventScript_Bezwungen::\n\tlockall\n\tsetvar VAR_DUELLBERG_RESULT, 0\n\tspecial HealPlayerParty\n"
     "\tmsgbox Duellberg_Halle_Text_Bezwungen, MSGBOX_DEFAULT\n"
-    "\tgoto_if_set FLAG_DUELLBERG_CHAMPION, Duellberg_Halle_EventScript_Ende\n"
+    "\tgoto_if_set FLAG_DUELLBERG_CHAMPION, Duellberg_Halle_EventScript_ShinyPruefen\n"
     "\tsetflag FLAG_DUELLBERG_CHAMPION\n\tgiveitem ITEM_MASTER_BALL\n"
     "\tmsgbox Duellberg_Halle_Text_Belohnung, MSGBOX_DEFAULT\n"
+    "Duellberg_Halle_EventScript_ShinyPruefen::\n"
+    "\tcall_if_unset FLAG_DUELLBERG_SHINY, Duellberg_Halle_EventScript_Shiny\n"
     "Duellberg_Halle_EventScript_Ende::\n\treleaseall\n\tend\n\n"
+    "Duellberg_Halle_EventScript_Shiny::\n\tbufferspeciesname STR_VAR_1, SPECIES_KOMMO_O\n"
+    "\tmsgbox Duellberg_Halle_Text_ShinyIntro, MSGBOX_DEFAULT\n"
+    f"\t{SHINY}\n"
+    "\tgoto_if_eq VAR_RESULT, MON_CANT_GIVE, Duellberg_Halle_EventScript_ShinyKeinPlatz\n"
+    "\tcopyvar VAR_0x8005, VAR_RESULT\n\tsetflag FLAG_DUELLBERG_SHINY\n"
+    "\tplayfanfare MUS_OBTAIN_ITEM\n\tmessage Duellberg_Halle_Text_ShinyErhalten\n\twaitmessage\n\twaitfanfare\n"
+    "\tgoto_if_ne VAR_0x8005, MON_GIVEN_TO_PC, Duellberg_Halle_EventScript_ShinyFertig\n"
+    "\tmsgbox Duellberg_Halle_Text_ShinyPC, MSGBOX_DEFAULT\n\treturn\n"
+    "Duellberg_Halle_EventScript_ShinyFertig::\n\twaitbuttonpress\n\treturn\n"
+    "Duellberg_Halle_EventScript_ShinyKeinPlatz::\n\tmsgbox Duellberg_Halle_Text_ShinyKeinPlatz, MSGBOX_DEFAULT\n\treturn\n\n"
     "Duellberg_Halle_EventScript_Empfang::\n\tlockall\n\tfaceplayer\n"
+    "\tgoto_if_unset FLAG_DUELLBERG_CHAMPION, Duellberg_Halle_EventScript_EmpfangNormal\n"
+    "\tcall_if_unset FLAG_DUELLBERG_SHINY, Duellberg_Halle_EventScript_Shiny\n"
+    "Duellberg_Halle_EventScript_EmpfangNormal::\n"
     "\tmsgbox Duellberg_Halle_Text_Willkommen, MSGBOX_DEFAULT\n"
     "Duellberg_Halle_EventScript_Auswahl::\n\tmessage Duellberg_Halle_Text_WelcherBereich\n\twaitmessage\n")
 for a in range(10):
@@ -253,6 +275,12 @@ halle += ("Duellberg_Halle_EventScript_AuswahlEnde::\n\tdynmultipush Duellberg_T
                ("Duellberg_Halle_Text_Bezwungen", ["Unfassbar! Du hast Brandon\\n", "besiegt und den DUELLBERG\\l", "bezwungen!\\p",
                    "Dein Name wird hier für immer\\n", "in Erinnerung bleiben!"]),
                ("Duellberg_Halle_Text_Belohnung", ["Als Belohnung bekommst du diesen\\n", "MEISTERBALL. Du hast ihn verdient!"]),
+               ("Duellberg_Halle_Text_ShinyIntro", ["Und das ist noch nicht alles!\\p", "Nimm dieses ganz besondere\\n",
+                   "{STR_VAR_1} mit. Es hat perfekte Werte\\l", "und schimmert in seltenen Farben!"]),
+               ("Duellberg_Halle_Text_ShinyErhalten", ["{PLAYER} erhält ein schillerndes\\n", "{STR_VAR_1}!"]),
+               ("Duellberg_Halle_Text_ShinyPC", ["Dein Team ist voll, darum wurde\\n", "{STR_VAR_1} auf den PC geschickt."]),
+               ("Duellberg_Halle_Text_ShinyKeinPlatz", ["Oh, du hast gar keinen Platz mehr,\\n",
+                   "nicht mal auf dem PC!\\p", "Mach Platz und sprich mich dann\\n", "wieder an."]),
                ("Duellberg_Halle_Text_Maedchen", ["Ich bin bis Bereich 3 gekommen.\\n", "Danach hatten alle Gegner\\l", "Pokémon auf Lv. 60!"]),
                ("Duellberg_Halle_Text_Mann", ["Ganz oben soll Brandon warten,\\n", "der Pyramidenkönig.\\p",
                    "Seine Pokémon sollen Lv. 200\\n", "haben. Wahnsinn!"])]))
@@ -261,10 +289,12 @@ ruhe = ("Duellberg_Ruheraum_MapScripts::\n"
     "\tmap_script MAP_SCRIPT_ON_TRANSITION, Duellberg_Ruheraum_OnTransition\n"
     "\tmap_script MAP_SCRIPT_ON_FRAME_TABLE, Duellberg_Ruheraum_OnFrame\n\t.byte 0\n\n"
     "Duellberg_Ruheraum_OnTransition:\n\tsetflag FLAG_DUELLBERG_ACTIVE\n\tend\n\n"
-    "Duellberg_Ruheraum_OnFrame:\n\tmap_script_2 VAR_DUELLBERG_RESULT, 2, Duellberg_Ruheraum_EventScript_Ankunft\n\t.2byte 0\n\n"
-    "Duellberg_Ruheraum_EventScript_Ankunft::\n\tlockall\n\tsetvar VAR_DUELLBERG_RESULT, 0\n"
+    "Duellberg_Ruheraum_OnFrame:\n\tmap_script_2 VAR_DUELLBERG_RESULT, 2, Duellberg_Ruheraum_EventScript_Ankunft\n\tmap_script_2 VAR_DUELLBERG_RESULT, 4, Duellberg_Ruheraum_EventScript_Ankunft\n\t.2byte 0\n\n"
+    "Duellberg_Ruheraum_EventScript_Ankunft::\n\tlockall\n\tcopyvar VAR_0x8005, VAR_DUELLBERG_RESULT\n\tsetvar VAR_DUELLBERG_RESULT, 0\n"
     "\tcopyvar VAR_0x8004, VAR_DUELLBERG_AREA\n\taddvar VAR_0x8004, 1\n\tbuffernumberstring STR_VAR_1, VAR_0x8004\n"
-    "\tmsgbox Duellberg_Ruheraum_Text_Geschafft, MSGBOX_DEFAULT\n\tcallnative Duellberg_AutoSave\n"
+    "\tmsgbox Duellberg_Ruheraum_Text_Geschafft, MSGBOX_DEFAULT\n"
+    "\tcall_if_eq VAR_0x8005, 4, Duellberg_Ruheraum_EventScript_Belohnung\n"
+    "\tmsgbox Duellberg_Ruheraum_Text_Speichern, MSGBOX_DEFAULT\n\tcallnative Duellberg_AutoSave\n"
     "\tmsgbox Duellberg_Ruheraum_Text_Gespeichert, MSGBOX_DEFAULT\n\treleaseall\n\tend\n\n"
     "Duellberg_Ruheraum_EventScript_Betreuer::\n\tlockall\n\tfaceplayer\n"
     "\tcopyvar VAR_0x8004, VAR_DUELLBERG_AREA\n\taddvar VAR_0x8004, 2\n\tbuffernumberstring STR_VAR_1, VAR_0x8004\n"
@@ -276,9 +306,14 @@ ruhe = ("Duellberg_Ruheraum_MapScripts::\n"
     "Duellberg_Ruheraum_EventScript_Zurueck::\n\tmsgbox Duellberg_Ruheraum_Text_Zurueck, MSGBOX_YESNO\n"
     "\tgoto_if_eq VAR_RESULT, NO, Duellberg_Halle_EventScript_Ende\n\tclosemessage\n"
     "\twarp MAP_DUELLBERG_HALLE, 9, 10\n\twaitstate\n\treleaseall\n\tend\n\n"
+    + "Duellberg_Ruheraum_EventScript_Belohnung::\n\tmsgbox Duellberg_Ruheraum_Text_Belohnung, MSGBOX_DEFAULT\n"
+    + "\tswitch VAR_DUELLBERG_AREA\n" + "".join(f"\tcase {a}, Duellberg_Ruheraum_EventScript_Belohnung{a + 1}\n" for a in range(9))
+    + "\treturn\n\n"
+    + "".join(f"Duellberg_Ruheraum_EventScript_Belohnung{a + 1}::\n\tgiveitem {it}, {q}\n\treturn\n\n" for a, (it, q) in enumerate(REWARDS))
     + common_npcs("Duellberg_Ruheraum")
-    + texts([("Duellberg_Ruheraum_Text_Geschafft", ["Glückwunsch! Bereich {STR_VAR_1}\\n", "ist geschafft!\\p",
-                  "Ich speichere deinen Fortschritt…"]),
+    + texts([("Duellberg_Ruheraum_Text_Geschafft", ["Glückwunsch! Bereich {STR_VAR_1}\\n", "ist geschafft!"]),
+             ("Duellberg_Ruheraum_Text_Belohnung", ["Das war dein erster Sieg in diesem\\n", "Bereich. Hier, deine Belohnung!"]),
+             ("Duellberg_Ruheraum_Text_Speichern", ["Ich speichere deinen Fortschritt…"]),
              ("Duellberg_Ruheraum_Text_Gespeichert", ["Gespeichert! Ruh dich aus, heile dein\\n", "Team und kauf ein, was du brauchst."]),
              ("Duellberg_Ruheraum_Text_Weiter", ["Weiter mit Bereich {STR_VAR_1}?"]),
              ("Duellberg_Ruheraum_Text_Zurueck", ["Möchtest du zurück in die\\n", "Eingangshalle?"])]))
@@ -305,9 +340,12 @@ arena = ("Duellberg_Arena_MapScripts::\n"
     "Duellberg_Arena_EventScript_Geschafft::\n\tcopyvar VAR_0x8004, VAR_DUELLBERG_AREA\n\taddvar VAR_0x8004, 1\n"
     "\tgoto_if_le VAR_0x8004, VAR_DUELLBERG_CLEARED, Duellberg_Arena_EventScript_SchonGeschafft\n"
     "\tcopyvar VAR_DUELLBERG_CLEARED, VAR_0x8004\n"
+    "\tgoto_if_eq VAR_DUELLBERG_AREA, 9, Duellberg_Arena_EventScript_Bezwungen\n"
+    "\tsetvar VAR_DUELLBERG_RESULT, 4\n\tgoto Duellberg_Arena_EventScript_ZumRuheraum\n"
     "Duellberg_Arena_EventScript_SchonGeschafft::\n"
     "\tgoto_if_eq VAR_DUELLBERG_AREA, 9, Duellberg_Arena_EventScript_Bezwungen\n"
-    "\tsetvar VAR_DUELLBERG_RESULT, 2\n\twarp MAP_DUELLBERG_RUHERAUM, 9, 10\n\twaitstate\n\treleaseall\n\tend\n\n"
+    "\tsetvar VAR_DUELLBERG_RESULT, 2\n"
+    "Duellberg_Arena_EventScript_ZumRuheraum::\n\twarp MAP_DUELLBERG_RUHERAUM, 9, 10\n\twaitstate\n\treleaseall\n\tend\n\n"
     "Duellberg_Arena_EventScript_Bezwungen::\n\tsetvar VAR_DUELLBERG_RESULT, 3\n\tclearflag FLAG_DUELLBERG_ACTIVE\n"
     "\twarp MAP_DUELLBERG_HALLE, 9, 10\n\twaitstate\n\treleaseall\n\tend\n\n"
     "Duellberg_Arena_EventScript_GegnerWeg::\n\tremoveobject LOCALID_DUELLBERG_GEGNER\n\tsetflag FLAG_TEMP_11\n\treturn\n\n"

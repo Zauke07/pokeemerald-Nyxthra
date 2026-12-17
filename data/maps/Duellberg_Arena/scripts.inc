@@ -49,9 +49,13 @@ Duellberg_Arena_EventScript_Geschafft::
 	addvar VAR_0x8004, 1
 	goto_if_le VAR_0x8004, VAR_DUELLBERG_CLEARED, Duellberg_Arena_EventScript_SchonGeschafft
 	copyvar VAR_DUELLBERG_CLEARED, VAR_0x8004
+	goto_if_eq VAR_DUELLBERG_AREA, 9, Duellberg_Arena_EventScript_Bezwungen
+	setvar VAR_DUELLBERG_RESULT, 4
+	goto Duellberg_Arena_EventScript_ZumRuheraum
 Duellberg_Arena_EventScript_SchonGeschafft::
 	goto_if_eq VAR_DUELLBERG_AREA, 9, Duellberg_Arena_EventScript_Bezwungen
 	setvar VAR_DUELLBERG_RESULT, 2
+Duellberg_Arena_EventScript_ZumRuheraum::
 	warp MAP_DUELLBERG_RUHERAUM, 9, 10
 	waitstate
 	releaseall

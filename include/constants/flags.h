@@ -732,7 +732,7 @@
 #define FLAG_ITEM_ROUTE138_PP_MAX 0x29F // Nyxthra: Item-Ball
 #define FLAG_DUELLBERG_ACTIVE 0x2A0 // Nyxthra: im Duellberg-Bereich/Ruheraum (kein Speichern, kein Blackout)
 #define FLAG_DUELLBERG_CHAMPION 0x2A1 // Nyxthra: Brandon im Duellberg besiegt
-#define FLAG_UNUSED_0x2A2  0x2A2 // Unused Flag
+#define FLAG_DUELLBERG_SHINY 0x2A2 // Nyxthra: Duellberg-Shiny (Grandiras) abgeholt
 #define FLAG_UNUSED_0x2A3  0x2A3 // Unused Flag
 #define FLAG_UNUSED_0x2A4  0x2A4 // Unused Flag
 #define FLAG_UNUSED_0x2A5  0x2A5 // Unused Flag

@@ -1388,7 +1388,7 @@ void TryPutSmartShopperOnAir(void)
     TVShow *show;
     u8 i;
 
-    if (!(gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_TRAINER_HILL_ENTRANCE) && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_TRAINER_HILL_ENTRANCE))
+    if (!(gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_DUELLBERG_HALLE) && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_DUELLBERG_HALLE))
      && !(gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_BATTLE_FRONTIER_MART) && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_BATTLE_FRONTIER_MART))
      && RandomChance(RNG_NONE, 1, 3))
     {

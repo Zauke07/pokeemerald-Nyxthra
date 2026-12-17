@@ -2161,7 +2161,9 @@ bool8 UsedPokemonCenterWarp(void)
 
 bool32 PlayerNotAtTrainerHillEntrance(void)
 {
-    if (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_TRAINER_HILL_ENTRANCE) && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_TRAINER_HILL_ENTRANCE))
+    // Nyxthra: the old Trainer Hill is now the Duellberg (no union room check at its nurses)
+    if (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_DUELLBERG_HALLE)
+     && (gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_DUELLBERG_HALLE) || gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_DUELLBERG_RUHERAUM)))
         return FALSE;
 
     return TRUE;
