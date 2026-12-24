@@ -227,7 +227,7 @@ SlateportCity_Gym_Text_JonasIntro:
 
 SlateportCity_Gym_Text_JonasDefeat:
 	.string "Da ist mir glatt die Gießpfanne\n"
-	.string "der Hand gefallen…$"
+	.string "aus der Hand gefallen…$"
 
 SlateportCity_Gym_Text_JonasPost:
 	.string "Der Magnet zieht den Container in die\n"
@@ -268,12 +268,12 @@ SlateportCity_Gym_Text_FerdinandIntro:
 	.string "Über die Schmelzrinne bist du also\n"
 	.string "gekommen. Respekt!\p"
 	.string "Aber Hagen bekommst du nur zu sehen,\n"
-	.string "wenn du die Glut meines Hochofens\l"
+	.string "wenn du die Glut meines Schmelzofens\l"
 	.string "überstehst!$"
 
 SlateportCity_Gym_Text_FerdinandDefeat:
 	.string "Ausgeglüht wie Schlacke aus\n"
-	.string "dem Hochofen… Stark!$"
+	.string "dem Schmelzofen… Stark!$"
 
 SlateportCity_Gym_Text_FerdinandPost:
 	.string "Hagen redet nicht viel. Aber wenn er\n"

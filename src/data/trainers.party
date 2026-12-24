@@ -75061,7 +75061,7 @@ Ability: Thick Fat
 - Ice Shard
 
 === TRAINER_NYX_SLATEGYM_1 ===
-Name: Jonas
+Name: Leon
 Class: Giesser
 Pic: Werft Giesser
 Gender: Male
@@ -75088,7 +75088,7 @@ Ability: Levitate
 - Stealth Rock
 
 === TRAINER_NYX_SLATEGYM_2 ===
-Name: Kurt
+Name: Finn
 Class: Schweisser
 Pic: Werft Schweisser
 Gender: Male
@@ -75115,7 +75115,7 @@ Ability: Pressure
 - Roost
 
 === TRAINER_NYX_SLATEGYM_3 ===
-Name: Mareike
+Name: Mia
 Class: Giesserin
 Pic: Werft Giesserin
 Gender: Female
@@ -75142,7 +75142,7 @@ Ability: Mold Breaker
 - Swords Dance
 
 === TRAINER_NYX_SLATEGYM_4 ===
-Name: Ferdinand
+Name: Ben
 Class: Hochoefner
 Pic: Werft Hochoefner
 Gender: Male
