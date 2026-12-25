@@ -75142,9 +75142,9 @@ Ability: Mold Breaker
 - Swords Dance
 
 === TRAINER_NYX_SLATEGYM_4 ===
-Name: Ben
+Name: Hagen
 Class: Hochoefner
-Pic: Werft Hochoefner
+Pic: Hagen Nietfeld
 Gender: Male
 Music: Intense
 Double Battle: No
@@ -75169,9 +75169,9 @@ Ability: Torrent
 - Grass Knot
 
 === TRAINER_NYX_HAGEN ===
-Name: Hagen
+Name: Ben
 Class: Leader
-Pic: Hagen Nietfeld
+Pic: Werft Hochoefner
 Gender: Male
 Music: Male
 Items: Full Restore / Full Restore

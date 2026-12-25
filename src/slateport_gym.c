@@ -1,4 +1,4 @@
-// Nyxthra: Arena Graphitport (Arena 11, Leiter Hagen Nietfeld)
+// Nyxthra: Arena Graphitport (Arena 11, Leiter Ben)
 // Grundriss "Schmelzofen-Kreuz": Mittelhalle mit Giessgrube und Foerderbaendern,
 // West- und Ostkammer hinter Container-Schleusen, Nordarm ueber den Schmelzgraben
 // in den Giesssaal. Weichenhebel lenken die Baender, Magnetschalter ziehen
@@ -278,7 +278,7 @@ void SlateGym_StepMagnet(void)
     DrawWholeMapView();
 }
 
-// Ergebnis: 1 wenn die Bruecke in der Mitte liegt (Weg zu Hagen frei).
+// Ergebnis: 1 wenn die Bruecke in der Mitte liegt (Weg zu Ben frei).
 void SlateGym_IsBridgeOpen(void)
 {
     gSpecialVar_Result = (GetBridgeX() == BRIDGE_MID);

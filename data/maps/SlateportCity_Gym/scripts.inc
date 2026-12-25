@@ -1,4 +1,4 @@
-@ Nyxthra: Arena Graphitport City (Arena 11) - Leiter Hagen Nietfeld (Werftmeister)
+@ Nyxthra: Arena Graphitport City (Arena 11) - Leiter Ben (Werftmeister)
 @ Raetsel-Logik in src/slateport_gym.c (VAR_SLATEGYM_STATE)
 
 SlateportCity_Gym_MapScripts::
@@ -186,18 +186,18 @@ SlateportCity_Gym_Text_Ladle:
 
 SlateportCity_Gym_Text_Statue:
 	.string "Pokémon-Arena Graphitport City\p"
-	.string "Leiter: Hagen Nietfeld\n"
+	.string "Leiter: Ben\n"
 	.string "Der Werftmeister mit Nerven aus Stahl!$"
 
 SlateportCity_Gym_Text_StatueCertified:
 	.string "Pokémon-Arena Graphitport City\p"
-	.string "Hagen Nietfeld - Bezwinger:\n"
+	.string "Ben - Bezwinger:\n"
 	.string "{PLAYER}$"
 
 SlateportCity_Gym_Text_GymGuide:
 	.string "Hey, Champ in spe! Willkommen in der\n"
 	.string "Werft-Arena von Graphitport City!\p"
-	.string "Hagen Nietfeld ist Werftmeister und\n"
+	.string "Ben ist Werftmeister und\n"
 	.string "setzt auf Stahl-Pokémon.\p"
 	.string "Feuer-, Kampf- und Boden-Attacken\n"
 	.string "bringen hier richtig Hitze rein!\p"
@@ -208,7 +208,7 @@ SlateportCity_Gym_Text_GymGuide:
 	.string "Die Magnetschalter ziehen Stahl-\n"
 	.string "container über die Schienen und\l"
 	.string "öffnen so die Schleusen.\p"
-	.string "Die Stahlbrücke zu Hagen fährt der\n"
+	.string "Die Stahlbrücke zu Ben fährt der\n"
 	.string "Magnetkran. Die Kranweiche dafür\l"
 	.string "steht aber ganz woanders!\p"
 	.string "Und keine Sorge: Jeder Schalter lässt\n"
@@ -267,29 +267,28 @@ SlateportCity_Gym_Text_MareikePost:
 SlateportCity_Gym_Text_FerdinandIntro:
 	.string "Über die Schmelzrinne bist du also\n"
 	.string "gekommen. Respekt!\p"
-	.string "Aber Hagen bekommst du nur zu sehen,\n"
-	.string "wenn du die Glut meines Schmelzofens\l"
-	.string "überstehst!$"
+	.string "Aber an Ben kommst du erst vorbei,\n"
+	.string "wenn du meine Schicht überstehst!$"
 
 SlateportCity_Gym_Text_FerdinandDefeat:
-	.string "Ausgeglüht wie Schlacke aus\n"
-	.string "dem Schmelzofen… Stark!$"
+	.string "Feierabend… Meine Werkzeuge sind\n"
+	.string "stumpf gegen dein Team!$"
 
 SlateportCity_Gym_Text_FerdinandPost:
-	.string "Hagen redet nicht viel. Aber wenn er\n"
+	.string "Ben redet nicht viel. Aber wenn er\n"
 	.string "dich lobt, dann meint er es auch so.$"
 
 SlateportCity_Gym_Text_HagenIntro:
 	.string "…Du bist also {PLAYER}.\p"
-	.string "Ich bin Hagen Nietfeld, Werftmeister\n"
-	.string "der Brigg-Werft und Leiter dieser\l"
+	.string "Ich bin Ben, Werftmeister der\n"
+	.string "Brigg-Werft und Leiter dieser\l"
 	.string "Arena.\p"
-	.string "Seit dreißig Jahren baue ich Schiffe.\n"
-	.string "Eine Schweißnaht prüft man nicht mit\l"
-	.string "Worten, sondern unter Last.\p"
+	.string "Am Schmelzofen zählt keine große\n"
+	.string "Rede, sondern nur, was unter Hitze\l"
+	.string "und Last hält.\p"
 	.string "Genauso prüfe ich Herausforderer.\p"
-	.string "Zeig mir, ob du hältst, wenn der\n"
-	.string "Druck steigt!$"
+	.string "Zeig mir, ob du standhältst, wenn die\n"
+	.string "Glut steigt!$"
 
 SlateportCity_Gym_Text_HagenDefeat:
 	.string "…Gute Arbeit.\p"
@@ -298,7 +297,7 @@ SlateportCity_Gym_Text_HagenDefeat:
 	.string "Diesen Orden hast du dir verdient.$"
 
 SlateportCity_Gym_Text_ReceivedBadge:
-	.string "{PLAYER} erhält von Hagen den\n"
+	.string "{PLAYER} erhält von Ben den\n"
 	.string "Werft-Orden!$"
 
 SlateportCity_Gym_Text_ExplainBadge:

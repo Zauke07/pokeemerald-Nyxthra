@@ -1554,5 +1554,5 @@ SlateportCity_EventScript_GymSign::
 
 SlateportCity_Text_GymSign:
 	.string "Werft-Arena von Graphitport City -\n"
-	.string "Leiter: Hagen Nietfeld\p"
+	.string "Leiter: Ben\p"
 	.string "“Eine Naht prüft man unter Last.”$"
