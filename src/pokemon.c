@@ -5297,6 +5297,15 @@ u16 GetBattleBGM(void)
         else
             trainerClass = GetTrainerClassFromId(TRAINER_BATTLE_PARAM.opponentA);
 
+        switch (TRAINER_BATTLE_PARAM.opponentA)
+        {
+        case TRAINER_NYX_HAGEN:
+            return MUS_COL_MIRORB;
+        case TRAINER_NYX_BORIS:
+        case TRAINER_NYX_LENKA:
+            return MUS_COL_CIPHER_ADMIN;
+        }
+
         switch (trainerClass)
         {
         case TRAINER_CLASS_AQUA_LEADER:

@@ -2,7 +2,7 @@
   "id": "MAP_SLATEPORT_CITY_GYM",
   "name": "SlateportCity_Gym",
   "layout": "LAYOUT_SLATEPORT_CITY_GYM",
-  "music": "MUS_DP_GYM",
+  "music": "MUS_COL_PYRITE_TOWN",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_SLATEPORT_CITY",
   "requires_flash": false,

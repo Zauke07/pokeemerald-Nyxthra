@@ -704,7 +704,15 @@
 #define MUS_MOVE_DELETED_SLOW           (MUS_EXTRA_START + 1)
 #define MUS_DEBUG_TEST                  (MUS_EXTRA_START + 2)
 
-#define END_MUS                     MUS_DEBUG_TEST
+#define MUS_COL_START                   MUS_DEBUG_TEST
+
+#define MUS_COL_MIRORB                  (MUS_COL_START + 1)
+#define MUS_COL_AGATE_VILLAGE           (MUS_COL_START + 2)
+#define MUS_COL_PYRITE_TOWN             (MUS_COL_START + 3)
+#define MUS_COL_CIPHER_ADMIN            (MUS_COL_START + 4)
+#define MUS_COL_RELIC_STONE             (MUS_COL_START + 5)
+
+#define END_MUS                     MUS_COL_RELIC_STONE
 
 #define MUS_ROUTE118                0x7FFF  // Map is split into 2 music sections. controlled by GetCurrLocationDefaultMusic().
 

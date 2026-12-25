@@ -2,7 +2,7 @@
   "id": "MAP_VERDANTURF_TOWN_GYM",
   "name": "VerdanturfTown_Gym",
   "layout": "LAYOUT_VERDANTURF_TOWN_GYM",
-  "music": "MUS_DP_GYM",
+  "music": "MUS_COL_AGATE_VILLAGE",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_VERDANTURF_TOWN",
   "requires_flash": false,
