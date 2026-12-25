@@ -979,6 +979,7 @@ enum
     OBJ_EVENT_GFX_ARENA12_ELIAS, // Nyxthra: Arena 12 Botaniker Elias
     OBJ_EVENT_GFX_ARENA12_RONJA, // Nyxthra: Arena 12 Pokémon Ranger Ronja
     OBJ_EVENT_GFX_ARENA12_CLARA, // Nyxthra: Arena 12 Blütenhüterin Clara
+    OBJ_EVENT_GFX_DP_ACE_TRAINER_SNOWF, // Nyxthra: Arena 16 Greta (Schneekostüm)
     
     NUM_OBJ_EVENT_GFX,
 };
@@ -1460,6 +1461,7 @@ enum
 #define OBJ_EVENT_PAL_TAG_ARENA12_ELIAS              0x12C7 // Nyxthra
 #define OBJ_EVENT_PAL_TAG_ARENA12_RONJA              0x12C8 // Nyxthra
 #define OBJ_EVENT_PAL_TAG_ARENA12_CLARA              0x12C9 // Nyxthra
+#define OBJ_EVENT_PAL_TAG_DP_ACE_TRAINER_SNOWF       0x12CA // Nyxthra
 
 #if OW_FOLLOWERS_POKEBALLS
 // Vanilla

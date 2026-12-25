@@ -908,6 +908,7 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_Arena12Elias, OBJ_EVENT_PAL_TAG_ARENA12_ELIAS},
     {gObjectEventPal_Arena12Ronja, OBJ_EVENT_PAL_TAG_ARENA12_RONJA},
     {gObjectEventPal_Arena12Clara, OBJ_EVENT_PAL_TAG_ARENA12_CLARA},
+    {gObjectEventPal_DP_AceTrainerSnowF, OBJ_EVENT_PAL_TAG_DP_ACE_TRAINER_SNOWF},
 #ifdef BUGFIX
     {NULL,                                  OBJ_EVENT_PAL_TAG_NONE},
 #else

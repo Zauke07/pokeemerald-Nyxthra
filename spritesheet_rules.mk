@@ -6651,4 +6651,8 @@ $(OBJEVENTGFXDIR)/people/arena12_ronja.4bpp: %.4bpp: %.png
 $(OBJEVENTGFXDIR)/people/arena12_clara.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 2 -mheight 4
 
+# Nyxthra: Arena 16 Greta (DP Ace Trainer Snow F)
+$(OBJEVENTGFXDIR)/people/DP_ace_trainer_snow_f.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 2 -mheight 4
+
 #End platinum

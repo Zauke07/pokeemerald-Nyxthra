@@ -1,27 +1,35 @@
-// Nyxthra: Arena Firnstadt (Leiterin Lenka Reif)
+// Nyxthra: Arena Firnstadt (Leiterin Lenka Reif) - Variante C: Schneeflocken-Halle (23x30)
 // Waerme-/Licht-Raetsel: Waermeplatten schmelzen Eis, Kristall-Prismen lenken
-// Lichtstrahlen auf Eistore. Alle Zustaende liegen in Flags bzw. VAR_FIRNGYM_PRISMS,
-// die Karte wird bei jedem Laden/Aendern komplett daraus neu gezeichnet.
+// Lichtstrahlen ueber die 6 Eisarme auf den Zentralkristall und die Eistore.
+// Alle Zustaende liegen in Flags bzw. VAR_FIRNGYM_PRISMS; die Karte wird daraus neu gezeichnet.
 #include "global.h"
 #include "event_data.h"
 #include "fieldmap.h"
 #include "field_effect.h"
 #include "field_camera.h"
+#include "overworld.h"
 #include "random.h"
 #include "constants/field_effects.h"
 #include "constants/flags.h"
 #include "constants/vars.h"
 
-#define MT_FLOOR        0x23E
-#define MT_FLOOR_TOP    0x247
-#define MT_FLOOR_L      0x23F
-#define MT_FLOOR_L_TOP  0x246
-#define MT_CORRIDOR     0x282
-#define MT_ICE_FLOOR    0x280
-#define MT_BEAM_H       0x283
-#define MT_BEAM_V       0x284
-#define MT_BEAM_H_TOP   0x285
-#define MT_BEAM_V_TOP   0x286
+#define MAP_W           23
+#define MAP_H           30
+#define SAFE_X          11
+#define SAFE_Y          28
+
+#define MT_SNOW         0x2AE
+#define MT_SNOW_TOP     0x2AF
+#define MT_SNOW_MOTIF   0x2B0
+#define MT_ARM_ICE      0x2B1
+#define MT_ARM_TOP      0x2B2
+#define MT_CENTER_ICE   0x2B3
+#define MT_BEAM_ARM_H   0x2B8
+#define MT_BEAM_ARM_V   0x2B9
+#define MT_BEAM_SNOW_H  0x2BA
+#define MT_BEAM_SNOW_V  0x2BB
+#define MT_BEAM_ARM_X   0x2BC
+
 #define MT_PRISM        0x287   // + Zustand (0 '/', 1 '\', 2 klar), +3 = leuchtend
 #define MT_PRISM_FROZEN 0x28D
 #define MT_LAMP_L       0x28E
@@ -43,40 +51,54 @@ static const s8 sDy[4] = { -1, 0, 1, 0 };
 
 struct FirnPrism { u8 x, y; };
 static const struct FirnPrism sPrisms[] = {
-    { 10, 23 },     // 0  Kammer 1
-    { 12, 18 },     // 1  Kammer 2 unten
-    { 12, 16 },     // 2  Kammer 2 vereist (Platte 2)
-    { 10, 16 },     // 3  Kammer 2 links
-    {  6,  9 },     // 4  Kammer 3 links unten
-    {  6,  7 },     // 5  Kammer 3 links oben
-    { 14,  9 },     // 6  Kammer 3 rechts unten
-    { 14,  7 },     // 7  Kammer 3 rechts oben
+    { 11, 22 },     // 0  Suedarm (Tor 1)
+    {  6, 17 },     // 1  SW-Arm unten
+    {  6, 15 },     // 2  SW-Arm oben (vereist, Platte 2)
+    { 18, 15 },     // 3  SO-Arm oben (Tor 2)
+    {  6, 11 },     // 4  NW-Arm oben
+    {  6, 13 },     // 5  West-Mitte (Fokus West)
+    { 16, 11 },     // 6  NO-Arm oben
+    { 16, 13 },     // 7  Ost-Mitte (Fokus Ost)
 };
 #define NUM_PRISMS ARRAY_COUNT(sPrisms)
 
 struct FirnGate { u8 x, y; u16 flag; };
 static const struct FirnGate sGates[] = {
-    { 10, 21, FLAG_FIRNGYM_GATE1 },
-    { 10, 14, FLAG_FIRNGYM_GATE2 },
-    { 10,  5, FLAG_FIRNGYM_GATE3 },
+    { 11, 20, FLAG_FIRNGYM_GATE1 },
+    { 18,  9, FLAG_FIRNGYM_GATE2 },
+    { 11,  6, FLAG_FIRNGYM_GATE3 },
 };
 
-#define FOCUS_X 10
-#define FOCUS_Y 7
-#define BARRIER_Y 25
-#define ROOM_X0 3
-#define ROOM_X1 17
+#define FOCUS_X     11
+#define FOCUS_Y     13
+#define BARRIER_Y   24
+#define BARRIER_X0  9
+#define BARRIER_X1  13
+#define ROOM_X0     2
+#define ROOM_X1     20
+#define BEAM_Y0     7
+#define BEAM_Y1     23
 
-static const u8 sRoomRows[][2] = { { 6, 12 }, { 15, 19 }, { 22, 26 } };
+#define PLATE1_X    6
+#define PLATE1_Y    26
+#define PLATE2_X    4
+#define PLATE2_Y    8
+#define PLATE3_X    18
+#define PLATE3_Y    7
 
-static u8 sLitPrisms;   // Bitmaske
-static u32 sPrismVisited; // Bit (Prisma*4 + Richtung): Schleifenschutz
-static u8 sFocusIn;     // Bitmaske der Einfallsrichtungen
-static u8 sGateHit;     // Bitmaske getroffener Tore
+static u8 sLitPrisms;       // Bitmaske
+static u32 sPrismVisited;   // Bit (Prisma*4 + Richtung): Schleifenschutz
+static u8 sFocusIn;         // Bitmaske der Einfallsrichtungen
+static u8 sGateHit;         // Bitmaske getroffener Tore
 
 static u32 GetMt(s32 x, s32 y)
 {
     return MapGridGetMetatileIdAt(x + MAP_OFFSET, y + MAP_OFFSET);
+}
+
+static u16 BaseMt(s32 x, s32 y)
+{
+    return gMapHeader.mapLayout->map[y * MAP_W + x] & MAPGRID_METATILE_ID_MASK;
 }
 
 static void SetMt(s32 x, s32 y, u16 mt, bool8 impassable)
@@ -122,31 +144,26 @@ static s8 GateAt(s32 x, s32 y)
 
 static bool8 IsBeamFloor(u32 mt)
 {
-    return mt == MT_FLOOR || mt == MT_FLOOR_TOP || mt == MT_FLOOR_L || mt == MT_FLOOR_L_TOP
-        || (mt >= MT_BEAM_H && mt <= MT_BEAM_V_TOP);
+    return mt == MT_SNOW || mt == MT_SNOW_TOP || mt == MT_SNOW_MOTIF
+        || mt == MT_ARM_ICE || mt == MT_ARM_TOP || mt == MT_CENTER_ICE
+        || (mt >= MT_BEAM_ARM_H && mt <= MT_BEAM_ARM_X);
 }
 
-static bool8 IsTopFloor(u32 mt)
+static bool8 IsArmBase(u16 mt)
 {
-    return mt == MT_FLOOR_TOP || mt == MT_FLOOR_L_TOP || mt == MT_BEAM_H_TOP || mt == MT_BEAM_V_TOP;
+    return mt == MT_ARM_ICE || mt == MT_ARM_TOP || mt == MT_CENTER_ICE;
 }
 
 static void ClearBeams(void)
 {
-    u8 r;
     s32 x, y;
-    for (r = 0; r < ARRAY_COUNT(sRoomRows); r++)
+    for (y = BEAM_Y0; y <= BEAM_Y1; y++)
     {
-        for (y = sRoomRows[r][0]; y <= sRoomRows[r][1]; y++)
+        for (x = ROOM_X0; x <= ROOM_X1; x++)
         {
-            for (x = ROOM_X0; x <= ROOM_X1; x++)
-            {
-                u32 mt = GetMt(x, y);
-                if (mt == MT_BEAM_H || mt == MT_BEAM_V)
-                    SetMt(x, y, (x == ROOM_X0) ? MT_FLOOR_L : MT_FLOOR, FALSE);
-                else if (mt == MT_BEAM_H_TOP || mt == MT_BEAM_V_TOP)
-                    SetMt(x, y, (x == ROOM_X0) ? MT_FLOOR_L_TOP : MT_FLOOR_TOP, FALSE);
-            }
+            u32 mt = GetMt(x, y);
+            if (mt >= MT_BEAM_ARM_H && mt <= MT_BEAM_ARM_X)
+                SetMt(x, y, BaseMt(x, y), FALSE);
         }
     }
 }
@@ -158,6 +175,7 @@ static void TraceBeam(s32 x, s32 y, u8 dir)
     {
         s8 p, g;
         u32 mt;
+        bool8 vert;
         x += sDx[dir];
         y += sDy[dir];
         if ((g = GateAt(x, y)) >= 0)
@@ -186,15 +204,26 @@ static void TraceBeam(s32 x, s32 y, u8 dir)
                 dir = (dir == DIR_E) ? DIR_S : (dir == DIR_S) ? DIR_E : (dir == DIR_W) ? DIR_N : DIR_W;
             continue;
         }
-        if (x < ROOM_X0 || x > ROOM_X1)
+        if (x < ROOM_X0 || x > ROOM_X1 || y < BEAM_Y0 || y > BEAM_Y1)
             return;
         mt = GetMt(x, y);
         if (!IsBeamFloor(mt))
             return;
-        if (IsTopFloor(mt))
-            SetMt(x, y, (dir == DIR_N || dir == DIR_S) ? MT_BEAM_V_TOP : MT_BEAM_H_TOP, FALSE);
+        vert = (dir == DIR_N || dir == DIR_S);
+        if (IsArmBase(BaseMt(x, y)))
+        {
+            if ((vert && mt == MT_BEAM_ARM_H) || (!vert && mt == MT_BEAM_ARM_V))
+                SetMt(x, y, MT_BEAM_ARM_X, FALSE);
+            else if (mt != MT_BEAM_ARM_X)
+                SetMt(x, y, vert ? MT_BEAM_ARM_V : MT_BEAM_ARM_H, FALSE);
+        }
         else
-            SetMt(x, y, (dir == DIR_N || dir == DIR_S) ? MT_BEAM_V : MT_BEAM_H, FALSE);
+        {
+            if ((vert && mt == MT_BEAM_SNOW_H) || (!vert && mt == MT_BEAM_SNOW_V))
+                SetMt(x, y, MT_BEAM_ARM_X, FALSE);
+            else if (mt != MT_BEAM_ARM_X)
+                SetMt(x, y, vert ? MT_BEAM_SNOW_V : MT_BEAM_SNOW_H, FALSE);
+        }
     }
 }
 
@@ -204,24 +233,19 @@ static void FirnGym_Redraw(void)
     u8 i;
     s32 x;
 
-    // Kammer 1: Eisbarriere / Waermeplatte
-    for (x = ROOM_X0; x <= ROOM_X1; x++)
+    // Eisbarriere (Platte 1)
+    for (x = BARRIER_X0; x <= BARRIER_X1; x++)
     {
         if (FlagGet(FLAG_FIRNGYM_PLATE1))
-        {
-            u32 mt = GetMt(x, BARRIER_Y);
-            if (mt == MT_BARRIER || mt == MT_PUDDLE)
-                SetMt(x, BARRIER_Y, (x == ROOM_X0) ? MT_FLOOR_L : MT_FLOOR, FALSE);
-        }
+            SetMt(x, BARRIER_Y, (x >= 10 && x <= 12) ? MT_ARM_ICE : MT_SNOW, FALSE);
         else
-        {
             SetMt(x, BARRIER_Y, MT_BARRIER, TRUE);
-        }
     }
-    SetMt(6, 26, FlagGet(FLAG_FIRNGYM_PLATE1) ? MT_PLATE_ON : MT_PLATE, FALSE);
-    SetMt(15, 15, FlagGet(FLAG_FIRNGYM_PLATE2) ? MT_PLATE_ON : MT_PLATE, FALSE);
-    SetMt(17, 6, FlagGet(FLAG_FIRNGYM_PLATE3) ? MT_PLATE_ON : MT_PLATE, FALSE);
-    SetMt(18, 9, FlagGet(FLAG_FIRNGYM_PLATE3) ? MT_LAMP_R : MT_LAMP_R_FROZEN, TRUE);
+
+    SetMt(PLATE1_X, PLATE1_Y, FlagGet(FLAG_FIRNGYM_PLATE1) ? MT_PLATE_ON : MT_PLATE, FALSE);
+    SetMt(PLATE2_X, PLATE2_Y, FlagGet(FLAG_FIRNGYM_PLATE2) ? MT_PLATE_ON : MT_PLATE, FALSE);
+    SetMt(PLATE3_X, PLATE3_Y, FlagGet(FLAG_FIRNGYM_PLATE3) ? MT_PLATE_ON : MT_PLATE, FALSE);
+    SetMt(20, 11, FlagGet(FLAG_FIRNGYM_PLATE3) ? MT_LAMP_R : MT_LAMP_R_FROZEN, TRUE);
 
     // Strahlen berechnen
     ClearBeams();
@@ -229,12 +253,13 @@ static void FirnGym_Redraw(void)
     sPrismVisited = 0;
     sFocusIn = 0;
     sGateHit = 0;
-    TraceBeam(18, 23, DIR_W);
-    TraceBeam(2, 18, DIR_E);
-    TraceBeam(2, 9, DIR_E);
+    TraceBeam(20, 22, DIR_W);
+    TraceBeam( 2, 17, DIR_E);
+    TraceBeam( 2, 11, DIR_E);
     if (FlagGet(FLAG_FIRNGYM_PLATE3))
-        TraceBeam(18, 9, DIR_W);
-    // Fokus-Kristall: braucht beide Strahlen (von Westen und Osten kommend)
+        TraceBeam(20, 11, DIR_W);
+
+    // Zentraler Fokus-Kristall: braucht beide Strahlen (von Westen und Osten kommend)
     if ((sFocusIn & ((1 << DIR_E) | (1 << DIR_W))) == ((1 << DIR_E) | (1 << DIR_W)))
     {
         SetMt(FOCUS_X, FOCUS_Y, MT_FOCUS_LIT, TRUE);
@@ -262,7 +287,7 @@ static void FirnGym_Redraw(void)
     for (i = 0; i < ARRAY_COUNT(sGates); i++)
     {
         if (FlagGet(sGates[i].flag))
-            SetMt(sGates[i].x, sGates[i].y, MT_CORRIDOR, FALSE);
+            SetMt(sGates[i].x, sGates[i].y, MT_ARM_ICE, FALSE);
         else
             SetMt(sGates[i].x, sGates[i].y, MT_GATE, TRUE);
     }
@@ -278,10 +303,21 @@ static void SpawnSteam(s16 x, s16 y)
     FieldEffectStart(FLDEFF_STEAM);
 }
 
-// MAP_SCRIPT_ON_LOAD: Karte vor dem ersten Zeichnen aufbauen.
+// MAP_SCRIPT_ON_LOAD: Karte vor dem ersten Zeichnen aufbauen + Spielstand-Sicherheit.
 void FirnGym_OnLoad(void)
 {
+    s32 x = gSaveBlock1Ptr->pos.x, y = gSaveBlock1Ptr->pos.y;
+
     FirnGym_Redraw();
+
+    // Spielstaende aus der alten 21x33-Arena: liegt die Position ausserhalb oder
+    // auf einem blockierten Feld in der neuen 23x30-Schneeflocken-Halle, landet der Spieler am Eingang.
+    if (x < 0 || y < 0 || x >= MAP_W || y >= MAP_H
+     || MapGridGetCollisionAt(x + MAP_OFFSET, y + MAP_OFFSET))
+    {
+        gSaveBlock1Ptr->pos.x = SAFE_X;
+        gSaveBlock1Ptr->pos.y = SAFE_Y;
+    }
 }
 
 // Neu zeichnen + neu getroffene Tore schmelzen.
@@ -330,25 +366,25 @@ void FirnGym_MeltEffect(void)
     switch (gSpecialVar_0x8004)
     {
     case 1:
-        for (x = ROOM_X0; x <= ROOM_X1; x++)
+        for (x = BARRIER_X0; x <= BARRIER_X1; x++)
         {
             SetMt(x, BARRIER_Y, MT_PUDDLE, FALSE);
             if ((x & 1) == 0)
                 SpawnSteam(x, BARRIER_Y);
         }
-        SpawnSteam(6, 26);
+        SpawnSteam(PLATE1_X, PLATE1_Y);
         break;
     case 2:
-        SpawnSteam(15, 15);
-        SpawnSteam(12, 16);
-        SpawnSteam(12, 16);
-        SpawnSteam(12, 15);
+        SpawnSteam(PLATE2_X, PLATE2_Y);
+        SpawnSteam(6, 15);
+        SpawnSteam(6, 15);
+        SpawnSteam(6, 14);
         break;
     case 3:
-        SpawnSteam(17, 6);
-        SpawnSteam(18, 9);
-        SpawnSteam(17, 9);
-        SpawnSteam(18, 8);
+        SpawnSteam(PLATE3_X, PLATE3_Y);
+        SpawnSteam(20, 11);
+        SpawnSteam(19, 11);
+        SpawnSteam(20, 10);
         break;
     }
     DrawWholeMapView();

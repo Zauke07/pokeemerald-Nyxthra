@@ -1,4 +1,4 @@
-﻿static const struct SpriteFrameImage sPicTable_BrendanNormal[] = {
+static const struct SpriteFrameImage sPicTable_BrendanNormal[] = {
     overworld_ascending_frames(gObjectEventPic_BrendanNormalRunning, 2, 4),
 };
 
@@ -5651,6 +5651,10 @@ static const struct SpriteFrameImage sPicTable_Arena12Ronja[] = {
 
 static const struct SpriteFrameImage sPicTable_Arena12Clara[] = {
     overworld_ascending_frames(gObjectEventPic_Arena12Clara, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_DP_AceTrainerSnowF[] = {
+    overworld_ascending_frames(gObjectEventPic_DP_AceTrainerSnowF, 2, 4),
 };
 //End Platinum
 

@@ -1641,7 +1641,7 @@ const struct Tileset gTileset_FirnArena =
     .palettes = gTilesetPalettes_FirnArena,
     .metatiles = gMetatiles_FirnArena,
     .metatileAttributes = gMetatileAttributes_FirnArena,
-    .callback = InitTilesetAnim_SootopolisGym,
+    .callback = NULL,
 };
 
 const struct Tileset gTileset_WerftArena =

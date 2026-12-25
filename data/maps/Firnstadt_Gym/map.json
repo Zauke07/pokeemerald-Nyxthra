@@ -18,8 +18,8 @@
     {
       "local_id": "LOCALID_FIRNGYM_LENKA",
       "graphics_id": "OBJ_EVENT_GFX_LENKA_REIF",
-      "x": 10,
-      "y": 2,
+      "x": 11,
+      "y": 4,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 0,
@@ -32,52 +32,52 @@
     {
       "local_id": "LOCALID_FIRNGYM_ELLA",
       "graphics_id": "OBJ_EVENT_GFX_DP_SKIERF",
-      "x": 5,
-      "y": 24,
-      "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
-      "movement_range_x": 0,
-      "movement_range_y": 0,
-      "trainer_type": "TRAINER_TYPE_NORMAL",
-      "trainer_sight_or_berry_tree_id": "5",
-      "script": "Firnstadt_Gym_EventScript_Ella",
-      "flag": "0"
-    },
-    {
-      "local_id": "LOCALID_FIRNGYM_TIMO",
-      "graphics_id": "OBJ_EVENT_GFX_DP_SKIERM",
-      "x": 6,
-      "y": 16,
+      "x": 7,
+      "y": 23,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NORMAL",
       "trainer_sight_or_berry_tree_id": "4",
-      "script": "Firnstadt_Gym_EventScript_Timo",
+      "script": "Firnstadt_Gym_EventScript_Ella",
       "flag": "0"
     },
     {
-      "local_id": "LOCALID_FIRNGYM_GRETA",
-      "graphics_id": "OBJ_EVENT_GFX_DP_ACE_TRAINERF",
+      "local_id": "LOCALID_FIRNGYM_TIMO",
+      "graphics_id": "OBJ_EVENT_GFX_DP_SKIERM",
       "x": 5,
-      "y": 19,
+      "y": 14,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NORMAL",
-      "trainer_sight_or_berry_tree_id": "5",
+      "trainer_sight_or_berry_tree_id": "3",
+      "script": "Firnstadt_Gym_EventScript_Timo",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_FIRNGYM_GRETA",
+      "graphics_id": "OBJ_EVENT_GFX_DP_ACE_TRAINER_SNOWF",
+      "x": 14,
+      "y": 18,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_sight_or_berry_tree_id": "3",
       "script": "Firnstadt_Gym_EventScript_Greta",
       "flag": "0"
     },
     {
       "local_id": "LOCALID_FIRNGYM_SVEN",
       "graphics_id": "OBJ_EVENT_GFX_DP_ACE_TRAINER_SNOWM",
-      "x": 17,
-      "y": 8,
+      "x": 14,
+      "y": 9,
       "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NORMAL",
@@ -89,7 +89,7 @@
       "local_id": "LOCALID_FIRNGYM_GUIDE",
       "graphics_id": "OBJ_EVENT_GFX_MAN_2",
       "x": 9,
-      "y": 30,
+      "y": 27,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 0,
@@ -102,15 +102,15 @@
   ],
   "warp_events": [
     {
-      "x": 10,
-      "y": 32,
+      "x": 11,
+      "y": 29,
       "elevation": 0,
       "dest_map": "MAP_FIRNSTADT",
       "dest_warp_id": "2"
     },
     {
-      "x": 11,
-      "y": 32,
+      "x": 10,
+      "y": 29,
       "elevation": 0,
       "dest_map": "MAP_FIRNSTADT",
       "dest_warp_id": "2"
@@ -128,8 +128,8 @@
     },
     {
       "type": "trigger",
-      "x": 15,
-      "y": 15,
+      "x": 4,
+      "y": 8,
       "elevation": 3,
       "var": "VAR_TEMP_2",
       "var_value": "0",
@@ -137,8 +137,8 @@
     },
     {
       "type": "trigger",
-      "x": 17,
-      "y": 6,
+      "x": 18,
+      "y": 7,
       "elevation": 3,
       "var": "VAR_TEMP_4",
       "var_value": "0",
@@ -148,32 +148,32 @@
   "bg_events": [
     {
       "type": "sign",
-      "x": 10,
-      "y": 23,
+      "x": 11,
+      "y": 22,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Firnstadt_Gym_EventScript_Prism0"
     },
     {
       "type": "sign",
-      "x": 12,
-      "y": 18,
+      "x": 6,
+      "y": 17,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Firnstadt_Gym_EventScript_Prism1"
     },
     {
       "type": "sign",
-      "x": 12,
-      "y": 16,
+      "x": 6,
+      "y": 15,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Firnstadt_Gym_EventScript_Prism2"
     },
     {
       "type": "sign",
-      "x": 10,
-      "y": 16,
+      "x": 18,
+      "y": 15,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Firnstadt_Gym_EventScript_Prism3"
@@ -181,7 +181,7 @@
     {
       "type": "sign",
       "x": 6,
-      "y": 9,
+      "y": 11,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Firnstadt_Gym_EventScript_Prism4"
@@ -189,63 +189,63 @@
     {
       "type": "sign",
       "x": 6,
-      "y": 7,
+      "y": 13,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Firnstadt_Gym_EventScript_Prism5"
     },
     {
       "type": "sign",
-      "x": 14,
-      "y": 9,
+      "x": 16,
+      "y": 11,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Firnstadt_Gym_EventScript_Prism6"
     },
     {
       "type": "sign",
-      "x": 14,
-      "y": 7,
+      "x": 16,
+      "y": 13,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Firnstadt_Gym_EventScript_Prism7"
     },
     {
       "type": "sign",
-      "x": 6,
-      "y": 31,
+      "x": 8,
+      "y": 27,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Firnstadt_Gym_EventScript_Statue"
     },
     {
       "type": "sign",
-      "x": 13,
-      "y": 31,
+      "x": 14,
+      "y": 27,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Firnstadt_Gym_EventScript_Statue"
     },
     {
       "type": "sign",
-      "x": 10,
-      "y": 7,
+      "x": 11,
+      "y": 13,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Firnstadt_Gym_EventScript_Focus"
     },
     {
       "type": "sign",
-      "x": 18,
-      "y": 9,
+      "x": 20,
+      "y": 11,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_EAST",
       "script": "Firnstadt_Gym_EventScript_LampRight"
     },
     {
       "type": "sign",
-      "x": 18,
-      "y": 23,
+      "x": 20,
+      "y": 22,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_EAST",
       "script": "Firnstadt_Gym_EventScript_Lamp"
@@ -253,7 +253,7 @@
     {
       "type": "sign",
       "x": 2,
-      "y": 18,
+      "y": 17,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_WEST",
       "script": "Firnstadt_Gym_EventScript_Lamp"
@@ -261,15 +261,31 @@
     {
       "type": "sign",
       "x": 2,
-      "y": 9,
+      "y": 11,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_WEST",
       "script": "Firnstadt_Gym_EventScript_Lamp"
     },
     {
       "type": "sign",
-      "x": 10,
-      "y": 21,
+      "x": 11,
+      "y": 20,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_NORTH",
+      "script": "Firnstadt_Gym_EventScript_Gate"
+    },
+    {
+      "type": "sign",
+      "x": 18,
+      "y": 9,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_NORTH",
+      "script": "Firnstadt_Gym_EventScript_Gate"
+    },
+    {
+      "type": "sign",
+      "x": 11,
+      "y": 6,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_NORTH",
       "script": "Firnstadt_Gym_EventScript_Gate"
@@ -277,31 +293,15 @@
     {
       "type": "sign",
       "x": 10,
-      "y": 14,
-      "elevation": 0,
-      "player_facing_dir": "BG_EVENT_PLAYER_FACING_NORTH",
-      "script": "Firnstadt_Gym_EventScript_Gate"
-    },
-    {
-      "type": "sign",
-      "x": 10,
-      "y": 5,
-      "elevation": 0,
-      "player_facing_dir": "BG_EVENT_PLAYER_FACING_NORTH",
-      "script": "Firnstadt_Gym_EventScript_Gate"
-    },
-    {
-      "type": "sign",
-      "x": 10,
-      "y": 25,
+      "y": 24,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_NORTH",
       "script": "Firnstadt_Gym_EventScript_Barrier"
     },
     {
       "type": "sign",
-      "x": 8,
-      "y": 25,
+      "x": 11,
+      "y": 24,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_NORTH",
       "script": "Firnstadt_Gym_EventScript_Barrier"
@@ -309,7 +309,7 @@
     {
       "type": "sign",
       "x": 12,
-      "y": 25,
+      "y": 24,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_NORTH",
       "script": "Firnstadt_Gym_EventScript_Barrier"
