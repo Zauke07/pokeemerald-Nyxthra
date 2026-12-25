@@ -422,6 +422,11 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_WerftSchiff
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_WerftLotse;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_WerftNieterin;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_WerftDockarbeiter;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Arena12Nils;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Arena12Lukas;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Arena12Elias;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Arena12Ronja;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Arena12Clara;
 
 // CALEM
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Calem;
@@ -1796,6 +1801,11 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_WERFT_LOTSE] = &gObjectEventGraphicsInfo_WerftLotse,
     [OBJ_EVENT_GFX_WERFT_NIETERIN] = &gObjectEventGraphicsInfo_WerftNieterin,
     [OBJ_EVENT_GFX_WERFT_DOCKARBEITER] = &gObjectEventGraphicsInfo_WerftDockarbeiter,
+    [OBJ_EVENT_GFX_ARENA12_NILS] = &gObjectEventGraphicsInfo_Arena12Nils,
+    [OBJ_EVENT_GFX_ARENA12_LUKAS] = &gObjectEventGraphicsInfo_Arena12Lukas,
+    [OBJ_EVENT_GFX_ARENA12_ELIAS] = &gObjectEventGraphicsInfo_Arena12Elias,
+    [OBJ_EVENT_GFX_ARENA12_RONJA] = &gObjectEventGraphicsInfo_Arena12Ronja,
+    [OBJ_EVENT_GFX_ARENA12_CLARA] = &gObjectEventGraphicsInfo_Arena12Clara,
     [OBJ_EVENT_GFX_CALEM_SURFING] = &gObjectEventGraphicsInfo_CalemSurfing,
     [OBJ_EVENT_GFX_CALEM_FIELD_MOVE] = &gObjectEventGraphicsInfo_CalemFieldMove,
     [OBJ_EVENT_GFX_CALEM_FISHING] = &gObjectEventGraphicsInfo_CalemFishing,

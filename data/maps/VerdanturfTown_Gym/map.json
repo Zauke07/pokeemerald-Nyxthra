@@ -17,7 +17,7 @@
   "object_events": [
     {
       "local_id": "LOCALID_VERDANTGYM_BORIS",
-      "graphics_id": "OBJ_EVENT_GFX_BORIS_WINDHALM",
+      "graphics_id": "OBJ_EVENT_GFX_ARENA12_NILS",
       "x": 10,
       "y": 3,
       "elevation": 3,
@@ -31,7 +31,7 @@
     },
     {
       "local_id": "LOCALID_VERDANTGYM_ANTON",
-      "graphics_id": "OBJ_EVENT_GFX_DP_RANCHER",
+      "graphics_id": "OBJ_EVENT_GFX_ARENA12_LUKAS",
       "x": 7,
       "y": 21,
       "elevation": 3,
@@ -45,7 +45,7 @@
     },
     {
       "local_id": "LOCALID_VERDANTGYM_THEODOR",
-      "graphics_id": "OBJ_EVENT_GFX_DP_SCIENTIST",
+      "graphics_id": "OBJ_EVENT_GFX_ARENA12_ELIAS",
       "x": 5,
       "y": 11,
       "elevation": 3,
@@ -59,7 +59,7 @@
     },
     {
       "local_id": "LOCALID_VERDANTGYM_RONJA",
-      "graphics_id": "OBJ_EVENT_GFX_DP_POKE_RANGERF",
+      "graphics_id": "OBJ_EVENT_GFX_ARENA12_RONJA",
       "x": 15,
       "y": 16,
       "elevation": 3,
@@ -73,7 +73,7 @@
     },
     {
       "local_id": "LOCALID_VERDANTGYM_LAVINIA",
-      "graphics_id": "OBJ_EVENT_GFX_WOMAN_2",
+      "graphics_id": "OBJ_EVENT_GFX_ARENA12_CLARA",
       "x": 13,
       "y": 6,
       "elevation": 3,

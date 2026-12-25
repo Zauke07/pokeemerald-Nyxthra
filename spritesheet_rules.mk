@@ -6631,4 +6631,24 @@ $(OBJEVENTGFXDIR)/people/werft_nieterin.4bpp: %.4bpp: %.png
 $(OBJEVENTGFXDIR)/people/werft_dockarbeiter.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 2 -mheight 4
 
+# Nyxthra: Arena 12 Leiter Nils
+$(OBJEVENTGFXDIR)/people/arena12_nils.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 2 -mheight 4
+
+# Nyxthra: Arena 12 Gärtner Lukas
+$(OBJEVENTGFXDIR)/people/arena12_lukas.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 2 -mheight 4
+
+# Nyxthra: Arena 12 Botaniker Elias
+$(OBJEVENTGFXDIR)/people/arena12_elias.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 2 -mheight 4
+
+# Nyxthra: Arena 12 Pokémon Ranger Ronja
+$(OBJEVENTGFXDIR)/people/arena12_ronja.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 2 -mheight 4
+
+# Nyxthra: Arena 12 Blütenhüterin Clara
+$(OBJEVENTGFXDIR)/people/arena12_clara.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 2 -mheight 4
+
 #End platinum

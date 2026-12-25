@@ -1,4 +1,4 @@
-// Nyxthra: Arena Wiesenflur (Arena 12, Leiter Boris Windhalm)
+// Nyxthra: Arena Wiesenflur (Arena 12, Leiter Nils)
 // Botanisches Kreuz-Atrium (Variante C) mit Zentral-Brunnen:
 // Dachluken-Hebel lenken Sonnenlicht auf eine Knospe im West- bzw. Ostarm,
 // deren Ranke als Bruecke ueber den Teich waechst (bleibt dauerhaft stehen).

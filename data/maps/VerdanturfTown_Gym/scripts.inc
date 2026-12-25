@@ -1,4 +1,4 @@
-@ Nyxthra: Arena Wiesenflur (Arena 12) - Leiter Boris Windhalm (Bergluft-Wart)
+@ Nyxthra: Arena Wiesenflur (Arena 12) - Leiter Nils (Bergluft-Wart)
 @ Raetsel-Logik in src/verdanturf_gym.c (VAR_VERDANTGYM_STATE)
 
 VerdanturfTown_Gym_MapScripts::
@@ -210,19 +210,19 @@ VerdanturfTown_Gym_Text_Bud:
 
 VerdanturfTown_Gym_Text_Statue:
 	.string "Pokémon-Arena Wiesenflur\p"
-	.string "Leiter: Boris Windhalm\n"
+	.string "Leiter: Nils\n"
 	.string "Der Bergluft-Wart, dem der Wind\l"
 	.string "die Samen zuträgt!$"
 
 VerdanturfTown_Gym_Text_StatueCertified:
 	.string "Pokémon-Arena Wiesenflur\p"
-	.string "Boris Windhalm - Bezwinger:\n"
+	.string "Nils - Bezwinger:\n"
 	.string "{PLAYER}$"
 
 VerdanturfTown_Gym_Text_GymGuide:
 	.string "Hey, Champ in spe! Willkommen im\n"
 	.string "Botanischen Atrium von Wiesenflur!\p"
-	.string "Leiter Boris Windhalm erforscht\n"
+	.string "Leiter Nils erforscht\n"
 	.string "die Bergluft und setzt auf\l"
 	.string "Pflanzen-Pokémon.\p"
 	.string "Feuer-, Eis-, Flug-, Gift- und\n"
@@ -294,13 +294,13 @@ VerdanturfTown_Gym_Text_LaviniaDefeat:
 	.string "Oh… Mein Duft ist verflogen.$"
 
 VerdanturfTown_Gym_Text_LaviniaPost:
-	.string "Boris sagt: Der Wind trägt jeden\n"
+	.string "Nils sagt: Der Wind trägt jeden\n"
 	.string "Samen dorthin, wo er wachsen soll.$"
 
 VerdanturfTown_Gym_Text_BorisIntro:
 	.string "Spürst du den Luftzug? Hier oben\n"
 	.string "weht immer eine frische Brise.\p"
-	.string "Ich bin Boris Windhalm, der\n"
+	.string "Ich bin Nils, der\n"
 	.string "Bergluft-Wart von Wiesenflur und\l"
 	.string "Leiter dieser Arena.\p"
 	.string "Seit Jahren messe ich den Wind, der\n"
@@ -319,7 +319,7 @@ VerdanturfTown_Gym_Text_BorisDefeat:
 	.string "Diesen Orden hast du dir verdient.$"
 
 VerdanturfTown_Gym_Text_ReceivedBadge:
-	.string "{PLAYER} erhält von Boris den\n"
+	.string "{PLAYER} erhält von Nils den\n"
 	.string "Blütenkelch-Orden!$"
 
 VerdanturfTown_Gym_Text_ExplainBadge:

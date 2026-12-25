@@ -75224,9 +75224,9 @@ Ability: Clear Body
 - Bullet Punch
 
 === TRAINER_NYX_VERDANTGYM_1 ===
-Name: Anton
+Name: Lukas
 Class: Gardener
-Pic: DP Rancher
+Pic: Arena12 Lukas
 Gender: Male
 Music: Male
 Double Battle: No
@@ -75251,9 +75251,9 @@ Ability: Poison Heal
 - Rock Tomb
 
 === TRAINER_NYX_VERDANTGYM_2 ===
-Name: Theodor
+Name: Elias
 Class: Botanist
-Pic: DP Scientist
+Pic: Arena12 Elias
 Gender: Male
 Music: Male
 Double Battle: No
@@ -75280,7 +75280,7 @@ Ability: Regenerator
 === TRAINER_NYX_VERDANTGYM_3 ===
 Name: Ronja
 Class: Pkmn Ranger
-Pic: DP Pokemon Ranger F
+Pic: Arena12 Ronja
 Gender: Female
 Music: Female
 Double Battle: No
@@ -75305,9 +75305,9 @@ Ability: Shell Armor
 - Crunch
 
 === TRAINER_NYX_VERDANTGYM_4 ===
-Name: Lavinia
-Class: Aroma Lady
-Pic: DP Aroma Lady
+Name: Clara
+Class: Bluetenhueterin
+Pic: Arena12 Clara
 Gender: Female
 Music: Female
 Double Battle: No
@@ -75332,9 +75332,9 @@ Ability: Own Tempo
 - Energy Ball
 
 === TRAINER_NYX_BORIS ===
-Name: Boris
+Name: Nils
 Class: Leader
-Pic: Boris Windhalm
+Pic: Arena12 Nils
 Gender: Male
 Music: Male
 Items: Full Restore / Full Restore

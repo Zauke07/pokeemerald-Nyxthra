@@ -133,6 +133,6 @@ VerdanturfTown_EventScript_GymSign::
 
 VerdanturfTown_Text_GymSign:
 	.string "Gewächshaus-Arena von Wiesenflur -\n"
-	.string "Leiter: Boris Windhalm\p"
+	.string "Leiter: Nils\p"
 	.string "“Der Wind trägt jeden Samen dorthin,\n"
 	.string "wo er wachsen soll.”$"

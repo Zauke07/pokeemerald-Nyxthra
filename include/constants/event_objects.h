@@ -974,6 +974,11 @@ enum
     OBJ_EVENT_GFX_WERFT_LOTSE, // Nyxthra: Werft-Trainer
     OBJ_EVENT_GFX_WERFT_NIETERIN, // Nyxthra: Werft-Trainer
     OBJ_EVENT_GFX_WERFT_DOCKARBEITER, // Nyxthra: Werft-Trainer
+    OBJ_EVENT_GFX_ARENA12_NILS, // Nyxthra: Arena 12 Leiter Nils
+    OBJ_EVENT_GFX_ARENA12_LUKAS, // Nyxthra: Arena 12 Gärtner Lukas
+    OBJ_EVENT_GFX_ARENA12_ELIAS, // Nyxthra: Arena 12 Botaniker Elias
+    OBJ_EVENT_GFX_ARENA12_RONJA, // Nyxthra: Arena 12 Pokémon Ranger Ronja
+    OBJ_EVENT_GFX_ARENA12_CLARA, // Nyxthra: Arena 12 Blütenhüterin Clara
     
     NUM_OBJ_EVENT_GFX,
 };
@@ -1450,6 +1455,11 @@ enum
 #define OBJ_EVENT_PAL_TAG_WERFT_LOTSE               0x12FC // Nyxthra
 #define OBJ_EVENT_PAL_TAG_WERFT_NIETERIN            0x12FD // Nyxthra
 #define OBJ_EVENT_PAL_TAG_WERFT_DOCKARBEITER        0x12FE // Nyxthra
+#define OBJ_EVENT_PAL_TAG_ARENA12_NILS               0x12C5 // Nyxthra
+#define OBJ_EVENT_PAL_TAG_ARENA12_LUKAS              0x12C6 // Nyxthra
+#define OBJ_EVENT_PAL_TAG_ARENA12_ELIAS              0x12C7 // Nyxthra
+#define OBJ_EVENT_PAL_TAG_ARENA12_RONJA              0x12C8 // Nyxthra
+#define OBJ_EVENT_PAL_TAG_ARENA12_CLARA              0x12C9 // Nyxthra
 
 #if OW_FOLLOWERS_POKEBALLS
 // Vanilla

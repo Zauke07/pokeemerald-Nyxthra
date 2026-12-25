@@ -445,6 +445,11 @@ enum __attribute__((packed)) TrainerPicID
     TRAINER_PIC_WERFT_LOTSE, // Nyxthra: Werft-Trainer
     TRAINER_PIC_WERFT_NIETERIN, // Nyxthra: Werft-Trainer
     TRAINER_PIC_WERFT_DOCKARBEITER, // Nyxthra: Werft-Trainer
+    TRAINER_PIC_ARENA12_NILS, // Nyxthra: Arena 12 Leiter Nils
+    TRAINER_PIC_ARENA12_LUKAS, // Nyxthra: Arena 12 Gärtner Lukas
+    TRAINER_PIC_ARENA12_ELIAS, // Nyxthra: Arena 12 Botaniker Elias
+    TRAINER_PIC_ARENA12_RONJA, // Nyxthra: Arena 12 Pokémon Ranger Ronja
+    TRAINER_PIC_ARENA12_CLARA, // Nyxthra: Arena 12 Blütenhüterin Clara
     TRAINER_PIC_PLAYER_AVATAR,
     TRAINER_PIC_PLAYER_OPPOSITE_AVATAR,
 
@@ -899,6 +904,7 @@ enum TrainerClassID
     TRAINER_CLASS_LOTSE, // Nyxthra: Lotse
     TRAINER_CLASS_NIETERIN, // Nyxthra: Nieterin
     TRAINER_CLASS_DOCKARBEITER, // Nyxthra: Dockarbeiter
+    TRAINER_CLASS_BLUETENHUETERIN, // Nyxthra: Blütenhüterin
 
     TRAINER_CLASS_COUNT,
 };

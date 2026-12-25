@@ -5632,6 +5632,26 @@ static const struct SpriteFrameImage sPicTable_WerftNieterin[] = {
 static const struct SpriteFrameImage sPicTable_WerftDockarbeiter[] = {
     overworld_ascending_frames(gObjectEventPic_WerftDockarbeiter, 2, 4),
 };
+
+static const struct SpriteFrameImage sPicTable_Arena12Nils[] = {
+    overworld_ascending_frames(gObjectEventPic_Arena12Nils, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_Arena12Lukas[] = {
+    overworld_ascending_frames(gObjectEventPic_Arena12Lukas, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_Arena12Elias[] = {
+    overworld_ascending_frames(gObjectEventPic_Arena12Elias, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_Arena12Ronja[] = {
+    overworld_ascending_frames(gObjectEventPic_Arena12Ronja, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_Arena12Clara[] = {
+    overworld_ascending_frames(gObjectEventPic_Arena12Clara, 2, 4),
+};
 //End Platinum
 
 static const struct SpriteFrameImage sPicTable_OldMan1[] = {
