@@ -441,3 +441,5 @@ const u16 gMetatiles_WerftArena[] = INCBIN_U16("data/tilesets/secondary/werft_ar
 const u16 gMetatileAttributes_WerftArena[] = INCBIN_U16("data/tilesets/secondary/werft_arena/metatile_attributes.bin");
 const u16 gMetatiles_WiesenArena[] = INCBIN_U16("data/tilesets/secondary/wiesen_arena/metatiles.bin");
 const u16 gMetatileAttributes_WiesenArena[] = INCBIN_U16("data/tilesets/secondary/wiesen_arena/metatile_attributes.bin");
+const u16 gMetatiles_WolkenArena[] = INCBIN_U16("data/tilesets/secondary/wolken_arena/metatiles.bin");
+const u16 gMetatileAttributes_WolkenArena[] = INCBIN_U16("data/tilesets/secondary/wolken_arena/metatile_attributes.bin");

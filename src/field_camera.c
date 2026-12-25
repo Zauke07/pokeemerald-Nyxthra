@@ -84,7 +84,7 @@ void FieldUpdateBgTilemapScroll(void)
     SetGpuReg(REG_OFFSET_BG2HOFS, r5);
     SetGpuReg(REG_OFFSET_BG2VOFS, r4);
     // Nyxthra: Wolkenpfad - eigene Wolkenebene auf BG3 zieht langsam von rechts nach links
-    if (gMapHeader.mapLayoutId == LAYOUT_WOLKENPFAD)
+    if (gMapHeader.mapLayoutId == LAYOUT_WOLKENPFAD || gMapHeader.mapLayoutId == LAYOUT_WOLKENGRAT)
     {
         static u16 sNyxCloudTimer, sNyxCloudDrift;
         if (++sNyxCloudTimer >= 12)
@@ -261,7 +261,7 @@ static void DrawMetatileAt(const struct MapLayout *mapLayout, u16 offset, int x,
 static void DrawMetatile(s32 metatileLayerType, const u16 *tiles, u16 offset)
 {
     // Nyxthra: Wolkenpfad - BG3 zeigt immer die feste Wolkenebene, Gelaende liegt auf BG2/BG1
-    if (gMapHeader.mapLayoutId == LAYOUT_WOLKENPFAD)
+    if (gMapHeader.mapLayoutId == LAYOUT_WOLKENPFAD || gMapHeader.mapLayoutId == LAYOUT_WOLKENGRAT)
     {
         gOverworldTilemapBuffer_Bg3[offset] = sWolkenpfadBg3[offset & 0x3FF];
         gOverworldTilemapBuffer_Bg3[offset + 1] = sWolkenpfadBg3[(offset + 1) & 0x3FF];

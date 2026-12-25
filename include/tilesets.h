@@ -67,5 +67,6 @@ extern const struct Tileset gTileset_Schnee;
 extern const struct Tileset gTileset_FirnArena;
 extern const struct Tileset gTileset_WerftArena;
 extern const struct Tileset gTileset_WiesenArena;
+extern const struct Tileset gTileset_WolkenArena;
 
 #endif //GUARD_tilesets_H

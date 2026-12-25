@@ -75385,3 +75385,166 @@ Ability: Unburden
 - Dragon Pulse
 - Focus Blast
 - Earthquake
+
+=== TRAINER_NYX_WOLKENGYM_1 ===
+Name: Falk
+Class: Dragon Tamer
+Pic: Arena13 Falk
+Gender: Male
+Music: Intense
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+Shelgon @ Eviolite
+Level: 130
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Rock Head
+- Dragon Claw
+- Crunch
+- Brick Break
+- Iron Defense
+
+Fraxure @ Eviolite
+Level: 131
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Mold Breaker
+- Dragon Dance
+- Breaking Swipe
+- Iron Tail
+- Shadow Claw
+
+=== TRAINER_NYX_WOLKENGYM_2 ===
+Name: Yara
+Class: Himmelsreiterin
+Pic: Arena13 Yara
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+Altaria @ Leftovers
+Level: 131
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Natural Cure
+- Dragon Pulse
+- Moonblast
+- Hurricane
+- Roost
+
+Druddigon @ Rocky Helmet
+Level: 132
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Rough Skin
+- Outrage
+- Fire Punch
+- Iron Head
+- Sucker Punch
+
+=== TRAINER_NYX_WOLKENGYM_3 ===
+Name: Levin
+Class: Wolkenwaechter
+Pic: Arena13 Levin
+Gender: Male
+Music: Cool
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+Gabite @ Eviolite
+Level: 132
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Rough Skin
+- Earthquake
+- Dragon Claw
+- Stone Edge
+- Swords Dance
+
+Sliggoo Hisui @ Eviolite
+Level: 133
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Shell Armor
+- Dragon Pulse
+- Flash Cannon
+- Ice Beam
+- Shelter
+
+=== TRAINER_NYX_WOLKENGYM_4 ===
+Name: Fenja
+Class: Sturmbotin
+Pic: Arena13 Fenja
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+Flygon @ Life Orb
+Level: 133
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Levitate
+- Earthquake
+- Dragon Claw
+- U-turn
+- Rock Slide
+
+Noivern @ Choice Specs
+Level: 134
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Infiltrator
+- Draco Meteor
+- Hurricane
+- Flamethrower
+- Boomburst
+
+=== TRAINER_NYX_SORA ===
+Name: Sora
+Class: Leader
+Pic: Arena13 Sora
+Gender: Female
+Music: Female
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability / Smart Switching
+
+Dragonair @ Eviolite
+Level: 134
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Marvel Scale
+- Dragon Dance
+- Extreme Speed
+- Breaking Swipe
+- Aqua Tail
+
+Altaria @ Sitrus Berry
+Level: 135
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Natural Cure
+- Dragon Pulse
+- Moonblast
+- Flamethrower
+- Roost
+
+Flygon @ Focus Sash
+Level: 136
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Levitate
+- Dragon Dance
+- Earthquake
+- Breaking Swipe
+- Fire Punch
+
+Haxorus @ Lum Berry
+Level: 137
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Mold Breaker
+- Dragon Dance
+- Outrage
+- Earthquake
+- Iron Head
+
+Dragapult @ Life Orb
+Level: 139
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Clear Body
+- Dragon Darts
+- Phantom Force
+- U-turn
+- Flamethrower

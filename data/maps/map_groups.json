@@ -147,7 +147,8 @@
     "Wolkenpfad",
     "Firnpfad",
     "Wissenssee",
-    "Firnstadt"
+    "Firnstadt",
+    "Wolkengrat"
   ],
   "gMapGroup_IndoorLittleroot": [
     "LittlerootTown_BrendansHouse_1F",
@@ -189,7 +190,8 @@
     "LavaridgeTown_Vulkanwacht",
     "Firnstadt_PokemonCenter_1F",
     "Firnstadt_Mart",
-    "Firnstadt_Gym"
+    "Firnstadt_Gym",
+    "Wolkengrat_Gym"
   ],
   "gMapGroup_IndoorFallarbor": [
     "FallarborTown_Mart",

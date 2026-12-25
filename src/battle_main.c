@@ -448,6 +448,9 @@ const struct TrainerClass gTrainerClasses[TRAINER_CLASS_COUNT] =
     [TRAINER_CLASS_NIETERIN] =               { _("Nieterin"), 12 },
     [TRAINER_CLASS_DOCKARBEITER] =           { _("Dockarbeiter"), 12 },
     [TRAINER_CLASS_BLUETENHUETERIN] =        { _("Blütenhüterin"), 12 },
+    [TRAINER_CLASS_HIMMELSREITERIN] =        { _("Himmelsreiterin"), 12 },
+    [TRAINER_CLASS_WOLKENWAECHTER] =         { _("Wolkenwächter"), 12 },
+    [TRAINER_CLASS_STURMBOTIN] =             { _("Sturmbotin"), 12 },
 };
 
 static void (*const sTurnActionsFuncsTable[])(void) =

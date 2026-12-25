@@ -427,6 +427,11 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Arena12Luka
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Arena12Elias;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Arena12Ronja;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Arena12Clara;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Arena13Sora;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Arena13Falk;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Arena13Yara;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Arena13Levin;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Arena13Fenja;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_DP_AceTrainerSnowF;
 
 // CALEM
@@ -1807,6 +1812,11 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_ARENA12_ELIAS] = &gObjectEventGraphicsInfo_Arena12Elias,
     [OBJ_EVENT_GFX_ARENA12_RONJA] = &gObjectEventGraphicsInfo_Arena12Ronja,
     [OBJ_EVENT_GFX_ARENA12_CLARA] = &gObjectEventGraphicsInfo_Arena12Clara,
+    [OBJ_EVENT_GFX_ARENA13_SORA] = &gObjectEventGraphicsInfo_Arena13Sora,
+    [OBJ_EVENT_GFX_ARENA13_FALK] = &gObjectEventGraphicsInfo_Arena13Falk,
+    [OBJ_EVENT_GFX_ARENA13_YARA] = &gObjectEventGraphicsInfo_Arena13Yara,
+    [OBJ_EVENT_GFX_ARENA13_LEVIN] = &gObjectEventGraphicsInfo_Arena13Levin,
+    [OBJ_EVENT_GFX_ARENA13_FENJA] = &gObjectEventGraphicsInfo_Arena13Fenja,
     [OBJ_EVENT_GFX_DP_ACE_TRAINER_SNOWF] = &gObjectEventGraphicsInfo_DP_AceTrainerSnowF,
     [OBJ_EVENT_GFX_CALEM_SURFING] = &gObjectEventGraphicsInfo_CalemSurfing,
     [OBJ_EVENT_GFX_CALEM_FIELD_MOVE] = &gObjectEventGraphicsInfo_CalemFieldMove,

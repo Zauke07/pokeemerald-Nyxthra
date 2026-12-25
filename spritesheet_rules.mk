@@ -6655,4 +6655,24 @@ $(OBJEVENTGFXDIR)/people/arena12_clara.4bpp: %.4bpp: %.png
 $(OBJEVENTGFXDIR)/people/DP_ace_trainer_snow_f.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 2 -mheight 4
 
+# Nyxthra: Arena 13 Leiterin Sora
+$(OBJEVENTGFXDIR)/people/arena13_sora.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 2 -mheight 4
+
+# Nyxthra: Arena 13 Drachenprofi Falk
+$(OBJEVENTGFXDIR)/people/arena13_falk.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 2 -mheight 4
+
+# Nyxthra: Arena 13 Himmelsreiterin Yara
+$(OBJEVENTGFXDIR)/people/arena13_yara.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 2 -mheight 4
+
+# Nyxthra: Arena 13 Wolkenwächter Levin
+$(OBJEVENTGFXDIR)/people/arena13_levin.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 2 -mheight 4
+
+# Nyxthra: Arena 13 Sturmbotin Fenja
+$(OBJEVENTGFXDIR)/people/arena13_fenja.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 2 -mheight 4
+
 #End platinum

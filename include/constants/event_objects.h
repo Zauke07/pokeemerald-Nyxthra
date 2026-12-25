@@ -980,6 +980,11 @@ enum
     OBJ_EVENT_GFX_ARENA12_RONJA, // Nyxthra: Arena 12 Pokémon Ranger Ronja
     OBJ_EVENT_GFX_ARENA12_CLARA, // Nyxthra: Arena 12 Blütenhüterin Clara
     OBJ_EVENT_GFX_DP_ACE_TRAINER_SNOWF, // Nyxthra: Arena 16 Greta (Schneekostüm)
+    OBJ_EVENT_GFX_ARENA13_SORA, // Nyxthra: Arena 13 Leiterin Sora
+    OBJ_EVENT_GFX_ARENA13_FALK, // Nyxthra: Arena 13 Drachenprofi Falk
+    OBJ_EVENT_GFX_ARENA13_YARA, // Nyxthra: Arena 13 Himmelsreiterin Yara
+    OBJ_EVENT_GFX_ARENA13_LEVIN, // Nyxthra: Arena 13 Wolkenwächter Levin
+    OBJ_EVENT_GFX_ARENA13_FENJA, // Nyxthra: Arena 13 Sturmbotin Fenja
     
     NUM_OBJ_EVENT_GFX,
 };
@@ -1462,6 +1467,11 @@ enum
 #define OBJ_EVENT_PAL_TAG_ARENA12_RONJA              0x12C8 // Nyxthra
 #define OBJ_EVENT_PAL_TAG_ARENA12_CLARA              0x12C9 // Nyxthra
 #define OBJ_EVENT_PAL_TAG_DP_ACE_TRAINER_SNOWF       0x12CA // Nyxthra
+#define OBJ_EVENT_PAL_TAG_ARENA13_SORA               0x12CB // Nyxthra
+#define OBJ_EVENT_PAL_TAG_ARENA13_FALK               0x12CC // Nyxthra
+#define OBJ_EVENT_PAL_TAG_ARENA13_YARA               0x12CD // Nyxthra
+#define OBJ_EVENT_PAL_TAG_ARENA13_LEVIN              0x12CE // Nyxthra
+#define OBJ_EVENT_PAL_TAG_ARENA13_FENJA              0x12CF // Nyxthra
 
 #if OW_FOLLOWERS_POKEBALLS
 // Vanilla

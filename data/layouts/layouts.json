@@ -9822,6 +9822,28 @@
       "border_filepath": "data/layouts/VerdanturfTown_Gym/border.bin",
       "blockdata_filepath": "data/layouts/VerdanturfTown_Gym/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_WOLKENGRAT",
+      "name": "Wolkengrat_Layout",
+      "width": 24,
+      "height": 20,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Wolkenpfad",
+      "border_filepath": "data/layouts/Wolkengrat/border.bin",
+      "blockdata_filepath": "data/layouts/Wolkengrat/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_WOLKENGRAT_GYM",
+      "name": "Wolkengrat_Gym_Layout",
+      "width": 23,
+      "height": 30,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_WolkenArena",
+      "border_filepath": "data/layouts/Wolkengrat_Gym/border.bin",
+      "blockdata_filepath": "data/layouts/Wolkengrat_Gym/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

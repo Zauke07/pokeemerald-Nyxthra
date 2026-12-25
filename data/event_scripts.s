@@ -1882,6 +1882,8 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/maps/Firnstadt_PokemonCenter_1F/scripts.inc"
 	.include "data/maps/Firnstadt_Mart/scripts.inc"
 	.include "data/maps/Firnstadt_Gym/scripts.inc"
+	.include "data/maps/Wolkengrat/scripts.inc"
+	.include "data/maps/Wolkengrat_Gym/scripts.inc"
 	.include "data/maps/SlateportCity_Gym/scripts.inc"
 	.include "data/maps/VerdanturfTown_Gym/scripts.inc"
 

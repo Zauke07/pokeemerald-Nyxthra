@@ -40,3 +40,11 @@ Wolkenpfad_Text_Bergsteiger:
 	.string "Dahinter liegt der FIRNPFAD und\n"
 	.string "noch weiter oben FIRNSTADT.\l"
 	.string "Zieh dich warm an!$"
+
+Wolkenpfad_EventScript_WolkengratSchild::
+	msgbox Wolkenpfad_Text_WolkengratSchild, MSGBOX_SIGN
+	end
+
+Wolkenpfad_Text_WolkengratSchild:
+	.string "Nördlicher Aufstieg: WOLKENGRAT\n"
+	.string "Pokémon-Arena von Wolkengrat.$"

@@ -989,6 +989,16 @@ const u32 gTrainerFrontPic_Arena12Ronja[] = INCBIN_U32("graphics/trainers/front_
 const u16 gTrainerPalette_Arena12Ronja[] = INCBIN_U16("graphics/trainers/palettes/arena12_ronja.gbapal");
 const u32 gTrainerFrontPic_Arena12Clara[] = INCBIN_U32("graphics/trainers/front_pics/arena12_clara.4bpp.smol");
 const u16 gTrainerPalette_Arena12Clara[] = INCBIN_U16("graphics/trainers/palettes/arena12_clara.gbapal");
+const u32 gTrainerFrontPic_Arena13Sora[] = INCBIN_U32("graphics/trainers/front_pics/arena13_sora.4bpp.smol");
+const u16 gTrainerPalette_Arena13Sora[] = INCBIN_U16("graphics/trainers/palettes/arena13_sora.gbapal");
+const u32 gTrainerFrontPic_Arena13Falk[] = INCBIN_U32("graphics/trainers/front_pics/arena13_falk.4bpp.smol");
+const u16 gTrainerPalette_Arena13Falk[] = INCBIN_U16("graphics/trainers/palettes/arena13_falk.gbapal");
+const u32 gTrainerFrontPic_Arena13Yara[] = INCBIN_U32("graphics/trainers/front_pics/arena13_yara.4bpp.smol");
+const u16 gTrainerPalette_Arena13Yara[] = INCBIN_U16("graphics/trainers/palettes/arena13_yara.gbapal");
+const u32 gTrainerFrontPic_Arena13Levin[] = INCBIN_U32("graphics/trainers/front_pics/arena13_levin.4bpp.smol");
+const u16 gTrainerPalette_Arena13Levin[] = INCBIN_U16("graphics/trainers/palettes/arena13_levin.gbapal");
+const u32 gTrainerFrontPic_Arena13Fenja[] = INCBIN_U32("graphics/trainers/front_pics/arena13_fenja.4bpp.smol");
+const u16 gTrainerPalette_Arena13Fenja[] = INCBIN_U16("graphics/trainers/palettes/arena13_fenja.gbapal");
 const u32 gTrainerFrontPic_DP_Skier_F[] = INCBIN_U32("graphics/trainers/front_pics/DP_skier_f.4bpp.smol");
 const u16 gTrainerPalette_DP_Skier_F[] = INCBIN_U16("graphics/trainers/palettes/DP_skier_f.gbapal");
 const u32 gTrainerFrontPic_DP_Skier_M[] = INCBIN_U32("graphics/trainers/front_pics/DP_skier_m.4bpp.smol");
@@ -2376,6 +2386,11 @@ const struct TrainerPicInfo gTrainerPicInfo[TRAINER_PIC_COUNT] =
     [TRAINER_PIC_ARENA12_ELIAS] = { .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_Arena12Elias, gTrainerPalette_Arena12Elias) },
     [TRAINER_PIC_ARENA12_RONJA] = { .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_Arena12Ronja, gTrainerPalette_Arena12Ronja) },
     [TRAINER_PIC_ARENA12_CLARA] = { .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_Arena12Clara, gTrainerPalette_Arena12Clara) },
+    [TRAINER_PIC_ARENA13_SORA] = { .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_Arena13Sora, gTrainerPalette_Arena13Sora) },
+    [TRAINER_PIC_ARENA13_FALK] = { .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_Arena13Falk, gTrainerPalette_Arena13Falk) },
+    [TRAINER_PIC_ARENA13_YARA] = { .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_Arena13Yara, gTrainerPalette_Arena13Yara) },
+    [TRAINER_PIC_ARENA13_LEVIN] = { .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_Arena13Levin, gTrainerPalette_Arena13Levin) },
+    [TRAINER_PIC_ARENA13_FENJA] = { .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_Arena13Fenja, gTrainerPalette_Arena13Fenja) },
     [TRAINER_PIC_DP_SKIER_F] = { .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_DP_Skier_F, gTrainerPalette_DP_Skier_F) },
     [TRAINER_PIC_DP_SKIER_M] = { .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_DP_Skier_M, gTrainerPalette_DP_Skier_M) },
     [TRAINER_PIC_DP_SOCIALITE] = { .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_DP_Socialite, gTrainerPalette_DP_Socialite) },
