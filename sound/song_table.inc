@@ -765,6 +765,8 @@ gSongTable::
 	song mus_col_pyrite_town, 0, 0
 	song mus_col_cipher_admin, 0, 0
 	song mus_col_relic_stone, 0, 0
+	song mus_a13_wolkengrat, 0, 0
+	song mus_a13_sora_battle, 0, 0
 
 	.align 2
 dummy_song_header:

@@ -2,7 +2,7 @@
   "id": "MAP_WOLKENGRAT_GYM",
   "name": "Wolkengrat_Gym",
   "layout": "LAYOUT_WOLKENGRAT_GYM",
-  "music": "MUS_FORTREE",
+  "music": "MUS_A13_WOLKENGRAT",
   "region_map_section": "MAPSEC_WOLKENGRAT",
   "requires_flash": false,
   "weather": "WEATHER_NONE",

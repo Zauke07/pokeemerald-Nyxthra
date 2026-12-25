@@ -711,8 +711,10 @@
 #define MUS_COL_PYRITE_TOWN             (MUS_COL_START + 3)
 #define MUS_COL_CIPHER_ADMIN            (MUS_COL_START + 4)
 #define MUS_COL_RELIC_STONE             (MUS_COL_START + 5)
+#define MUS_A13_WOLKENGRAT              (MUS_COL_START + 6)
+#define MUS_A13_SORA_BATTLE             (MUS_COL_START + 7)
 
-#define END_MUS                     MUS_COL_RELIC_STONE
+#define END_MUS                     MUS_A13_SORA_BATTLE
 
 #define MUS_ROUTE118                0x7FFF  // Map is split into 2 music sections. controlled by GetCurrLocationDefaultMusic().
 

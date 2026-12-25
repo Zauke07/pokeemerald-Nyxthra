@@ -5304,6 +5304,8 @@ u16 GetBattleBGM(void)
         case TRAINER_NYX_BORIS:
         case TRAINER_NYX_LENKA:
             return MUS_COL_CIPHER_ADMIN;
+        case TRAINER_NYX_SORA:
+            return MUS_A13_SORA_BATTLE;
         }
 
         switch (trainerClass)
