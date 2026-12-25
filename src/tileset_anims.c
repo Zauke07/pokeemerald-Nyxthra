@@ -1142,9 +1142,7 @@ static void TilesetAnim_WerftArena(u16 timer)
 
 static void TilesetAnim_WiesenArena(u16 timer)
 {
-    // Wasserfaelle der Sootopolis-Basis bleiben als Brunnen erhalten
-    if (timer % 8 == 0)
-        QueueAnimTiles_SootopolisGym_Waterfalls(timer / 8);
+    // Animiertes Teich- und Brunnenwasser im Kreuz-Atrium (keine Sootopolis-Wasserfaelle)
     if (timer % 10 == 3)
         AppendTilesetAnimToBuffer(gTilesetAnims_WiesenArena_Water[(timer / 10) % 4], (u16 *)(BG_VRAM + TILE_OFFSET_4BPP(NUM_TILES_IN_PRIMARY + 184)), 8 * TILE_SIZE_4BPP);
 }

@@ -19,7 +19,7 @@
       "local_id": "LOCALID_VERDANTGYM_BORIS",
       "graphics_id": "OBJ_EVENT_GFX_BORIS_WINDHALM",
       "x": 10,
-      "y": 2,
+      "y": 3,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 0,
@@ -32,10 +32,10 @@
     {
       "local_id": "LOCALID_VERDANTGYM_ANTON",
       "graphics_id": "OBJ_EVENT_GFX_DP_RANCHER",
-      "x": 14,
-      "y": 25,
+      "x": 7,
+      "y": 21,
       "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NORMAL",
@@ -46,35 +46,35 @@
     {
       "local_id": "LOCALID_VERDANTGYM_THEODOR",
       "graphics_id": "OBJ_EVENT_GFX_DP_SCIENTIST",
-      "x": 16,
-      "y": 19,
+      "x": 5,
+      "y": 11,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NORMAL",
-      "trainer_sight_or_berry_tree_id": "6",
+      "trainer_sight_or_berry_tree_id": "3",
       "script": "VerdanturfTown_Gym_EventScript_Theodor",
       "flag": "0"
     },
     {
       "local_id": "LOCALID_VERDANTGYM_RONJA",
       "graphics_id": "OBJ_EVENT_GFX_DP_POKE_RANGERF",
-      "x": 4,
-      "y": 17,
+      "x": 15,
+      "y": 16,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NORMAL",
-      "trainer_sight_or_berry_tree_id": "4",
+      "trainer_sight_or_berry_tree_id": "3",
       "script": "VerdanturfTown_Gym_EventScript_Ronja",
       "flag": "0"
     },
     {
       "local_id": "LOCALID_VERDANTGYM_LAVINIA",
       "graphics_id": "OBJ_EVENT_GFX_WOMAN_2",
-      "x": 14,
+      "x": 13,
       "y": 6,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
@@ -89,7 +89,7 @@
       "local_id": "LOCALID_VERDANTGYM_GUIDE",
       "graphics_id": "OBJ_EVENT_GFX_MAN_2",
       "x": 9,
-      "y": 34,
+      "y": 24,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 0,
@@ -103,14 +103,14 @@
   "warp_events": [
     {
       "x": 10,
-      "y": 36,
+      "y": 26,
       "elevation": 0,
       "dest_map": "MAP_VERDANTURF_TOWN",
       "dest_warp_id": "7"
     },
     {
       "x": 11,
-      "y": 36,
+      "y": 26,
       "elevation": 0,
       "dest_map": "MAP_VERDANTURF_TOWN",
       "dest_warp_id": "7"
@@ -120,23 +120,23 @@
   "bg_events": [
     {
       "type": "sign",
-      "x": 4,
-      "y": 29,
+      "x": 2,
+      "y": 16,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "VerdanturfTown_Gym_EventScript_Sun0"
     },
     {
       "type": "sign",
-      "x": 16,
-      "y": 9,
+      "x": 18,
+      "y": 16,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "VerdanturfTown_Gym_EventScript_Sun1"
     },
     {
       "type": "sign",
-      "x": 4,
+      "x": 13,
       "y": 20,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
@@ -144,24 +144,24 @@
     },
     {
       "type": "sign",
-      "x": 14,
-      "y": 17,
+      "x": 2,
+      "y": 10,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "VerdanturfTown_Gym_EventScript_Valve1"
     },
     {
       "type": "sign",
-      "x": 5,
-      "y": 11,
+      "x": 18,
+      "y": 10,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "VerdanturfTown_Gym_EventScript_Valve2"
     },
     {
       "type": "sign",
-      "x": 6,
-      "y": 35,
+      "x": 7,
+      "y": 24,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "VerdanturfTown_Gym_EventScript_Statue"
@@ -169,81 +169,49 @@
     {
       "type": "sign",
       "x": 13,
-      "y": 35,
+      "y": 24,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "VerdanturfTown_Gym_EventScript_Statue"
     },
     {
       "type": "sign",
-      "x": 11,
-      "y": 28,
+      "x": 4,
+      "y": 14,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "VerdanturfTown_Gym_EventScript_Bud"
     },
     {
       "type": "sign",
-      "x": 11,
-      "y": 9,
+      "x": 16,
+      "y": 14,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "VerdanturfTown_Gym_EventScript_Bud"
     },
     {
       "type": "sign",
-      "x": 6,
-      "y": 27,
+      "x": 2,
+      "y": 13,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_NORTH",
       "script": "VerdanturfTown_Gym_EventScript_Water"
     },
     {
       "type": "sign",
-      "x": 14,
-      "y": 27,
+      "x": 18,
+      "y": 13,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_NORTH",
       "script": "VerdanturfTown_Gym_EventScript_Water"
     },
     {
       "type": "sign",
-      "x": 6,
-      "y": 26,
-      "elevation": 0,
-      "player_facing_dir": "BG_EVENT_PLAYER_FACING_SOUTH",
-      "script": "VerdanturfTown_Gym_EventScript_Water"
-    },
-    {
-      "type": "sign",
-      "x": 14,
-      "y": 26,
-      "elevation": 0,
-      "player_facing_dir": "BG_EVENT_PLAYER_FACING_SOUTH",
-      "script": "VerdanturfTown_Gym_EventScript_Water"
-    },
-    {
-      "type": "sign",
-      "x": 14,
-      "y": 8,
+      "x": 10,
+      "y": 14,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_NORTH",
-      "script": "VerdanturfTown_Gym_EventScript_Water"
-    },
-    {
-      "type": "sign",
-      "x": 6,
-      "y": 7,
-      "elevation": 0,
-      "player_facing_dir": "BG_EVENT_PLAYER_FACING_SOUTH",
-      "script": "VerdanturfTown_Gym_EventScript_Water"
-    },
-    {
-      "type": "sign",
-      "x": 14,
-      "y": 7,
-      "elevation": 0,
-      "player_facing_dir": "BG_EVENT_PLAYER_FACING_SOUTH",
       "script": "VerdanturfTown_Gym_EventScript_Water"
     }
   ]

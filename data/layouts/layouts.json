@@ -9816,7 +9816,7 @@
       "id": "LAYOUT_VERDANTURF_TOWN_GYM",
       "name": "VerdanturfTown_Gym_Layout",
       "width": 21,
-      "height": 37,
+      "height": 27,
       "primary_tileset": "gTileset_Building",
       "secondary_tileset": "gTileset_WiesenArena",
       "border_filepath": "data/layouts/VerdanturfTown_Gym/border.bin",

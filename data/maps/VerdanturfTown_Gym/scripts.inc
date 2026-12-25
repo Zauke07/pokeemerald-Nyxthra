@@ -221,23 +221,23 @@ VerdanturfTown_Gym_Text_StatueCertified:
 
 VerdanturfTown_Gym_Text_GymGuide:
 	.string "Hey, Champ in spe! Willkommen im\n"
-	.string "Gewächshaus von Wiesenflur!\p"
+	.string "Botanischen Atrium von Wiesenflur!\p"
 	.string "Leiter Boris Windhalm erforscht\n"
 	.string "die Bergluft und setzt auf\l"
 	.string "Pflanzen-Pokémon.\p"
 	.string "Feuer-, Eis-, Flug-, Gift- und\n"
 	.string "Käfer-Attacken lassen hier die\l"
 	.string "Blätter welken!\p"
-	.string "Zum Weg: Mit den Dachluken-Hebeln\n"
-	.string "lenkst du Licht auf die Knospen.\l"
-	.string "Ihre Ranken wachsen als Brücken\l"
-	.string "über die Wassergräben.\p"
-	.string "Die Bewässerungs-Ventile heben und\n"
-	.string "senken die Hecken-Schleusen.\l"
-	.string "Achte darauf, welche Hecke sich bei\l"
-	.string "welchem Ventil bewegt!\p"
-	.string "Keine Sorge: Jedes Ventil kann\n"
-	.string "man zurückdrehen. Viel Glück!$"
+	.string "Rund um den Zentral-Brunnen führen\n"
+	.string "der West- und Ostarm zu den Teichen.\l"
+	.string "Mit den Dachluken-Hebeln lässt du\l"
+	.string "Rankenbrücken über das Wasser wachsen.\p"
+	.string "Die Bewässerungs-Ventile steuern die\n"
+	.string "Hecken-Schleusen rund ums Atrium.\l"
+	.string "Achte auf den Wasserdruck zwischen\l"
+	.string "West- und Ost-Ventil!\p"
+	.string "Keine Sorge: Jedes Ventil lässt sich\n"
+	.string "zurückdrehen. Viel Glück!$"
 
 VerdanturfTown_Gym_Text_GymGuidePostVictory:
 	.string "Wahnsinn! Du hast den Bergluft-Wart\n"
@@ -268,9 +268,9 @@ VerdanturfTown_Gym_Text_TheodorDefeat:
 
 VerdanturfTown_Gym_Text_TheodorPost:
 	.string "Laut meinen Notizen öffnet das\n"
-	.string "West-Ventil die mittlere Hecke.\p"
-	.string "Doch das Ost-Ventil lässt sie\n"
-	.string "wieder zuwachsen. Seltsam, oder?$"
+	.string "West-Ventil den Weg in den Ostarm.\p"
+	.string "Doch wenn West- und Ost-Ventil beide\n"
+	.string "offen sind, bleibt die Nord-Hecke zu!$"
 
 VerdanturfTown_Gym_Text_RonjaIntro:
 	.string "Als Ranger beschütze ich die Natur.\n"
@@ -281,9 +281,9 @@ VerdanturfTown_Gym_Text_RonjaDefeat:
 	.string "Natur… und für Kämpfe!$"
 
 VerdanturfTown_Gym_Text_RonjaPost:
-	.string "Das Ventil hier öffnet die Schleuse\n"
-	.string "nach Norden. Weiter oben wartet die\l"
-	.string "letzte Kammer!$"
+	.string "Hinter dem Ost-Teich wartet das\n"
+	.string "Ost-Ventil. Damit öffnest du den\l"
+	.string "Weg zurück zum Brunnen und nach Norden!$"
 
 VerdanturfTown_Gym_Text_LaviniaIntro:
 	.string "Riechst du das? Ein Hauch von\n"
