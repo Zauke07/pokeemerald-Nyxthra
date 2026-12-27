@@ -142,7 +142,7 @@
     },
     {
       "x": 18,
-      "y": 6,
+      "y": 5,
       "elevation": 0,
       "dest_map": "MAP_FALLARBOR_TOWN_GYM",
       "dest_warp_id": "0"
