@@ -6675,4 +6675,24 @@ $(OBJEVENTGFXDIR)/people/arena13_levin.4bpp: %.4bpp: %.png
 $(OBJEVENTGFXDIR)/people/arena13_fenja.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 2 -mheight 4
 
+# Nyxthra: Arena 14 Leiter Kilian
+$(OBJEVENTGFXDIR)/people/arena14_kilian.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 2 -mheight 4
+
+# Nyxthra: Arena 14 Schattenwandler Lennart
+$(OBJEVENTGFXDIR)/people/arena14_lennart.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 2 -mheight 4
+
+# Nyxthra: Arena 14 Nebelmedium Juna
+$(OBJEVENTGFXDIR)/people/arena14_juna.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 2 -mheight 4
+
+# Nyxthra: Arena 14 Laternenhüter Sami
+$(OBJEVENTGFXDIR)/people/arena14_sami.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 2 -mheight 4
+
+# Nyxthra: Arena 14 Gruftwächterin Nela
+$(OBJEVENTGFXDIR)/people/arena14_nela.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 2 -mheight 4
+
 #End platinum

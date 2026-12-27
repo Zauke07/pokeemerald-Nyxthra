@@ -9844,6 +9844,16 @@
       "border_filepath": "data/layouts/Wolkengrat_Gym/border.bin",
       "blockdata_filepath": "data/layouts/Wolkengrat_Gym/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_FALLARBOR_TOWN_GYM",
+      "name": "FallarborTown_Gym_Layout",
+      "width": 25,
+      "height": 28,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_GeistArena",
+      "border_filepath": "data/layouts/FallarborTown_Gym/border.bin",
+      "blockdata_filepath": "data/layouts/FallarborTown_Gym/map.bin"
     }
   ]
 }

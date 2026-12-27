@@ -75548,3 +75548,165 @@ Ability: Clear Body
 - Phantom Force
 - U-turn
 - Flamethrower
+
+=== TRAINER_NYX_GEISTGYM_1 ===
+Name: Lennart
+Class: Schattenwandler
+Pic: Arena14 Lennart
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+Mismagius @ Choice Specs
+Level: 146
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Levitate
+- Shadow Ball
+- Mystical Fire
+- Power Gem
+- Thunderbolt
+
+Banette @ Focus Sash
+Level: 147
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Insomnia
+- Shadow Claw
+- Sucker Punch
+- Will-O-Wisp
+- Knock Off
+
+=== TRAINER_NYX_GEISTGYM_2 ===
+Name: Juna
+Class: Nebelmedium
+Pic: Arena14 Juna
+Gender: Female
+Music: Suspicious
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+Froslass @ Focus Sash
+Level: 147
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Cursed Body
+- Ice Beam
+- Shadow Ball
+- Destiny Bond
+- Will-O-Wisp
+
+Polteageist @ White Herb
+Level: 148
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Weak Armor
+- Shell Smash
+- Shadow Ball
+- Giga Drain
+- Stored Power
+
+=== TRAINER_NYX_GEISTGYM_3 ===
+Name: Sami
+Class: Laternenhueter
+Pic: Arena14 Sami
+Gender: Male
+Music: Intense
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+Dusknoir @ Leftovers
+Level: 148
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Pressure
+- Poltergeist
+- Ice Punch
+- Earthquake
+- Pain Split
+
+Spiritomb @ Sitrus Berry
+Level: 149
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Pressure
+- Shadow Ball
+- Dark Pulse
+- Will-O-Wisp
+- Sucker Punch
+
+=== TRAINER_NYX_GEISTGYM_4 ===
+Name: Nela
+Class: Gruftwaechterin
+Pic: Arena14 Nela
+Gender: Female
+Music: Intense
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+Aegislash @ Leftovers
+Level: 149
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Stance Change
+- King's Shield
+- Shadow Ball
+- Flash Cannon
+- Sacred Sword
+
+Annihilape @ Sitrus Berry
+Level: 150
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Defiant
+- Rage Fist
+- Drain Punch
+- Bulk Up
+- Ice Punch
+
+=== TRAINER_NYX_KILIAN ===
+Name: Kilian
+Class: Leader
+Pic: Arena14 Kilian
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+Gengar @ Focus Sash
+Level: 150
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Cursed Body
+- Shadow Ball
+- Sludge Bomb
+- Focus Blast
+- Nasty Plot
+
+Mimikyu @ Life Orb
+Level: 151
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Disguise
+- Play Rough
+- Shadow Claw
+- Shadow Sneak
+- Swords Dance
+
+Chandelure @ Choice Specs
+Level: 152
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Flash Fire
+- Shadow Ball
+- Flamethrower
+- Energy Ball
+- Psychic
+
+Ceruledge @ Clear Amulet
+Level: 153
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Flash Fire
+- Bitter Blade
+- Shadow Claw
+- Close Combat
+- Swords Dance
+
+Dragapult @ Expert Belt
+Level: 155
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Ability: Infiltrator
+- Dragon Darts
+- Phantom Force
+- U-turn
+- Flamethrower

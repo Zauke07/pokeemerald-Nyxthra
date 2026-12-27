@@ -455,6 +455,11 @@ enum __attribute__((packed)) TrainerPicID
     TRAINER_PIC_ARENA13_YARA, // Nyxthra: Arena 13 Himmelsreiterin Yara
     TRAINER_PIC_ARENA13_LEVIN, // Nyxthra: Arena 13 Wolkenwächter Levin
     TRAINER_PIC_ARENA13_FENJA, // Nyxthra: Arena 13 Sturmbotin Fenja
+    TRAINER_PIC_ARENA14_KILIAN, // Nyxthra: Arena 14 Leiter Kilian
+    TRAINER_PIC_ARENA14_LENNART, // Nyxthra: Arena 14 Schattenwandler Lennart
+    TRAINER_PIC_ARENA14_JUNA, // Nyxthra: Arena 14 Nebelmedium Juna
+    TRAINER_PIC_ARENA14_SAMI, // Nyxthra: Arena 14 Laternenhüter Sami
+    TRAINER_PIC_ARENA14_NELA, // Nyxthra: Arena 14 Gruftwächterin Nela
     TRAINER_PIC_PLAYER_AVATAR,
     TRAINER_PIC_PLAYER_OPPOSITE_AVATAR,
 
@@ -913,6 +918,10 @@ enum TrainerClassID
     TRAINER_CLASS_HIMMELSREITERIN, // Nyxthra: Himmelsreiterin
     TRAINER_CLASS_WOLKENWAECHTER, // Nyxthra: Wolkenwächter
     TRAINER_CLASS_STURMBOTIN, // Nyxthra: Sturmbotin
+    TRAINER_CLASS_SCHATTENWANDLER, // Nyxthra: Schattenwandler
+    TRAINER_CLASS_NEBELMEDIUM, // Nyxthra: Nebelmedium
+    TRAINER_CLASS_LATERNENHUETER, // Nyxthra: Laternenhüter
+    TRAINER_CLASS_GRUFTWAECHTERIN, // Nyxthra: Gruftwächterin
 
     TRAINER_CLASS_COUNT,
 };

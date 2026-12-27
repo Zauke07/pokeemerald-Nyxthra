@@ -1655,6 +1655,17 @@ const struct Tileset gTileset_WolkenArena =
     .callback = NULL,
 };
 
+const struct Tileset gTileset_GeistArena =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_GeistArena,
+    .palettes = gTilesetPalettes_GeistArena,
+    .metatiles = gMetatiles_GeistArena,
+    .metatileAttributes = gMetatileAttributes_GeistArena,
+    .callback = NULL,
+};
+
 const struct Tileset gTileset_WerftArena =
 {
     .isCompressed = TRUE,

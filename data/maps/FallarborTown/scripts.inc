@@ -94,3 +94,13 @@ FallarborTown_Text_MoveTutorSign::
 	.string "HAUS DES ATTACKEN-HELFERS\n"
 	.string "“Bringe deinen POKéMON Tricks bei,\n"
 	.string "die sie eh wieder vergessen.”$"
+
+FallarborTown_EventScript_GymSign::
+	msgbox FallarborTown_Text_GymSign, MSGBOX_SIGN
+	end
+
+FallarborTown_Text_GymSign:
+	.string "POKéMON-ARENA VON LAUBWECHSELFELD\n"
+	.string "Leiter: KILIAN\p"
+	.string "Das Geisterspiegel-Herrenhaus\n"
+	.string "- Bewahrer des Grimoire-Ordens -$"

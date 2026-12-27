@@ -5307,6 +5307,8 @@ u16 GetBattleBGM(void)
             return MUS_XD_CIPHER_ADMIN;
         case TRAINER_NYX_SORA:
             return MUS_A13_SORA_BATTLE;
+        case TRAINER_NYX_KILIAN:
+            return MUS_DP_VS_GYM_LEADER;
         case TRAINER_ROSAL_JESSIE:
         case TRAINER_JAMES_TEAM_ROCKET:
             return MUS_XD_MIRORB;

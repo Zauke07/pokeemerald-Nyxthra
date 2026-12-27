@@ -985,6 +985,11 @@ enum
     OBJ_EVENT_GFX_ARENA13_YARA, // Nyxthra: Arena 13 Himmelsreiterin Yara
     OBJ_EVENT_GFX_ARENA13_LEVIN, // Nyxthra: Arena 13 Wolkenwächter Levin
     OBJ_EVENT_GFX_ARENA13_FENJA, // Nyxthra: Arena 13 Sturmbotin Fenja
+    OBJ_EVENT_GFX_ARENA14_KILIAN, // Nyxthra: Arena 14 Leiter Kilian
+    OBJ_EVENT_GFX_ARENA14_LENNART, // Nyxthra: Arena 14 Schattenwandler Lennart
+    OBJ_EVENT_GFX_ARENA14_JUNA, // Nyxthra: Arena 14 Nebelmedium Juna
+    OBJ_EVENT_GFX_ARENA14_SAMI, // Nyxthra: Arena 14 Laternenhüter Sami
+    OBJ_EVENT_GFX_ARENA14_NELA, // Nyxthra: Arena 14 Gruftwächterin Nela
     
     NUM_OBJ_EVENT_GFX,
 };
@@ -1472,6 +1477,11 @@ enum
 #define OBJ_EVENT_PAL_TAG_ARENA13_YARA               0x12CD // Nyxthra
 #define OBJ_EVENT_PAL_TAG_ARENA13_LEVIN              0x12CE // Nyxthra
 #define OBJ_EVENT_PAL_TAG_ARENA13_FENJA              0x12CF // Nyxthra
+#define OBJ_EVENT_PAL_TAG_ARENA14_KILIAN             0x12D0 // Nyxthra
+#define OBJ_EVENT_PAL_TAG_ARENA14_LENNART            0x12D1 // Nyxthra
+#define OBJ_EVENT_PAL_TAG_ARENA14_JUNA               0x12D2 // Nyxthra
+#define OBJ_EVENT_PAL_TAG_ARENA14_SAMI               0x12D3 // Nyxthra
+#define OBJ_EVENT_PAL_TAG_ARENA14_NELA               0x12D4 // Nyxthra
 
 #if OW_FOLLOWERS_POKEBALLS
 // Vanilla

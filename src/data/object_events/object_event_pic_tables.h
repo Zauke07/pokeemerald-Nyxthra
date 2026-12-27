@@ -5675,6 +5675,61 @@ static const struct SpriteFrameImage sPicTable_Arena13Levin[] = {
 static const struct SpriteFrameImage sPicTable_Arena13Fenja[] = {
     overworld_ascending_frames(gObjectEventPic_Arena13Fenja, 2, 4),
 };
+static const struct SpriteFrameImage sPicTable_Arena14Kilian[] = {
+    overworld_frame(gObjectEventPic_Arena14Kilian, 2, 4, 0),
+    overworld_frame(gObjectEventPic_Arena14Kilian, 2, 4, 1),
+    overworld_frame(gObjectEventPic_Arena14Kilian, 2, 4, 2),
+    overworld_frame(gObjectEventPic_Arena14Kilian, 2, 4, 3),
+    overworld_frame(gObjectEventPic_Arena14Kilian, 2, 4, 4),
+    overworld_frame(gObjectEventPic_Arena14Kilian, 2, 4, 5),
+    overworld_frame(gObjectEventPic_Arena14Kilian, 2, 4, 6),
+    overworld_frame(gObjectEventPic_Arena14Kilian, 2, 4, 7),
+    overworld_frame(gObjectEventPic_Arena14Kilian, 2, 4, 8),
+};
+static const struct SpriteFrameImage sPicTable_Arena14Lennart[] = {
+    overworld_frame(gObjectEventPic_Arena14Lennart, 2, 4, 0),
+    overworld_frame(gObjectEventPic_Arena14Lennart, 2, 4, 1),
+    overworld_frame(gObjectEventPic_Arena14Lennart, 2, 4, 2),
+    overworld_frame(gObjectEventPic_Arena14Lennart, 2, 4, 3),
+    overworld_frame(gObjectEventPic_Arena14Lennart, 2, 4, 4),
+    overworld_frame(gObjectEventPic_Arena14Lennart, 2, 4, 5),
+    overworld_frame(gObjectEventPic_Arena14Lennart, 2, 4, 6),
+    overworld_frame(gObjectEventPic_Arena14Lennart, 2, 4, 7),
+    overworld_frame(gObjectEventPic_Arena14Lennart, 2, 4, 8),
+};
+static const struct SpriteFrameImage sPicTable_Arena14Juna[] = {
+    overworld_frame(gObjectEventPic_Arena14Juna, 2, 4, 0),
+    overworld_frame(gObjectEventPic_Arena14Juna, 2, 4, 1),
+    overworld_frame(gObjectEventPic_Arena14Juna, 2, 4, 2),
+    overworld_frame(gObjectEventPic_Arena14Juna, 2, 4, 3),
+    overworld_frame(gObjectEventPic_Arena14Juna, 2, 4, 4),
+    overworld_frame(gObjectEventPic_Arena14Juna, 2, 4, 5),
+    overworld_frame(gObjectEventPic_Arena14Juna, 2, 4, 6),
+    overworld_frame(gObjectEventPic_Arena14Juna, 2, 4, 7),
+    overworld_frame(gObjectEventPic_Arena14Juna, 2, 4, 8),
+};
+static const struct SpriteFrameImage sPicTable_Arena14Sami[] = {
+    overworld_frame(gObjectEventPic_Arena14Sami, 2, 4, 0),
+    overworld_frame(gObjectEventPic_Arena14Sami, 2, 4, 1),
+    overworld_frame(gObjectEventPic_Arena14Sami, 2, 4, 2),
+    overworld_frame(gObjectEventPic_Arena14Sami, 2, 4, 3),
+    overworld_frame(gObjectEventPic_Arena14Sami, 2, 4, 4),
+    overworld_frame(gObjectEventPic_Arena14Sami, 2, 4, 5),
+    overworld_frame(gObjectEventPic_Arena14Sami, 2, 4, 6),
+    overworld_frame(gObjectEventPic_Arena14Sami, 2, 4, 7),
+    overworld_frame(gObjectEventPic_Arena14Sami, 2, 4, 8),
+};
+static const struct SpriteFrameImage sPicTable_Arena14Nela[] = {
+    overworld_frame(gObjectEventPic_Arena14Nela, 2, 4, 0),
+    overworld_frame(gObjectEventPic_Arena14Nela, 2, 4, 1),
+    overworld_frame(gObjectEventPic_Arena14Nela, 2, 4, 2),
+    overworld_frame(gObjectEventPic_Arena14Nela, 2, 4, 3),
+    overworld_frame(gObjectEventPic_Arena14Nela, 2, 4, 4),
+    overworld_frame(gObjectEventPic_Arena14Nela, 2, 4, 5),
+    overworld_frame(gObjectEventPic_Arena14Nela, 2, 4, 6),
+    overworld_frame(gObjectEventPic_Arena14Nela, 2, 4, 7),
+    overworld_frame(gObjectEventPic_Arena14Nela, 2, 4, 8),
+};
 //End Platinum
 
 static const struct SpriteFrameImage sPicTable_OldMan1[] = {
