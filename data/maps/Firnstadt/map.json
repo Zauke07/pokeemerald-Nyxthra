@@ -2,7 +2,7 @@
   "id": "MAP_FIRNSTADT",
   "name": "Firnstadt",
   "layout": "LAYOUT_FIRNSTADT",
-  "music": "MUS_DP_SNOWPOINT_DAY",
+  "music": "MUS_XY_SNOWBELLE",
   "region_map_section": "MAPSEC_FIRNSTADT",
   "requires_flash": false,
   "weather": "WEATHER_SNOW",

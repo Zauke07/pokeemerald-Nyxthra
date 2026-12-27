@@ -2,7 +2,7 @@
   "id": "MAP_ROSALHOEHLE",
   "name": "Rosalhoehle",
   "layout": "LAYOUT_ROSALHOEHLE",
-  "music": "MUS_ABANDONED_SHIP",
+  "music": "MUS_XD_PURIFICATION",
   "region_map_section": "MAPSEC_ROSALHOEHLE",
   "requires_flash": false,
   "weather": "WEATHER_NONE",

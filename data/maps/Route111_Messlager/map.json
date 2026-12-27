@@ -2,7 +2,7 @@
   "id": "MAP_ROUTE111_MESSLAGER",
   "name": "Route111_Messlager",
   "layout": "LAYOUT_ROUTE111_MESSLAGER",
-  "music": "MUS_ROUTE110",
+  "music": "MUS_BW_DRIFTVEIL",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_ROUTE_111",
   "requires_flash": false,

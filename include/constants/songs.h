@@ -713,8 +713,15 @@
 #define MUS_COL_RELIC_STONE             (MUS_COL_START + 5)
 #define MUS_A13_WOLKENGRAT              (MUS_COL_START + 6)
 #define MUS_A13_SORA_BATTLE             (MUS_COL_START + 7)
+#define MUS_XD_MIRORB                   (MUS_COL_START + 8)
+#define MUS_XD_CIPHER_ADMIN             (MUS_COL_START + 9)
+#define MUS_XD_PURIFICATION             (MUS_COL_START + 10)
+#define MUS_BW_DRIFTVEIL                (MUS_COL_START + 11)
+#define MUS_BW_BATTLE_N                 (MUS_COL_START + 12)
+#define MUS_XY_SNOWBELLE                (MUS_COL_START + 13)
+#define MUS_SM_VS_GUZMA                 (MUS_COL_START + 14)
 
-#define END_MUS                     MUS_A13_SORA_BATTLE
+#define END_MUS                     MUS_SM_VS_GUZMA
 
 #define MUS_ROUTE118                0x7FFF  // Map is split into 2 music sections. controlled by GetCurrLocationDefaultMusic().
 

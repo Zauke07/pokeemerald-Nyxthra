@@ -2,7 +2,7 @@
   "id": "MAP_ROUTE111_01",
   "name": "Route111_01",
   "layout": "LAYOUT_ROUTE111_01",
-  "music": "MUS_ROUTE110",
+  "music": "MUS_BW_DRIFTVEIL",
   "region_map_section": "MAPSEC_ROUTE_111_01",
   "requires_flash": false,
   "weather": "WEATHER_SANDSTORM",

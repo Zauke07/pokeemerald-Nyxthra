@@ -767,6 +767,13 @@ gSongTable::
 	song mus_col_relic_stone, 0, 0
 	song mus_a13_wolkengrat, 0, 0
 	song mus_a13_sora_battle, 0, 0
+	song mus_xd_mirorb, 0, 0
+	song mus_xd_cipher_admin, 0, 0
+	song mus_xd_purification, 0, 0
+	song mus_bw_driftveil, 0, 0
+	song mus_bw_battle_n, 0, 0
+	song mus_xy_snowbelle, 0, 0
+	song mus_sm_vs_guzma, 0, 0
 
 	.align 2
 dummy_song_header:

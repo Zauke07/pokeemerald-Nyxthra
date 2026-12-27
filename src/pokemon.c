@@ -5302,10 +5302,16 @@ u16 GetBattleBGM(void)
         case TRAINER_NYX_HAGEN:
             return MUS_COL_MIRORB;
         case TRAINER_NYX_BORIS:
-        case TRAINER_NYX_LENKA:
             return MUS_COL_CIPHER_ADMIN;
+        case TRAINER_NYX_LENKA:
+            return MUS_XD_CIPHER_ADMIN;
         case TRAINER_NYX_SORA:
             return MUS_A13_SORA_BATTLE;
+        case TRAINER_ROSAL_JESSIE:
+        case TRAINER_JAMES_TEAM_ROCKET:
+            return MUS_XD_MIRORB;
+        case TRAINER_MESSLAGER_ROCKET:
+            return MUS_SM_VS_GUZMA;
         }
 
         switch (trainerClass)
@@ -5313,10 +5319,11 @@ u16 GetBattleBGM(void)
         case TRAINER_CLASS_AQUA_LEADER:
         case TRAINER_CLASS_MAGMA_LEADER:
             return MUS_VS_AQUA_MAGMA_LEADER;
-        case TRAINER_CLASS_TEAM_AQUA:
-        case TRAINER_CLASS_TEAM_MAGMA:
         case TRAINER_CLASS_AQUA_ADMIN:
         case TRAINER_CLASS_MAGMA_ADMIN:
+            return MUS_SM_VS_GUZMA;
+        case TRAINER_CLASS_TEAM_AQUA:
+        case TRAINER_CLASS_TEAM_MAGMA:
             return MUS_VS_AQUA_MAGMA;
         case TRAINER_CLASS_TEAM_ROCKET:
             return MUS_HG_VS_ROCKET;
@@ -5326,10 +5333,10 @@ u16 GetBattleBGM(void)
             return MUS_VS_CHAMPION;
         case TRAINER_CLASS_RIVAL:
             if (gBattleTypeFlags & BATTLE_TYPE_FRONTIER)
-                return MUS_VS_RIVAL;
+                return MUS_BW_BATTLE_N;
             if (!StringCompare(GetTrainerNameFromId(TRAINER_BATTLE_PARAM.opponentA), gText_BattleWallyName))
                 return MUS_VS_TRAINER;
-            return MUS_VS_RIVAL;
+            return MUS_BW_BATTLE_N;
         case TRAINER_CLASS_ELITE_FOUR:
             return MUS_VS_ELITE_FOUR;
         case TRAINER_CLASS_CHAMPION_FRLG:
