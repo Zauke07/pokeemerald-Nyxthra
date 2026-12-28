@@ -27695,7 +27695,7 @@ const u32 gObjectEventPic_Substitute[] = INCGFX_COMP("graphics/pokemon/question_
 #endif //OW_POKEMON_OBJECT_EVENTS
 #endif //P_FAMILY_PECHARUNT
 
-    const u32 gMonFrontPic_Veniara[] = INCGFX_U32("graphics/pokemon/veniara/front.png", ".4bpp.smol");
+    const u32 gMonFrontPic_Veniara[] = INCGFX_U32("graphics/pokemon/veniara/anim_front.png", ".4bpp.smol");
     const u16 gMonPalette_Veniara[] = INCGFX_U16("graphics/pokemon/veniara/normal.pal", ".gbapal");
     const u32 gMonBackPic_Veniara[] = INCGFX_U32("graphics/pokemon/veniara/back.png", ".4bpp.smol");
     const u16 gMonShinyPalette_Veniara[] = INCGFX_U16("graphics/pokemon/veniara/shiny.pal", ".gbapal");
