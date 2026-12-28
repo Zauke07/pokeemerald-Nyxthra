@@ -4076,7 +4076,8 @@
 #define TRAINER_NYX_MINE_5                  (TRAINER_NYX_FIRST + 35)
 #define TRAINER_NYX_MINE_6                  (TRAINER_NYX_FIRST + 36)
 #define TRAINER_NYX_MINE_CIPHER             (TRAINER_NYX_FIRST + 37)
-#define NYX_NEW_TRAINERS_COUNT              38
+#define TRAINER_NYX_STORY_WES               (TRAINER_NYX_FIRST + 38)
+#define NYX_NEW_TRAINERS_COUNT              39
 // ---------------------------------------------------------------------------
 
 #if IS_FRLG

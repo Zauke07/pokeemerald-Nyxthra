@@ -737,8 +737,8 @@
 #define FLAG_NYX_STORY_N3_REWARD  0x2A4 // Nyxthra: Story-Verzweigung, Belohnung Entscheidung 3 erhalten
 #define FLAG_NYX_STORY_N3_CLEARED  0x2A5 // Nyxthra: Story-Verzweigung, Geruestschacht befreit (Cipher-Aufseher besiegt)
 #define FLAG_NYX_STORY_N3_DEVON_GIFT  0x2A6 // Nyxthra: Story-Verzweigung, Devon-Unterstuetzung (Entscheidung 1 Weg A) in der Mine erhalten
-#define FLAG_UNUSED_0x2A7  0x2A7 // Unused Flag
-#define FLAG_UNUSED_0x2A8  0x2A8 // Unused Flag
+#define FLAG_NYX_STORY_N4_DONE  0x2A7 // Nyxthra: Story-Verzweigung, Entscheidung 4 (Wem vertraust du?) getroffen
+#define FLAG_NYX_STORY_N4_REWARD  0x2A8 // Nyxthra: Story-Verzweigung, Belohnung Entscheidung 4 erhalten
 #define FLAG_UNUSED_0x2A9  0x2A9 // Unused Flag
 #define FLAG_UNUSED_0x2AA  0x2AA // Unused Flag
 #define FLAG_UNUSED_0x2AB  0x2AB // Unused Flag

@@ -1266,6 +1266,13 @@ static const struct MenuAction MultichoiceList_NyxStoryMine[] =
     {COMPOUND_STRING("Über die Maschinen")},
 };
 
+static const struct MenuAction MultichoiceList_NyxStoryTrust[] =
+{
+    {COMPOUND_STRING("Ethan & Lyra")},
+    {COMPOUND_STRING("Wes aus ORRE")},
+    {COMPOUND_STRING("Allein gehen")},
+};
+
 static const struct MultichoiceListStruct sMultichoiceLists[] =
 {
     [MULTI_BRINEY_ON_DEWFORD]          = MULTICHOICE(MultichoiceList_BrineyOnDewford),
@@ -1438,6 +1445,7 @@ static const struct MultichoiceListStruct sMultichoiceLists[] =
     [MULTI_NYX_STORY_DEVON_PAPERS]                     = MULTICHOICE(MultichoiceList_NyxStoryDevonPapers),
     [MULTI_NYX_STORY_CRYPTO_ABSOL]                     = MULTICHOICE(MultichoiceList_NyxStoryCryptoAbsol),
     [MULTI_NYX_STORY_MINE]                             = MULTICHOICE(MultichoiceList_NyxStoryMine),
+    [MULTI_NYX_STORY_TRUST]                            = MULTICHOICE(MultichoiceList_NyxStoryTrust),
 };
 
 const u8 *const gStdStrings[] =

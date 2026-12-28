@@ -41,6 +41,62 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Wolkengrat_EventScript_Wanderer",
       "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_WOLKENGRAT_FUNKBOTE",
+      "graphics_id": "OBJ_EVENT_GFX_DP_LOOKER",
+      "x": 16,
+      "y": 12,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Wolkengrat_EventScript_Funkbote",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_WOLKENGRAT_WES",
+      "graphics_id": "OBJ_EVENT_GFX_WES",
+      "x": 6,
+      "y": 12,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Wolkengrat_EventScript_Wes",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_WOLKENGRAT_ETHAN",
+      "graphics_id": "OBJ_EVENT_GFX_ETHAN",
+      "x": 6,
+      "y": 14,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Wolkengrat_EventScript_Ethan",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_WOLKENGRAT_LYRA",
+      "graphics_id": "OBJ_EVENT_GFX_RIVAL_LYRA",
+      "x": 7,
+      "y": 14,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Wolkengrat_EventScript_Lyra",
+      "flag": "0"
     }
   ],
   "warp_events": [

@@ -75951,3 +75951,36 @@ Ability: Super Luck
 - Psycho Cut
 - Sucker Punch
 - Swords Dance
+
+=== TRAINER_NYX_STORY_WES ===
+Name: Wes
+Class: Wes
+Pic: Wes
+Gender: Male
+Music: MUS_HG_VS_CHAMPION
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+Espeon
+Level: 132
+Ability: Magic Bounce
+- Psychic
+- Dazzling Gleam
+- Shadow Ball
+- Calm Mind
+
+Umbreon
+Level: 132
+Ability: Inner Focus
+- Foul Play
+- Snarl
+- Moonlight
+- Confuse Ray
+
+Tyranitar
+Level: 134
+Ability: Sand Stream
+- Crunch
+- Stone Edge
+- Earthquake
+- Dragon Dance
