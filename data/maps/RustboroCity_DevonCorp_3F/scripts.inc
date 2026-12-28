@@ -174,6 +174,7 @@ RustboroCity_DevonCorp_3F_EventScript_MrStoneAfterFavor::
 	goto_if_eq VAR_ROCKET_STATE, 2, RustboroCity_DevonCorp_3F_EventScript_MrStoneAfterRocketReveal
 	goto_if_eq VAR_ROCKET_STATE, 1, RustboroCity_DevonCorp_3F_EventScript_MrStoneMentionsRocket
 	msgbox RustboroCity_DevonCorp_3F_Text_NotFamiliarWithTrends, MSGBOX_DEFAULT
+	call RustboroCity_DevonCorp_3F_EventScript_StoryPapersReaction
 	closemessage
 	applymovement VAR_LAST_TALKED, Common_Movement_FaceOriginalDirection
 	waitmovement 0
@@ -182,6 +183,7 @@ RustboroCity_DevonCorp_3F_EventScript_MrStoneAfterFavor::
 
 RustboroCity_DevonCorp_3F_EventScript_MrStoneMentionsRocket::
 	msgbox RustboroCity_DevonCorp_3F_Text_TrummMentionsRocket, MSGBOX_DEFAULT
+	call RustboroCity_DevonCorp_3F_EventScript_StoryPapersReaction
 	closemessage
 	applymovement VAR_LAST_TALKED, Common_Movement_FaceOriginalDirection
 	waitmovement 0
@@ -190,11 +192,35 @@ RustboroCity_DevonCorp_3F_EventScript_MrStoneMentionsRocket::
 
 RustboroCity_DevonCorp_3F_EventScript_MrStoneAfterRocketReveal::
 	msgbox RustboroCity_DevonCorp_3F_Text_TrummAfterRocketReveal, MSGBOX_DEFAULT
+	call RustboroCity_DevonCorp_3F_EventScript_StoryPapersReaction
 	closemessage
 	applymovement VAR_LAST_TALKED, Common_Movement_FaceOriginalDirection
 	waitmovement 0
 	release
 	end
+
+@ Story-Verzweigung, Entscheidung 1: MR. TRUMM erinnert sich, wie die
+@ Devon-Unterlagen zurückkamen. Liest Bits 0-1 von VAR_NYX_STORY_CHOICES.
+RustboroCity_DevonCorp_3F_EventScript_StoryPapersReaction::
+	goto_if_unset FLAG_RETURNED_DEVON_PAPERS, Common_EventScript_NopReturn
+	goto_if_unset FLAG_NYX_STORY_N1_DONE, Common_EventScript_NopReturn
+	copyvar VAR_0x8007, VAR_NYX_STORY_CHOICES
+RustboroCity_DevonCorp_3F_EventScript_StoryReadStrip::
+	goto_if_lt VAR_0x8007, 4, RustboroCity_DevonCorp_3F_EventScript_StoryReadDone
+	subvar VAR_0x8007, 4
+	goto RustboroCity_DevonCorp_3F_EventScript_StoryReadStrip
+RustboroCity_DevonCorp_3F_EventScript_StoryReadDone::
+	goto_if_eq VAR_0x8007, 2, RustboroCity_DevonCorp_3F_EventScript_StoryPapersB
+	goto_if_eq VAR_0x8007, 3, RustboroCity_DevonCorp_3F_EventScript_StoryPapersC
+	goto_if_ne VAR_0x8007, 1, Common_EventScript_NopReturn
+	msgbox RustboroCity_DevonCorp_3F_Text_StoryPapersA, MSGBOX_DEFAULT
+	return
+RustboroCity_DevonCorp_3F_EventScript_StoryPapersB::
+	msgbox RustboroCity_DevonCorp_3F_Text_StoryPapersB, MSGBOX_DEFAULT
+	return
+RustboroCity_DevonCorp_3F_EventScript_StoryPapersC::
+	msgbox RustboroCity_DevonCorp_3F_Text_StoryPapersC, MSGBOX_DEFAULT
+	return
 
 RustboroCity_DevonCorp_3F_EventScript_Employee::
 	lock
@@ -339,3 +365,22 @@ RustboroCity_DevonCorp_3F_Text_TrummAfterRocketReveal:
 	.string "Und du wirst es nicht von mir bekommen…\n"
 	.string "noch nicht.$"
 
+@ --- Story-Verzweigung, Entscheidung 1: Die Devon-Unterlagen ---
+
+RustboroCity_DevonCorp_3F_Text_StoryPapersA:
+	.string "MR. TRUMM: Du hast uns die Unterlagen\n"
+	.string "unversehrt gebracht.\p"
+	.string "Wenn du Hilfe brauchst, steht DEVON\n"
+	.string "hinter dir.$"
+
+RustboroCity_DevonCorp_3F_Text_StoryPapersB:
+	.string "MR. TRUMM: Du hast sie gelesen,\n"
+	.string "nicht wahr?\p"
+	.string "Dann weißt du, wie gefährlich dieses\n"
+	.string "Wissen ist. Behalte es für dich.$"
+
+RustboroCity_DevonCorp_3F_Text_StoryPapersC:
+	.string "MR. TRUMM: Seltsam … Einige Seiten\n"
+	.string "wirken, als hätte sie jemand\l"
+	.string "abgeschrieben.\p"
+	.string "Nun ja. Wir behalten dich im Auge.$"

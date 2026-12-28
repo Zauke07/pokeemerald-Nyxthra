@@ -176,6 +176,7 @@
 #define MULTI_HOF_VICTORIES_QUIT            163
 #define MULTI_EGGS_VICTORIES_QUIT           164
 #define MULTI_HOF_EGGS_VICTORIES_QUIT       165
+#define MULTI_NYX_STORY_DEVON_PAPERS        166 // Nyxthra: Story-Verzweigung, Entscheidung 1
 
 #define MULTI_NONE 255
 

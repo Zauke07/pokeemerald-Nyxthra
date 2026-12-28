@@ -268,7 +268,7 @@
 #define VAR_ROXANNE_CALL_STEP_COUNTER                    0x40F4
 #define VAR_SCOTT_BF_CALL_STEP_COUNTER                   0x40F5
 #define VAR_RIVAL_RAYQUAZA_CALL_STEP_COUNTER             0x40F6
-#define VAR_UNUSED_0x40F7                                0x40F7 // Unused Var
+#define VAR_NYX_STORY_CHOICES                            0x40F7 // Nyxthra: Story-Verzweigung, Entscheidungen gepackt (Bits 0-1 = Entsch. 1, 2-3 = Entsch. 2, 4-5 = Entsch. 3, 6-7 = Entsch. 4; 0 offen, 1 A, 2 B, 3 C)
 #define VAR_GYM_TRAINERS_DEFEATED                        0x40F8 
 #define VAR_GYM_TRAINERS_PREV                            0x40F9 
 #define VAR_NYX_TRAINER_BITS_0                           0x40FA // Nyxthra: Besiegt-Bits erweiterte Trainer 0-15
