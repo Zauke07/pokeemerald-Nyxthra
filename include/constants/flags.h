@@ -725,11 +725,11 @@
 #define FLAG_VERDANTGYM_GOT_TM  0x298 // Nyxthra: Arena Wiesenflur, TM89 Grasfeld erhalten
 #define FLAG_WOLKENGYM_GOT_TM  0x299 // Nyxthra: Arena 13 Wolkengrat, TM100 Breitseite erhalten
 #define FLAG_NYX_STORY_N1_DONE  0x29A // Nyxthra: Story-Verzweigung, Entscheidung 1 (Devon-Unterlagen) getroffen
-#define FLAG_UNUSED_0x29B  0x29B // Unused Flag
-#define FLAG_UNUSED_0x29C  0x29C // Unused Flag
-#define FLAG_UNUSED_0x29D  0x29D // Unused Flag
+#define FLAG_ITEM_GERUESTSCHACHT_METALLMANTEL 0x29B // Nyxthra: Item-Ball Metallmantel im Geruestschacht
+#define FLAG_ITEM_GERUESTSCHACHT_FINSTERSTEIN 0x29C // Nyxthra: Item-Ball Finsterstein im Geruestschacht
+#define FLAG_ITEM_GERUESTSCHACHT_NUGGET       0x29D // Nyxthra: Item-Ball Nugget im Geruestschacht
 #define FLAG_NYX_STORY_N1_REWARD  0x29E // Nyxthra: Story-Verzweigung, Zusatzbelohnung Entscheidung 1 erhalten
-#define FLAG_UNUSED_0x29F  0x29F // Unused Flag
+#define FLAG_ITEM_GERUESTSCHACHT_SONDERBONBON 0x29F // Nyxthra: Item-Ball Sonderbonbon im Geruestschacht
 #define FLAG_UNUSED_0x2A0  0x2A0 // Unused Flag
 #define FLAG_UNUSED_0x2A1  0x2A1 // Unused Flag
 #define FLAG_UNUSED_0x2A2  0x2A2 // Unused Flag

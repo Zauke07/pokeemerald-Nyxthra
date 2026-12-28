@@ -1929,3 +1929,5 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/maps/Flashback_DesertRuins/scripts.inc"
 	.include "data/maps/Flashback_IslandCave/scripts.inc"
 	.include "data/maps/Flashback_AncientTomb/scripts.inc"
+
+	.include "data/maps/Geruestschacht/scripts.inc"

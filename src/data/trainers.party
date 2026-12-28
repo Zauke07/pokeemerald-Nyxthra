@@ -75710,3 +75710,203 @@ Ability: Infiltrator
 - Phantom Force
 - U-turn
 - Flamethrower
+
+=== TRAINER_NYX_MINE_1 ===
+Name: Tjark
+Class: Shipwright
+Pic: Werft Werftarbeiter
+Gender: Male
+Music: Hiker
+Double Battle: No
+
+Graveler
+Level: 50
+Ability: Sturdy
+- Rock Slide
+- Earthquake
+- Stealth Rock
+- Explosion
+
+Lairon
+Level: 50
+Ability: Rock Head
+- Iron Head
+- Rock Slide
+- Metal Sound
+- Protect
+
+Excadrill
+Level: 51
+Ability: Sand Rush
+- Drill Run
+- Iron Head
+- Rock Slide
+- Swords Dance
+
+=== TRAINER_NYX_MINE_2 ===
+Name: Ole
+Class: Crane Operator
+Pic: Werft Kranfuehrer
+Gender: Male
+Music: Hiker
+Double Battle: No
+
+Gurdurr
+Level: 51
+Ability: Guts
+- Hammer Arm
+- Rock Slide
+- Bulk Up
+- Knock Off
+
+Klinklang
+Level: 51
+Ability: Clear Body
+- Gear Grind
+- Shift Gear
+- Volt Switch
+- Discharge
+
+Probopass
+Level: 52
+Ability: Sturdy
+- Power Gem
+- Flash Cannon
+- Earth Power
+- Thunder Wave
+
+=== TRAINER_NYX_MINE_3 ===
+Name: Rieke
+Class: Welder
+Pic: Werft Schweisserin
+Gender: Female
+Music: Intense
+Double Battle: No
+
+Darmanitan
+Level: 51
+Ability: Sheer Force
+- Flare Blitz
+- Rock Slide
+- Earthquake
+- U-turn
+
+Magneton
+Level: 52
+Ability: Analytic
+- Thunderbolt
+- Flash Cannon
+- Tri Attack
+- Volt Switch
+
+Metang
+Level: 53
+Ability: Clear Body
+- Meteor Mash
+- Zen Headbutt
+- Bullet Punch
+- Agility
+
+=== TRAINER_NYX_MINE_4 ===
+Name: Enno
+Class: Lotse
+Pic: Werft Lotse
+Gender: Male
+Music: Hiker
+Double Battle: No
+
+Golbat
+Level: 52
+Ability: Inner Focus
+- Acrobatics
+- Poison Fang
+- Confuse Ray
+- Roost
+
+Bronzong
+Level: 52
+Ability: Levitate
+- Gyro Ball
+- Psychic
+- Earthquake
+- Hypnosis
+
+Gabite
+Level: 53
+Ability: Rough Skin
+- Dragon Claw
+- Earthquake
+- Rock Slide
+- Sandstorm
+
+=== TRAINER_NYX_MINE_5 ===
+Name: Svea
+Class: Nieterin
+Pic: Werft Nieterin
+Gender: Female
+Music: Intense
+Double Battle: No
+
+Skarmory
+Level: 52
+Ability: Sturdy
+- Steel Wing
+- Drill Peck
+- Spikes
+- Roost
+
+Boldore
+Level: 53
+Ability: Sturdy
+- Stone Edge
+- Earthquake
+- Heavy Slam
+- Iron Defense
+
+Aggron
+Level: 54
+Ability: Rock Head
+- Iron Tail
+- Head Smash
+- Earthquake
+- Protect
+
+=== TRAINER_NYX_MINE_6 ===
+Name: Hannes
+Class: Smith
+Pic: Werft Schmied
+Gender: Male
+Music: Intense
+Double Battle: No
+
+Torkoal
+Level: 53
+Ability: White Smoke
+- Lava Plume
+- Earth Power
+- Iron Defense
+- Body Press
+
+Steelix
+Level: 54
+Ability: Sturdy
+- Iron Tail
+- Earthquake
+- Crunch
+- Stealth Rock
+
+Excadrill
+Level: 54
+Ability: Mold Breaker
+- Earthquake
+- Iron Head
+- Rock Slide
+- X-Scissor
+
+Metagross
+Level: 55
+Ability: Clear Body
+- Meteor Mash
+- Zen Headbutt
+- Earthquake
+- Bullet Punch

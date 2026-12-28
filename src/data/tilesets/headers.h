@@ -1687,3 +1687,14 @@ const struct Tileset gTileset_WiesenArena =
     .metatileAttributes = gMetatileAttributes_WiesenArena,
     .callback = InitTilesetAnim_WiesenArena,
 };
+
+const struct Tileset gTileset_MineCave =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_MineCave,
+    .palettes = gTilesetPalettes_MineCave,
+    .metatiles = gMetatiles_MineCave,
+    .metatileAttributes = gMetatileAttributes_MineCave,
+    .callback = NULL,
+};

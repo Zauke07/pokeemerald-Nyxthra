@@ -69,5 +69,6 @@ extern const struct Tileset gTileset_WerftArena;
 extern const struct Tileset gTileset_WiesenArena;
 extern const struct Tileset gTileset_WolkenArena;
 extern const struct Tileset gTileset_GeistArena;
+extern const struct Tileset gTileset_MineCave;
 
 #endif //GUARD_tilesets_H

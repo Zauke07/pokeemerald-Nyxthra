@@ -375,7 +375,8 @@
     "Speicherort",
     "Baustelle",
     "Route111_Messlager",
-    "Tiefenstollen"
+    "Tiefenstollen",
+    "Geruestschacht"
   ],
   "gMapGroup_IndoorRoute112": [
     "Route112_CableCarStation",

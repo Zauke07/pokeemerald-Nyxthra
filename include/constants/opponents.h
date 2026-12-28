@@ -4069,7 +4069,13 @@
 #define TRAINER_NYX_GEISTGYM_3              (TRAINER_NYX_FIRST + 28)
 #define TRAINER_NYX_GEISTGYM_4              (TRAINER_NYX_FIRST + 29)
 #define TRAINER_NYX_KILIAN                  (TRAINER_NYX_FIRST + 30)
-#define NYX_NEW_TRAINERS_COUNT              31
+#define TRAINER_NYX_MINE_1                  (TRAINER_NYX_FIRST + 31)
+#define TRAINER_NYX_MINE_2                  (TRAINER_NYX_FIRST + 32)
+#define TRAINER_NYX_MINE_3                  (TRAINER_NYX_FIRST + 33)
+#define TRAINER_NYX_MINE_4                  (TRAINER_NYX_FIRST + 34)
+#define TRAINER_NYX_MINE_5                  (TRAINER_NYX_FIRST + 35)
+#define TRAINER_NYX_MINE_6                  (TRAINER_NYX_FIRST + 36)
+#define NYX_NEW_TRAINERS_COUNT              37
 // ---------------------------------------------------------------------------
 
 #if IS_FRLG

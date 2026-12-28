@@ -9854,6 +9854,17 @@
       "secondary_tileset": "gTileset_GeistArena",
       "border_filepath": "data/layouts/FallarborTown_Gym/border.bin",
       "blockdata_filepath": "data/layouts/FallarborTown_Gym/map.bin"
+    },
+    {
+      "id": "LAYOUT_GERUESTSCHACHT",
+      "name": "Geruestschacht_Layout",
+      "width": 28,
+      "height": 38,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_MineCave",
+      "border_filepath": "data/layouts/Geruestschacht/border.bin",
+      "blockdata_filepath": "data/layouts/Geruestschacht/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

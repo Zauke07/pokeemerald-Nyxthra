@@ -445,3 +445,5 @@ const u16 gMetatiles_WolkenArena[] = INCBIN_U16("data/tilesets/secondary/wolken_
 const u16 gMetatileAttributes_WolkenArena[] = INCBIN_U16("data/tilesets/secondary/wolken_arena/metatile_attributes.bin");
 const u16 gMetatiles_GeistArena[] = INCBIN_U16("data/tilesets/secondary/geist_arena/metatiles.bin");
 const u16 gMetatileAttributes_GeistArena[] = INCBIN_U16("data/tilesets/secondary/geist_arena/metatile_attributes.bin");
+const u16 gMetatiles_MineCave[] = INCBIN_U16("data/tilesets/secondary/mine_cave/metatiles.bin");
+const u16 gMetatileAttributes_MineCave[] = INCBIN_U16("data/tilesets/secondary/mine_cave/metatile_attributes.bin");
