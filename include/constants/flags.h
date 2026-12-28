@@ -733,10 +733,10 @@
 #define FLAG_NYX_STORY_N2_DONE  0x2A0 // Nyxthra: Story-Verzweigung, Entscheidung 2 (Crypto-Absol) getroffen
 #define FLAG_NYX_STORY_N2_REWARD  0x2A1 // Nyxthra: Story-Verzweigung, Belohnung Entscheidung 2 erhalten
 #define FLAG_HIDE_NYX_STORY_N2_TRACKER  0x2A2 // Nyxthra: Spurenleser an der Grabung (Route 111 Sued) ausblenden
-#define FLAG_UNUSED_0x2A3  0x2A3 // Unused Flag
-#define FLAG_UNUSED_0x2A4  0x2A4 // Unused Flag
-#define FLAG_UNUSED_0x2A5  0x2A5 // Unused Flag
-#define FLAG_UNUSED_0x2A6  0x2A6 // Unused Flag
+#define FLAG_NYX_STORY_N3_DONE  0x2A3 // Nyxthra: Story-Verzweigung, Entscheidung 3 (Die Mine) getroffen
+#define FLAG_NYX_STORY_N3_REWARD  0x2A4 // Nyxthra: Story-Verzweigung, Belohnung Entscheidung 3 erhalten
+#define FLAG_NYX_STORY_N3_CLEARED  0x2A5 // Nyxthra: Story-Verzweigung, Geruestschacht befreit (Cipher-Aufseher besiegt)
+#define FLAG_NYX_STORY_N3_DEVON_GIFT  0x2A6 // Nyxthra: Story-Verzweigung, Devon-Unterstuetzung (Entscheidung 1 Weg A) in der Mine erhalten
 #define FLAG_UNUSED_0x2A7  0x2A7 // Unused Flag
 #define FLAG_UNUSED_0x2A8  0x2A8 // Unused Flag
 #define FLAG_UNUSED_0x2A9  0x2A9 // Unused Flag

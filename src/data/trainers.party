@@ -75910,3 +75910,44 @@ Ability: Clear Body
 - Zen Headbutt
 - Earthquake
 - Bullet Punch
+
+=== TRAINER_NYX_MINE_CIPHER ===
+Name: Aufseher
+Class: Rocket Admin
+Pic: Admin Proton
+Gender: Male
+Music: Rocket
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+Crobat
+Level: 55
+Ability: Inner Focus
+- Brave Bird
+- Cross Poison
+- U-turn
+- Roost
+
+Weavile
+Level: 55
+Ability: Pressure
+- Night Slash
+- Ice Shard
+- Ice Punch
+- Swords Dance
+
+Magnezone
+Level: 56
+Ability: Sturdy
+- Thunderbolt
+- Flash Cannon
+- Thunder Wave
+- Tri Attack
+
+Absol
+Level: 57
+Ability: Super Luck
+- Night Slash
+- Psycho Cut
+- Sucker Punch
+- Swords Dance
