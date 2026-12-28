@@ -22153,6 +22153,27 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .battleAnimScript = gBattleAnimMove_MalignantChain,
     },
 
+    [MOVE_MIASMA_STORM] =
+    {
+        .name = COMPOUND_STRING("Miasmasturm"),
+        .description = COMPOUND_STRING(
+            "Ein giftiger Geistersturm trifft\n"
+            "beide Gegner und kann vergiften."),
+        .effect = EFFECT_HIT,
+        .power = 90,
+        .type = TYPE_GHOST,
+        .accuracy = 100,
+        .pp = 10,
+        .target = TARGET_BOTH,
+        .priority = 0,
+        .category = DAMAGE_CATEGORY_SPECIAL,
+        .additionalEffects = ADDITIONAL_EFFECTS({
+            .moveEffect = MOVE_EFFECT_POISON,
+            .chance = 30,
+        }),
+        .battleAnimScript = gBattleAnimMove_OminousWind,
+    },
+
     // Z-Moves
     [MOVE_BREAKNECK_BLITZ] =
     {

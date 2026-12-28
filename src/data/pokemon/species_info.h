@@ -174,6 +174,62 @@ const struct SpeciesInfo gSpeciesInfo[] =
         .iconPalIndex = 1,
     },
 
+    [SPECIES_VENIARA] =
+    {
+        .baseHP        = 65,
+        .baseAttack    = 60,
+        .baseDefense   = 65,
+        .baseSpeed     = 95,
+        .baseSpAttack  = 130,
+        .baseSpDefense = 110,
+        .types = MON_TYPES(TYPE_GHOST, TYPE_POISON),
+        .catchRate = 45,
+        .expYield = 184,
+        .evYield_SpAttack = 2,
+        .genderRatio = PERCENT_FEMALE(12.5),
+        .eggCycles = 35,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
+        .abilities = { ABILITY_LEVITATE, ABILITY_NONE, ABILITY_LEVITATE },
+        .bodyColor = BODY_COLOR_PURPLE,
+        .speciesName = _("Veniara"),
+        .cryId = CRY_VENIARA,
+        .natDexNum = NATIONAL_DEX_VENIARA,
+        .categoryName = _("Miasma"),
+        .height = 10,
+        .weight = 80,
+        .description = COMPOUND_STRING(
+            "Entstand, als ein Evoli zu lange im\n"
+            "Crypto-Nebel von Orre schlief. Sein\n"
+            "Umhang ist giftiger Dunst. Wer ihm\n"
+            "vertraut, dem tut er nichts."),
+        .pokemonScale = 363,
+        .pokemonOffset = 14,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_Veniara,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 4,
+        .frontAnimFrames = sAnims_SingleFramePlaceHolder,
+        .frontAnimId = ANIM_V_SLIDE_WOBBLE,
+        .enemyMonElevation = 6,
+        .backPic = gMonBackPic_Veniara,
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 5,
+        .backAnimId = BACK_ANIM_GROW_STUTTER,
+        .palette = gMonPalette_Veniara,
+        .shinyPalette = gMonShinyPalette_Veniara,
+        .iconSprite = gMonIcon_Veniara,
+        .iconPalIndex = 5,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(0, 8, SHADOW_SIZE_M)
+        FOOTPRINT(Espeon)
+        .levelUpLearnset = sVeniaraLevelUpLearnset,
+        .teachableLearnset = sVeniaraTeachableLearnset,
+        .isFrontierBanned = FALSE,
+    },
+
     /* You may add any custom species below this point based on the following structure: */
 
     /*
