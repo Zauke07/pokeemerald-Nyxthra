@@ -333,33 +333,32 @@ PlayersHouse_2F_EventScript_GameCube::
 	end
 
 PlayersHouse_2F_Text_ClockIsStopped:
-	.string "Die Uhr ist komplett tot…\p"
-	.string "Stell die mal ein, sonst bleibst du\n"
-	.string "zeitlos in diesem Loch hängen.$"
+	.string "Die Uhr steht still…\p"
+	.string "Stell sie besser ein, bevor du\n"
+	.string "losgehst.$"
 
 PlayersHouse_2F_Text_HowDoYouLikeYourRoom:
 	.string "OPA: Na, {PLAYER}?\n"
-	.string "Wie gefällt dir dein neuer Knast?\p"
-	.string "Sieht sogar sauber aus.\n"
-	.string "Verdächtig sauber.\p"
-	.string "Unten ist auch alles fertig.\n"
-	.string "Sogar der Fernseher läuft.\p"
-	.string "Ach ja, schau mal nach deinem Tisch.\n"
-	.string "Vielleicht lebt da inzwischen was.$"
+	.string "Wie findest du dein neues Zimmer?\p"
+	.string "Unten ist alles eingeräumt.\n"
+	.string "Sogar der Fernseher läuft wieder.\p"
+	.string "Schau dich kurz um und komm dann\n"
+	.string "runter.$"
 
 PlayersHouse_2F_Text_Notebook:
-	.string "{PLAYER} schaut ins vergilbte Notizbuch…\p"
-	.string "REGEL 1: Drück START, wenn du mal\n"
-	.string "planlos rumstehst.\p"
-	.string "REGEL 2: Speichern. Sonst heul nicht,\n"
-	.string "wenn dein Spiel crasht.\p"
-	.string "Der Rest ist leer. Wie dein Kühlschrank.$"
+	.string "{PLAYER} blättert im Notizbuch…\p"
+	.string "NOTIZ 1: Mit START öffnest du das\n"
+	.string "Menü und die Optionen.\p"
+	.string "NOTIZ 2: Regelmäßig speichern -\n"
+	.string "draußen in HOENN weiß man nie,\l"
+	.string "was hinter der nächsten Ecke lauert.$"
 
 Common_Text_LookCloserAtMap:
-	.string "{PLAYER} schaut sich die Karte der\n"
-	.string "{REGION}-Region genauer an.$"
+	.string "{PLAYER} betrachtet die Karte der\n"
+	.string "{REGION}-Region genauer.$"
 
 PlayersHouse_2F_Text_ItsAGameCube:
-	.string "Das ist ein Nintendo GameCube.\p"
-	.string "Mit Mario Kart Doube Dash drin!\n"
-	.string "Pokémon Colosseum oder XD wäre cooler.$"
+	.string "Ein Nintendo GameCube!\p"
+	.string "Gerade liegt Mario Kart: Double Dash\n"
+	.string "drin - Pokémon Colosseum oder XD\l"
+	.string "wäre fast noch passender.$"

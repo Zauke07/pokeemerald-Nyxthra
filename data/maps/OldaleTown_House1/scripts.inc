@@ -6,10 +6,8 @@ OldaleTown_House1_EventScript_Woman::
 	end
 
 OldaleTown_House1_Text_LeftPokemonGoesOutFirst:
-	.string "Das POKéMON auf der linken Seite der\n"
-	.string "Liste tritt im Kampf als Erstes an.\p"
-	.string "Hast du mehrere POKéMON in deinem Team,\n"
-	.string "stelle sie so der Reihe nach auf, wie es\l"
-	.string "für den Kampf am günstigsten ist.\p"
-	.string "Das kann ein Vorteil für dich sein.$"
-
+	.string "Das Pokémon an erster Stelle deines\n"
+	.string "Teams tritt zuerst in den Kampf.\p"
+	.string "Bei den vielen fremden Arten, die\n"
+	.string "jetzt durch HOENN streifen, lohnt\l"
+	.string "sich eine kluge Reihenfolge doppelt.$"

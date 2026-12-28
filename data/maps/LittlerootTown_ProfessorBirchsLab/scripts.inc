@@ -816,257 +816,293 @@ LittlerootTown_ProfessorBirchsLab_EventScript_ScottAboardSSTidalCall::
 	end
 
 LittlerootTown_ProfessorBirchsLab_Text_BirchAwayOnFieldwork:
-	.string "Wie? Prof. Birk?\p"
-	.string "Der ist draußen unterwegs.\p"
-	.string "Der Typ kann nicht stillsitzen, also rennt er\n"
-	.string "lieber durch's Gebüsch als hier zu forschen.\p"
-	.string "“Feldforschung” nennt man das.\n"
-	.string "Hauptsache weg vom Schreibtisch.\p"
-	.string "Spinner.$"
+	.string "PROF. BIRK?\p"
+	.string "Er ist vorhin hastig Richtung\n"
+	.string "ROUTE 101 aufgebrochen.\p"
+	.string "Unsere Sensoren haben dort einen\n"
+	.string "plötzlichen Energieausschlag\l"
+	.string "gemeldet - er wollte sofort hin.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_BirchIsntOneForDeskWork:
-	.string "Der PROF? Der hasst Büros.\n"
-	.string "Lieber jagt er Käfern hinterher im Gras.$"
+	.string "Der Professor hält es kaum am\n"
+	.string "Schreibtisch aus, sobald neue\l"
+	.string "Anomalien gemeldet werden.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_BirchEnjoysRivalsHelpToo:
-	.string "Der PROF hat echt ’ne Schwäche\n"
-	.string "für {RIVAL}…\p"
-	.string "Die zwei forschen wie ein altes Ehepaar.$"
+	.string "{RIVAL} hilft dem Professor bei\n"
+	.string "den Feldmessungen.\p"
+	.string "Seit die neuen Phänomene auftreten,\n"
+	.string "arbeiten die beiden rund um die Uhr.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_LikeYouToHavePokemon:
-	.string "Prof. Birk: Du bist also {PLAYER}{KUN}.\p"
-	.string "Dein Opa hat gesagt, du bist kein Noob.\n"
-	.string "Wie du eben gekämpft hast… Respekt!\p"
-	.string "Du hast mich gerettet, also behalt\n"
-	.string "das Pokémon. Ist jetzt deins.\p"
+	.string "PROF. BIRK: Du bist also {PLAYER}{KUN}.\p"
+	.string "Dein Opa hatte recht - du verlierst\n"
+	.string "nicht die Nerven, wenn es ernst\l"
+	.string "wird.\p"
+	.string "Wie du eben auf den Nebelstoß\n"
+	.string "reagiert hast, war beeindruckend.\l"
+	.string "Dieses Pokémon hat sich bereits\l"
+	.string "an dich gebunden - behalte es!\p"
 	.string "{PLAYER} erhält {STR_VAR_1}!$"
 
 LittlerootTown_ProfessorBirchsLab_Text_WhyNotGiveNicknameToMon:
-	.string "Willst du {STR_VAR_1}\n"
-	.string "einen Spitznamen geben?$"
+	.string "Möchtest du {STR_VAR_1} einen\n"
+	.string "Spitznamen geben?$"
 
 LittlerootTown_ProfessorBirchsLab_Text_MightBeGoodIdeaToGoSeeRival:
-	.string "Wenn du was reißen willst mit Pokémon,\n"
-	.string "geh mal zu {RIVAL}.\l"
-	.string "{RIVAL} weiß, wie’s läuft.$"
+	.string "PROF. BIRK: {RIVAL} prüft gerade\n"
+	.string "nördlich von ROSALTSTADT auf\l"
+	.string "ROUTE 103 weitere Messpunkte.\p"
+	.string "Schau doch dort vorbei - zusammen\n"
+	.string "seid ihr sicherer, und {RIVAL} kann\l"
+	.string "dir zeigen, worauf wir achten.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_GetRivalToTeachYou:
-	.string "Perfekt! {RIVAL} bringt dir schon\n"
-	.string "bei, wie man ein echter Boss wird.$"
+	.string "Sehr gut! Geh über ROUTE 101 und\n"
+	.string "ROSALTSTADT hoch zur ROUTE 103.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_DontBeThatWay:
-	.string "Jetzt sei kein Frosch! Geh zu {RIVAL}.\n"
-	.string "Glaub mir, lohnt sich.$"
+	.string "Überleg es dir kurz - {RIVAL} kennt\n"
+	.string "die Gegend und die Störsignale\l"
+	.string "bestens. Ein Besuch lohnt sich!$"
 
 LittlerootTown_ProfessorBirchsLab_Text_BirchRivalGoneHome:
-	.string "{RIVAL}? Bestimmt zu Hause oder mal\n"
-	.string "wieder am Gras schnüffeln.\p"
-	.string "Geh mal gucken.$"
+	.string "PROF. BIRK: {RIVAL} müsste auf\n"
+	.string "ROUTE 103 sein - nördlich von\l"
+	.string "ROSALTSTADT. Schau dort nach!$"
 
 LittlerootTown_ProfessorBirchsLab_Text_HeardYouBeatRivalTakePokedex:
-	.string "PROF. BIRK: Oh, {PLAYER}{KUN}!\n"
-	.string "Ich habe gehört, du hast {RIVAL}\l"
-	.string "im Kampf besiegt. Beeindruckend!\p"
-	.string "Es war dein erster echter Pokémon-\n"
-	.string "Kampf, oder?\p"
-	.string "Weißt du… du hast Talent.\n"
-	.string "Ich glaube, du könntest mir helfen.\p"
-	.string "Ich erforsche Pokémon - ihr Verhalten,\n"
-	.string "ihre Entwicklung… und ihre Formen.\p"
-	.string "In letzter Zeit kursieren seltsame\n"
-	.string "Gerüchte im Netz und unter Trainern.\p"
-	.string "Manche berichten von einer Pokémon-\n"
-	.string "Form, die noch seltener ist als\l"
-	.string "ein Shiny…\p"
-	.string "Ein Zustand, den noch nie jemand\n"
-	.string "wissenschaftlich belegen konnte.\p"
-	.string "Sie nennen es nur “NYXTHRA-FORM”…\n"
-	.string "aber niemand weiß, ob es echt ist.\p"
-	.string "Ich bin skeptisch - aber auch neugierig.\n"
-	.string "Und genau da kommst du ins Spiel.\p"
-	.string "Ich möchte dir diesen Pokédex geben.\n"
-	.string "Er wird Daten über alle Pokémon sammeln.\p"
-	.string "Und falls es diese geheimnisvolle Form\n"
-	.string "wirklich gibt… wirst du vielleicht der\l"
-	.string "Erste sein, der sie dokumentiert.\p"
-	.string "Also - was sagst du?\n"
-	.string "Bist du bereit, dich auf dieses\l"
-	.string "Rätsel einzulassen?$"
+	.string "PROF. BIRK: Da seid ihr ja wieder!\n"
+	.string "{RIVAL} hat mir schon berichtet,\l"
+	.string "wie souverän du gekämpft hast.\p"
+	.string "Hör zu, {PLAYER}{KUN} - das vorhin\n"
+	.string "auf ROUTE 101 war kein Einzelfall.\p"
+	.string "Überall in HOENN treten plötzlich\n"
+	.string "dunkle Energieschwankungen auf…\l"
+	.string "und nahe ROSALTSTADT ist sogar\l"
+	.string "über Nacht eine Höhle erschienen.\p"
+	.string "Gleichzeitig mehren sich Berichte\n"
+	.string "über eine geheimnisvolle Pokémon-\l"
+	.string "Form, noch seltener als ein Shiny.\p"
+	.string "Man nennt sie “NYXTHRA-FORM” -\n"
+	.string "doch bisher konnte niemand sie\l"
+	.string "wissenschaftlich fassen.\p"
+	.string "Ich brauche jemanden im Feld, der\n"
+	.string "Daten sammelt und die Augen offen\l"
+	.string "hält. Nimm diesen POKéDEX!\p"
+	.string "Bist du bereit, diesem Rätsel\n"
+	.string "auf den Grund zu gehen?$"
 
 LittlerootTown_ProfessorBirchsLab_Text_ReceivedPokedex:
-	.string "{PLAYER} erhält den Pokédex!$"
+	.string "{PLAYER} erhält den POKéDEX!$"
 
 LittlerootTown_ProfessorBirchsLab_Text_ExplainPokedex:
-	.string "Prof. Birk: Seit jenem Tag vor Jahren\n"
-	.string "ist einiges anders in Hoenn.\p"
-	.string "Pokémon aus aller Welt tauchen seitdem\n"
-	.string "auch hier auf, wo sie eigentlich gar\l"
-	.string "nicht hingehören.\p"
-	.string "Darum ist dein {COLOR RED}NATIONALDEX{COLOR DARK_GRAY}\n"
-	.string "direkt freigeschaltet.\p"
-	.string "Der POKéDEX scannt automatisch jedes\n"
-	.string "POKéMON, das du siehst oder fängst.\p"
-	.string "Er speichert Daten zu Typ, Verhalten\n"
-	.string "und - wenn vorhanden - zu Abweichungen.\p"
-	.string "Man sagt, manche dieser Abweichungen\n"
-	.string "könnten Hinweise auf NYXTHRA sein…\p"
-	.string "Falls du also jemals auf ein POKéMON\n"
-	.string "triffst, das dir irgendwie…\l"
-	.string "falsch vorkommt:\p"
-	.string "Fang es. Scanne es. Alles zählt.\p"
-	.string "{RIVAL} hilft mir auch - aber du bist\n"
-	.string "mein wichtigster Kontakt draußen im Feld.$"
+	.string "PROF. BIRK: Seit der Katastrophe\n"
+	.string "vor Jahren hat sich HOENN verändert.\p"
+	.string "Pokémon aus aller Welt tauchen\n"
+	.string "hier auf - darum ist dein\l"
+	.string "{COLOR RED}NATIONALDEX{COLOR DARK_GRAY} direkt aktiviert.\p"
+	.string "Der POKéDEX erfasst automatisch\n"
+	.string "jedes Pokémon, das du siehst oder\l"
+	.string "fängst - auch ungewöhnliche\l"
+	.string "Abweichungen und NYXTHRA-Spuren.\p"
+	.string "Und noch etwas, {PLAYER}{KUN}:\n"
+	.string "Brich Richtung Westen auf - über\l"
+	.string "BLÜTENBURG CITY nach METAROST.\p"
+	.string "Die DEVON CORP. in METAROST wertet\n"
+	.string "dieselben Störsignale aus… und es\l"
+	.string "gibt Gerüchte über fremde Agenten\l"
+	.string "aus fernen Regionen.\p"
+	.string "Bleib wachsam. Du bist mein\n"
+	.string "wichtigster Kontakt da draußen.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_CountlessPokemonAwait:
-	.string "Da draußen gibt’s noch tonnenweise\n"
-	.string "andere Pokémon, die du noch nicht kennst.\p"
-	.string "Worauf wartest du?\n"
-	.string "Mach dich auf den Weg!$"
+	.string "Dein Weg führt dich über ROSALTSTADT\n"
+	.string "und BLÜTENBURG nach METAROST.\p"
+	.string "Melde dich, sobald du neue Spuren\n"
+	.string "entdeckst!$"
 
 LittlerootTown_ProfessorBirchsLab_Text_MayGotPokedexTooTakeThese:
-	.string "{COLOR RIVAL_CLR}{RIVAL}: Wow, du hast auch 'nen Pokédex!\p"
-	.string "Hier, nimm das!{COLOR DARK_GRAY}$"
+	.string "{COLOR RIVAL_CLR}{RIVAL}: Super - jetzt haben wir\n"
+	.string "beide den POKéDEX!\p"
+	.string "Hier, nimm ein paar Pokébälle als\n"
+	.string "Startausrüstung mit!{COLOR DARK_GRAY}$"
 
 LittlerootTown_ProfessorBirchsLab_Text_CatchCutePokemonWithPokeBalls:
-	.string "{COLOR RIVAL_CLR}{RIVAL}: Ich liebe süße Pokémon! Ich fang\n"
-	.string "sie alle! Pokébälle raus und los geht’s!{COLOR DARK_GRAY}$"
+	.string "{COLOR RIVAL_CLR}{RIVAL}: Mit den Bällen kannst du\n"
+	.string "dir direkt Verstärkung fürs Team\l"
+	.string "holen - gerade im Westen wird es\l"
+	.string "sicher nicht leichter!{COLOR DARK_GRAY}$"
 
 LittlerootTown_ProfessorBirchsLab_Text_OhYourBagsFull:
-	.string "Uff… dein Beutel ist voll. Lösch mal was.$"
+	.string "Oh, dein Beutel ist voll!\n"
+	.string "Schaff kurz etwas Platz.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_MayWhereShouldIGoNext:
-	.string "{COLOR RIVAL_CLR}{RIVAL}: Hm… Wo finde ich wohl noch mehr\n"
-	.string "süße Pokémon?{COLOR DARK_GRAY}$"
+	.string "{COLOR RIVAL_CLR}{RIVAL}: Ich schaue mich weiter\n"
+	.string "in der Umgebung um. Wenn ich etwas\l"
+	.string "über die Risse finde, sag ich\l"
+	.string "dir Bescheid!{COLOR DARK_GRAY}$"
 
 LittlerootTown_ProfessorBirchsLab_Text_BrendanGotPokedexTooTakeThese:
-	.string "{COLOR RIVAL_CLR}{RIVAL}: Du hast auch einen? Na gut,\n"
-	.string "hier, nimm das.{COLOR DARK_GRAY}$"
+	.string "{COLOR RIVAL_CLR}{RIVAL}: Gut, dann bist du jetzt\n"
+	.string "offiziell mit im Boot.\p"
+	.string "Hier - ein paar Pokébälle für\n"
+	.string "den Anfang.{COLOR DARK_GRAY}$"
 
 LittlerootTown_ProfessorBirchsLab_Text_CatchCoolPokemonWithPokeBalls:
-	.string "{COLOR RIVAL_CLR}{RIVAL}: Je mehr coole Pokémon, desto besser!\n"
-	.string "Ich fang alles, was nicht bei drei wegrennt.{COLOR DARK_GRAY}$"
+	.string "{COLOR RIVAL_CLR}{RIVAL}: Bau dir ein starkes Team\n"
+	.string "auf. Nach dem, was heute passiert\l"
+	.string "ist, sollten wir nichts dem Zufall\l"
+	.string "überlassen.{COLOR DARK_GRAY}$"
 
 LittlerootTown_ProfessorBirchsLab_Text_HeyYourBagsFull:
-	.string "Hey, dein Beutel ist rappelvoll!$"
+	.string "Hey, dein Beutel ist komplett voll!$"
 
 LittlerootTown_ProfessorBirchsLab_Text_BrendanWhereShouldIGoNext:
-	.string "{COLOR RIVAL_CLR}{RIVAL}: Hmmm… Wo gibt’s noch geile Pokémon?{COLOR DARK_GRAY}$"
+	.string "{COLOR RIVAL_CLR}{RIVAL}: Ich gehe den nächsten\n"
+	.string "Messpunkten nach. Wir laufen uns\l"
+	.string "Richtung METAROST sicher wieder\l"
+	.string "über den Weg.{COLOR DARK_GRAY}$"
 
 LittlerootTown_ProfessorBirchsLab_Text_SeriousLookingMachine:
-	.string "Sieht teuer aus… Finger weg.$"
+	.string "Ein Energiescanner von PROF. BIRK.\n"
+	.string "Auf dem Monitor flackern schwache\l"
+	.string "violette Wellenlinien…$"
 
 LittlerootTown_ProfessorBirchsLab_Text_PCUsedForResearch:
-	.string "Ein PC für Forschung.\n"
-	.string "Besser nicht anfassen.$"
+	.string "Ein Forschungs-PC voller Berichte\n"
+	.string "über ungewöhnliche Pokémon-Sichtungen\l"
+	.string "und Anomalien in Süd-Hoenn.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_CrammedWithBooksOnPokemon:
-	.string "Pokémon-Bücher bis zum Umfallen.$"
+	.string "Regale voller Fachbücher über\n"
+	.string "Pokémon-Habitate, regionale Formen\l"
+	.string "und die Katastrophe von damals.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_BookTooHardToRead:
-	.string "Dieses Buch… Nope. Viel zu kompliziert.$"
+	.string "“Feldbericht: Energiesignaturen\n"
+	.string "nach der Katastrophe” - voller\l"
+	.string "komplexer Formeln.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_OtherRegionsUpgradeToNational:
-	.string "Prof. Birk: Eure Daten sind krass.\p"
-	.string "Deshalb rüste ich eure Pokédexe auf\n"
-	.string "den NATIONALEN MODUS um.$"
+	.string "PROF. BIRK: Eure gesammelten Daten\n"
+	.string "sind beeindruckend.\p"
+	.string "Ich rüste eure Pokédexe auf das\n"
+	.string "volle NATIONALDEX-Archiv auf.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_MayUpgradeSoCool:
-	.string "{COLOR RIVAL_CLR}{RIVAL}: Whoa, mein Pokédex ist jetzt besser!\n"
-	.string "Du bist echt die Beste, {PLAYER}{KUN}!{COLOR DARK_GRAY}$"
+	.string "{COLOR RIVAL_CLR}{RIVAL}: Klasse! Damit erfassen\n"
+	.string "wir wirklich jede Art in HOENN!{COLOR DARK_GRAY}$"
 
 LittlerootTown_ProfessorBirchsLab_Text_BrendanYouCanThankMe:
-	.string "{COLOR RIVAL_CLR}{RIVAL}: Ich hab geforscht wie ein Wahnsinniger.\n"
-	.string "Jetzt kriegen wir den NATIONALDEX. Danke mir.{COLOR DARK_GRAY}$"
+	.string "{COLOR RIVAL_CLR}{RIVAL}: Das volle Archiv - genau\n"
+	.string "was wir gebraucht haben.{COLOR DARK_GRAY}$"
+
 LittlerootTown_ProfessorBirchsLab_Text_OkayAllDone:
-	.string "Prof. Birk: Jo, alles fertig.$"
+	.string "PROF. BIRK: Alles fertig!$"
 
 LittlerootTown_ProfessorBirchsLab_Text_PokedexUpgradedToNational:
-	.string "{PLAYER}’s Pokédex wurde nationalisiert!\n"
-	.string "Also… fast.$"
+	.string "{PLAYER}s POKéDEX wurde auf den\n"
+	.string "NATIONALEN MODUS aktualisiert!$"
 
 LittlerootTown_ProfessorBirchsLab_Text_GrassyPatchWaiting2:
-	.string "Vergiss nicht: Immer irgendwo wartet Gras\n"
-	.string "und ein wildes Pokémon auf dich.$"
+	.string "Draußen warten noch unzählige\n"
+	.string "Geheimnisse auf euch!$"
 
 LittlerootTown_ProfessorBirchsLab_Text_MayTakeBreakFromFieldwork:
-	.string "{COLOR RIVAL_CLR}{RIVAL}: Ich bleib hier und chill im Labor\n"
-	.string "mit dem alten Birk.{COLOR DARK_GRAY}$"
+	.string "{COLOR RIVAL_CLR}{RIVAL}: Ich werte kurz meine\n"
+	.string "Notizen hier im Labor aus.{COLOR DARK_GRAY}$"
 
 LittlerootTown_ProfessorBirchsLab_Text_BrendanTakeBreakFromFieldwork:
-	.string "{COLOR RIVAL_CLR}{RIVAL}: Ich mach mal langsam. Reicht für heute.{COLOR DARK_GRAY}$"
+	.string "{COLOR RIVAL_CLR}{RIVAL}: Ich mache kurz Pause und\n"
+	.string "gleiche meine Daten ab.{COLOR DARK_GRAY}$"
 
 LittlerootTown_ProfessorBirchsLab_Text_CompletedDexChoosePokemon:
-	.string "Prof. Birk: {PLAYER}{KUN}, dein Pokédex ist voll!\n"
-	.string "Du kriegst ein seltenes Pokémon. Such eins aus.$"
+	.string "PROF. BIRK: {PLAYER}{KUN}, dein\n"
+	.string "Pokédex ist vollständig!\p"
+	.string "Als Anerkennung darfst du dir eines\n"
+	.string "dieser seltenen Pokémon aussuchen.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_CanHaveAnyOneOfRarePokemon:
-	.string "Such dir eins dieser seltenen Pokémon aus.\n"
-	.string "Nur eins, also überleg’s dir gut.$"
+	.string "Wähle weise - du kannst dir eines\n"
+	.string "dieser seltenen Pokémon mitnehmen.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_YoullTakeCyndaquil:
-	.string "FEURIGEL also? Feuer im Herzen. Passt zu dir.$"
+	.string "FEURIGEL also? Ein feuriger Partner\n"
+	.string "für jedes Abenteuer!$"
 
 LittlerootTown_ProfessorBirchsLab_Text_YoullTakeTotodile:
-	.string "KARNIMANI? Das beißt gern. Du auch?$"
+	.string "KARNIMANI? Voller Energie und\n"
+	.string "immer kampfbereit!$"
 
 LittlerootTown_ProfessorBirchsLab_Text_YoullTakeChikorita:
-	.string "ENDIVIE? Du hast wohl was für Grünzeug übrig!$"
+	.string "ENDIVIE? Ein ruhiger, verlässlicher\n"
+	.string "Begleiter!$"
 
 LittlerootTown_ProfessorBirchsLab_Text_TakeYourTimeAllInvaluable:
-	.string "Lass dir Zeit. Jedes dieser Biester ist Gold wert.$"
+	.string "Lass dir ruhig Zeit bei der Wahl.\n"
+	.string "Jedes dieser Pokémon ist besonders.$"
 
-@ Unused
 LittlerootTown_ProfessorBirchsLab_Text_PickedFinePokemon:
-	.string "PROF. BIRCH: Gute Wahl. Echt starkes Ding.$"
+	.string "PROF. BIRK: Eine hervorragende Wahl!$"
 
 LittlerootTown_ProfessorBirchsLab_Text_ReceivedJohtoStarter:
-	.string "{PLAYER} erhält {STR_VAR_1} von Prof. Birk!$"
+	.string "{PLAYER} erhält {STR_VAR_1} von\n"
+	.string "PROF. BIRK!$"
 
-@ Unused
 LittlerootTown_ProfessorBirchsLab_Text_NicknameJohtoStarter:
-	.string "Möchtest du deinem neuen Buddy einen Namen geben?$"
+	.string "Möchtest du {STR_VAR_1} einen\n"
+	.string "Spitznamen geben?$"
 
 LittlerootTown_ProfessorBirchsLab_Text_GrassyPatchWaiting:
-	.string "Vergiss nicht: Dein Pokédex ist voll,\n"
-	.string "aber draußen wartet noch mehr.$"
+	.string "Selbst mit vollem Pokédex gibt es\n"
+	.string "draußen noch immer Neues zu sehen.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_BetterLeaveOthersAlone:
-	.string "Du hast eins. Lass die anderen in Frieden.$"
+	.string "Du hast dich bereits entschieden.\n"
+	.string "Lass die anderen Bälle liegen.$"
 
-@ Unused
 LittlerootTown_ProfessorBirchsLab_Text_DontHaveAnyRoomForPokemon:
-	.string "Du hast keinen Platz für das Pokémon.$"
+	.string "Dein Team und deine Boxen sind\n"
+	.string "voll.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_MayWhatNextImStayingHere:
-	.string "{COLOR RIVAL_CLR}{RIVAL}: Was machst du jetzt? Kämpfen?\n"
-	.string "Oder alles sammeln? Ich bleib hier.{COLOR DARK_GRAY}$"
+	.string "{COLOR RIVAL_CLR}{RIVAL}: Und was kommt jetzt?\n"
+	.string "Ich helfe meinem Dad erst mal hier\l"
+	.string "im Labor weiter.{COLOR DARK_GRAY}$"
 
 LittlerootTown_ProfessorBirchsLab_Text_BrendanPreferCollectingSlowly:
-	.string "{COLOR RIVAL_CLR}{RIVAL}: Ich trainiere lieber ein starkes\n"
-	.string "Pokémon als alles zu fangen.{COLOR DARK_GRAY}$"
+	.string "{COLOR RIVAL_CLR}{RIVAL}: Ich feile lieber an\n"
+	.string "einem starken Team, als alles auf\l"
+	.string "einmal zu fangen.{COLOR DARK_GRAY}$"
+
 LittlerootTown_ProfessorBirchsLab_Text_MayHaveYouGoneToBattleFrontier:
-	.string "{COLOR RIVAL_CLR}{RIVAL}: Warst du schon mal in der KAMPFZONE?{COLOR DARK_GRAY}$"
+	.string "{COLOR RIVAL_CLR}{RIVAL}: Warst du eigentlich\n"
+	.string "schon in der KAMPFZONE?{COLOR DARK_GRAY}$"
 
 LittlerootTown_ProfessorBirchsLab_Text_BrendanHaveYouGoneToBattleFrontier:
-	.string "{COLOR RIVAL_CLR}{RIVAL}: Yo, KAMPFZONE schon gesehen?{COLOR DARK_GRAY}$"
+	.string "{COLOR RIVAL_CLR}{RIVAL}: Schon mal in der\n"
+	.string "KAMPFZONE vorbeigeschaut?{COLOR DARK_GRAY}$"
 
 LittlerootTown_ProfessorBirchsLab_Text_ScottAboardSSTidalCall:
 	.string "… … … … …\n"
 	.string "…Piep!\p"
-	.string "SCOTT: Yo {PLAYER}!\n"
-	.string "Ich chill auf der MS TIDE.\p"
-	.string "Wenn du Bock hast, steig in Graphitport\n"
-	.string "oder Seegrasulb ein. Wir quatschen dann.$"
+	.string "SCOTT: Hey {PLAYER}! Ich bin an\n"
+	.string "Bord der MS TIDE.\p"
+	.string "Wenn du Zeit hast, steig in\n"
+	.string "GRAPHITPORT oder SEEGRASULB zu!\p"
+	.string "…Klick!$"
 
 LittlerootTown_ProfessorBirchsLab_Text_PleaseHelp:
-	.string "PROF. BIRK: Komm schon!\n"
-	.string "Du musst mir helfen…\p"
-	.string "Ohne dich komme ich nicht weiter…\n"
-	.string "Was sagst du?$"
+	.string "PROF. BIRK: Bitte, {PLAYER}{KUN}!\n"
+	.string "Ohne deine Hilfe im Feld kommen\l"
+	.string "wir diesem Phänomen nicht auf die\l"
+	.string "Spur. Was sagst du?$"
 
 LittlerootTown_ProfessorBirchsLab_Text_AskHelpAgain:
-	.string "Also, was sagst du?\n"
-	.string "Hilfst du mir bei diesem Rätsel?$"
+	.string "Also - hilfst du mir, das Rätsel\n"
+	.string "um NYXTHRA aufzuklären?$"
 
 LittlerootTown_ProfessorBirchsLab_Text_DoorWarpRandomActiveTakeTeleporter:
 	.string "Prof. Birk: Ach ja, da du den Tür-Warp-\n"

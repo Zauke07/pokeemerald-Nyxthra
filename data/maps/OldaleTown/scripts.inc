@@ -394,64 +394,68 @@ OldaleTown_Text_SavingMyProgress:
 	.string "Jedenfalls nicht allein.$"
 
 OldaleTown_Text_IWorkAtPokemonMart:
-	.string "Hey, du bist neu hier, oder?\n"
-	.string "Ich arbeite im Pokémon-SUPERMARKT.\p"
-	.string "Komm kurz mit - dauert nicht lang.$"
+	.string "Hey, du bist frisch unterwegs, oder?\n"
+	.string "Ich arbeite im PKMN-SUPERMARKT.\p"
+	.string "Komm kurz mit - bei den Gerüchten\n"
+	.string "hier im Ort solltest du wissen,\l"
+	.string "wo du Vorräte bekommst.$"
 
 OldaleTown_Text_ThisIsAPokemonMart:
-	.string "Hier ist der PKMN-SUPERMARKT -\n"
-	.string "erkennbar am blauen Dach.\p"
-	.string "Wir verkaufen nützliche Items -\n"
-	.string "wie POKéBÄLLE zum Fangen von Pokémon.\p"
-	.string "Hier, nimm das. Eine kleine\n"
-	.string "Aufmerksamkeit für neue Trainer.$"
+	.string "Das hier ist der PKMN-SUPERMARKT\n"
+	.string "mit dem blauen Dach.\p"
+	.string "Seit die neue Höhle aufgetaucht\n"
+	.string "ist und Gestalten in dunklen Mänteln\l"
+	.string "durch den Ort ziehen, decken sich\l"
+	.string "alle Trainer hier ordentlich ein.\p"
+	.string "Nimm das hier als Starthilfe mit!$"
 
 OldaleTown_Text_PotionExplanation:
-	.string "Ein TRANK heilt dein Pokémon unterwegs -\n"
-	.string "ganz ohne CENTER.\p"
-	.string "Manchmal macht genau das den Unter-\n"
-	.string "schied zwischen Sieg und Niederlage.$"
+	.string "Ein TRANK heilt dein Pokémon direkt\n"
+	.string "im Feld - ganz ohne CENTER.\p"
+	.string "Wenn draußen auf der Route etwas\n"
+	.string "schiefgeht, rettet dir das oft\l"
+	.string "den Kampf.$"
 
 OldaleTown_Text_GiftItemExplanation:
-	.string "{STR_VAR_2} kann auf Reisen richtig\n"
-	.string "nützlich sein.\p"
+	.string "{STR_VAR_2} ist unterwegs Gold wert.\p"
 	.string "Im SUPERMARKT findest du noch mehr\n"
-	.string "solcher hilfreichen Items.$"
+	.string "Ausrüstung für lange Routen.$"
 
 OldaleTown_Text_WaitDontComeInHere:
-	.string "Warte! Geh da nicht hin!\n"
-	.string "Du könntest wichtige Spuren zerstören!\p"
-	.string "Ich habe hier Fußabdrücke entdeckt…\n"
-	.string "aber sie stammen von keinem bekannten\l"
-    .string "Pokémon.\p"
-	.string "Die Form ist… seltsam. Irgendwie\n"
-    .string "fremdartig.\p"
-	.string "Ich muss sie genau dokumentieren.\n"
-	.string "Bitte warte noch etwas!$"
+	.string "Halt! Nicht weitergehen!\n"
+	.string "Du zerstörst sonst die Spuren!\p"
+	.string "Ich habe hier Abdrücke mit einem\n"
+	.string "schwachen violetten Schimmer\l"
+	.string "entdeckt…\p"
+	.string "Sie passen zu keinem bekannten\n"
+	.string "Pokémon - und mein Scanner zeigt\l"
+	.string "nur Rauschen an.\p"
+	.string "Lass mich sie erst fertig\n"
+	.string "dokumentieren!$"
 
 OldaleTown_Text_DiscoveredFootprints:
-	.string "Ich habe sie abgezeichnet…\n"
-	.string "Und sie ähneln wirklich nichts Bekanntem.\p"
-	.string "Es sieht aus, als wäre hier ein Wesen\n"
-	.string "unterwegs gewesen, das sich tarnen kann…\p"
-	.string "Aber das ergibt keinen Sinn.\n"
-	.string "Oder etwa doch?$"
+	.string "Ich habe die Spuren abgezeichnet…\n"
+	.string "Der dunkle Rückstand darin hat\l"
+	.string "sich einfach in Luft aufgelöst.\p"
+	.string "Was auch immer hier durchkam,\n"
+	.string "war kein gewöhnliches Pokémon.$"
 
 OldaleTown_Text_FinishedSketchingFootprints:
-	.string "Ich hab die Fußspuren endlich skizziert…\n"
-	.string "Aber sie geben mir Rätsel auf.\p"
-	.string "Zuerst dachte ich, sie wären von einem\n"
-	.string "seltenen Pokémon.\p"
-	.string "Aber jetzt bin ich mir nicht mehr sicher.\n"
-	.string "Vielleicht waren es… gar keine Spuren.$"
+	.string "Die Skizze ist fertig - und ich\n"
+	.string "werde nicht schlau daraus.\p"
+	.string "Erst hielt ich es für ein seltenes\n"
+	.string "Pokémon, aber die Energiespur\l"
+	.string "führt Richtung Westen…$"
 
 OldaleTown_Text_MayLetsGoBack:
 	.string "{COLOR RIVAL_CLR}{RIVAL}: {PLAYER}{KUN}!\n"
-	.string "Komm schon! Lass uns zurück ins LABOR!{COLOR DARK_GRAY}$"
+	.string "Komm mit - mein Dad sollte sofort\l"
+	.string "erfahren, was wir gesehen haben!{COLOR DARK_GRAY}$"
 
 OldaleTown_Text_BrendanLetsGoBack:
-	.string "{COLOR RIVAL_CLR}{RIVAL}: Ich geh schon mal vor ins LABOR\n"
-	.string "von meinem Dad. Komm ruhig nach.{COLOR DARK_GRAY}$"
+	.string "{COLOR RIVAL_CLR}{RIVAL}: Ich gehe schon mal vor\n"
+	.string "ins LABOR. Komm gleich nach, {PLAYER}.{COLOR DARK_GRAY}$"
+
 OldaleTown_Text_TownSign:
 	.string "ROSALTSTADT\n"
 	.string "“Die Höhle flüstert - hörst du es auch?”$"

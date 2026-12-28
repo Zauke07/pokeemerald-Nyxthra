@@ -335,106 +335,105 @@ LittlerootTown_BrendansHouse_1F_Movement_BrendanGoUpstairs2:
 	step_end
 
 PlayersHouse_1F_Text_IsntItNiceInHere:
-	.string "OPA: Naja, immerhin kein Schimmel an der\n"
-	.string "Wand.\p"
-	.string "Willkommen in unserem neuen Loch, {PLAYER}.$"
+	.string "OPA: Na immerhin - trocken, stabil\n"
+	.string "und kein Schimmel an der Wand.\p"
+	.string "Willkommen im neuen Zuhause,\n"
+	.string "{PLAYER}.$"
 
 PlayersHouse_1F_Text_MoversPokemonGoSetClock:
-	.string "Die Pokémon haben geschuftet,\n"
-	.string "ich hab zugesehen.\p"
-	.string "Arbeitsteilung nennt man das.\p"
-	.string "{PLAYER}, dein Zimmer ist oben.\n"
-	.string "Deine Uhr hängt auch schon.\p"
-	.string "Stell sie aber selbst ein.\n"
-	.string "Ich bin alt, nicht dein Butler.$"
+	.string "Die Umzugs-Pokémon haben den Rest\n"
+	.string "schon reingeschleppt.\p"
+	.string "Dein Zimmer ist oben, {PLAYER}.\n"
+	.string "Die Wanduhr hängt auch schon.\p"
+	.string "Stell sie kurz ein, bevor wir\n"
+	.string "hier den Überblick verlieren.$"
 
 PlayersHouse_1F_Text_ArentYouInterestedInRoom:
-	.string "OPA: Echt jetzt, {PLAYER}?\p"
-	.string "Nicht mal neugierig auf dein neues Reich?\n"
-	.string "Oben. Treppe. Nicht zu übersehen.$"
+	.string "OPA: Willst du dir dein Zimmer\n"
+	.string "oben nicht erst mal ansehen,\l"
+	.string "{PLAYER}?$"
 
 PlayersHouse_1F_Text_GoSetTheClock:
-	.string "OPA: {PLAYER}.\p"
-	.string "Stell deine scheiß Uhr ein.\p"
-	.string "Ich werde nicht jünger.$"
+	.string "OPA: {PLAYER}, stell erst die Uhr\n"
+	.string "oben ein. Ohne Zeitgefühl kommen\l"
+	.string "wir hier nicht weit.$"
 
 PlayersHouse_1F_Text_OhComeQuickly:
-	.string "OPA: {PLAYER}! Komm schnell!\p"
-	.string "Und diesmal wirklich schnell,\n"
-	.string "nicht dein übliches schnell.$"
+	.string "OPA: {PLAYER}! Komm schnell runter!\p"
+	.string "Im Fernsehen läuft gerade ein\n"
+	.string "Sonderbericht aus HOENN!$"
 
 PlayersHouse_1F_Text_MaybeDadWillBeOn:
-	.string "OPA: Da, guck! Irgendwas Wichtiges\n"
-	.string "im Fernsehen.$"
+	.string "OPA: Schau hin - die senden schon\n"
+	.string "wieder über damals.$"
 
 PlayersHouse_1F_Text_ChampRevealMay:
 	.string "OPA: MAY…\p"
-	.string "Ohne sie wäre damals vermutlich\n"
-	.string "noch viel mehr passiert.\p"
-	.string "Deine Eltern haben das alles\n"
-	.string "noch selbst miterlebt.\p"
+	.string "Ohne sie wäre HOENN damals bei der\n"
+	.string "Katastrophe untergegangen.\p"
+	.string "Deine Eltern haben das alles noch\n"
+	.string "mit eigenen Augen erlebt.\p"
 	.string "…\p"
-	.string "Egal.\n"
-	.string "Ist lange her.$"
+	.string "Und jetzt melden sie schon wieder\n"
+	.string "seltsame Störungen im Süden.$"
 
 PlayersHouse_1F_Text_ChampRevealBrendan:
 	.string "OPA: BRENDAN…\p"
-	.string "Ohne ihn wäre damals vermutlich\n"
-	.string "noch viel mehr passiert.\p"
-	.string "Deine Eltern haben das alles\n"
-	.string "noch selbst miterlebt.\p"
+	.string "Ohne ihn wäre HOENN damals bei der\n"
+	.string "Katastrophe untergegangen.\p"
+	.string "Deine Eltern haben das alles noch\n"
+	.string "mit eigenen Augen erlebt.\p"
 	.string "…\p"
-	.string "Egal.\n"
-	.string "Ist lange her.$"
+	.string "Und jetzt melden sie schon wieder\n"
+	.string "seltsame Störungen im Süden.$"
 
 PlayersHouse_1F_Text_GoIntroduceYourselfNextDoor:
-	.string "OPA: Nebenan wohnt dieser irre Professor.\p"
-	.string "BIRK.\n"
-	.string "Rennt ständig draußen Pokémon hinterher.\p"
-	.string "Geh mal rüber und sag Hallo.\n"
-	.string "Oder tu wenigstens so, als wärst du höflich.$"
+	.string "OPA: Nebenan wohnt PROF. BIRK.\n"
+	.string "Er untersucht genau diese neuen\l"
+	.string "Phänomene in HOENN.\p"
+	.string "Geh rüber und stell dich vor.\n"
+	.string "Wenn jemand weiß, was hier los ist,\l"
+	.string "dann er.$"
 
 PlayersHouse_1F_Text_SeeYouHoney:
-	.string "OPA: So, ich setz mich jetzt hin.\p"
-	.string "Meine Knie haben für heute genug erlebt.\p"
-	.string "Mach keinen Scheiß.$"
+	.string "OPA: Ich ruhe meine Knie kurz aus.\n"
+	.string "Bleib auf den Wegen, {PLAYER}.$"
 
 PlayersHouse_1F_Text_DidYouMeetProfBirch:
-	.string "OPA: Warst du schon beim bekloppten Prof?\p"
-	.string "Oder hast du dich auf den zwanzig Metern\n"
-	.string "bis nach nebenan verlaufen?$"
+	.string "OPA: Hast du schon nebenan bei\n"
+	.string "PROF. BIRK vorbeigeschaut?$"
 
 PlayersHouse_1F_Text_YouShouldRestABit:
-	.string "OPA: Du siehst aus wie durchgekaut.\p"
-	.string "Leg dich kurz hin.\n"
-	.string "Die Welt geht auch ohne dich fünf Minuten weiter.$"
+	.string "OPA: Du siehst erschöpft aus,\n"
+	.string "{PLAYER}. Ruh dich kurz aus.\p"
+	.string "Die Welt da draußen wartet auch\n"
+	.string "fünf Minuten auf dich.$"
 
 PlayersHouse_1F_Text_TakeCareHoney:
-	.string "OPA: Pass auf dich auf.\p"
-	.string "Ich hab dich 15 Jahre durchgebracht.\n"
-	.string "Versau mir die Statistik nicht.$"
+	.string "OPA: Pass gut auf dich und dein\n"
+	.string "Team auf. Ich hab dich 15 Jahre\l"
+	.string "durchgebracht - bleib heil.$"
 
 PlayersHouse_1F_Text_GotDadsBadgeHeresSomethingFromMom:
-	.string "OPA: Noch ein Orden?\p"
-	.string "Nicht schlecht, {PLAYER}.\n"
-	.string "Vielleicht kannst du ja doch was.\p"
-	.string "Hier, nimm das.\n"
-	.string "Lag sowieso nur rum.$"
+	.string "OPA: Ein weiterer Orden?\p"
+	.string "Du schlägst dich besser, als ich\n"
+	.string "zu hoffen gewagt habe, {PLAYER}.\p"
+	.string "Hier, nimm das mit. Das liegt bei\n"
+	.string "mir ohnehin nur im Schrank.$"
 
 PlayersHouse_1F_Text_DontPushYourselfTooHard:
-	.string "Mach dich nicht kaputt da draußen.\p"
-	.string "Deine Eltern würden mich vermutlich\n"
-	.string "persönlich aus dem Grab holen.$"
+	.string "Übertreib es da draußen nicht.\p"
+	.string "Deine Eltern würden mir sonst\n"
+	.string "gehörig die Leviten lesen.$"
 
 PlayersHouse_1F_Text_IsThatAPokenav:
-	.string "OPA: Ist das dieses neumodische Ding?\p"
-	.string "Hat dir jemand von DEVON gegeben?\p"
-	.string "Na los, speicher meine Nummer.\n"
-	.string "Falls du dich irgendwo festfährst.$"
+	.string "OPA: Ist das ein POKéNAV von\n"
+	.string "der DEVON CORP.?\p"
+	.string "Speicher meine Nummer ein. Falls\n"
+	.string "unterwegs etwas ist, melde dich.$"
 
 PlayersHouse_1F_Text_RegisteredMom:
-	.string "OPA wurde im Pokénav eingespeichert.\p"
-	.string "Jetzt kann er dich auch unterwegs nerven.$"
+	.string "OPA wurde im POKéNAV gespeichert.$"
 
 PlayersHouse_1F_Text_Vigoroth1:
 	.string "Fugiiiiih!$"
@@ -443,61 +442,55 @@ PlayersHouse_1F_Text_Vigoroth2:
 	.string "Huggoh, uggo uggo…$"
 
 PlayersHouse_1F_Text_ReportFromPetalburgGym:
-	.string "INTERVIEWER: Heute jährt sich erneut\n"
+	.string "REPORTER: Heute jährt sich erneut\n"
 	.string "die Katastrophe, die HOENN beinahe\l"
-	.string "vollständig verwüstete.\p"
-	.string "Der heutige Champ spielte damals eine\n"
-	.string "entscheidende Rolle bei der Rettung\l"
-	.string "der Region…$"
+	.string "zerstört hätte.\p"
+	.string "Der damalige Champ rettete die\n"
+	.string "Region - doch Forscher warnen vor\l"
+	.string "neuen Energie-Rissen im Süden…$"
 
 PlayersHouse_1F_Text_TheresAMovieOnTV:
-	.string "Da läuft gerade Prosieben.\p"
-	.string "Krass wiederholung von Circus HalliGalli!\p"
-	.string "Aber egal, muss los!$"
+	.string "Im Fernsehen läuft ein kurzer\n"
+	.string "Wetterbericht für Süd-Hoenn:\p"
+	.string "“Vereinzelte dunkle Nebelbänke\n"
+	.string "rund um ROUTE 101 und ROSALTSTADT.”$"
 
 PlayersHouse_1F_Text_RunningShoesManual:
-	.string "Das ist die Gebrauchsanweisung für die\n"
-	.string "Turbotreter.\p"
-	.string "“Halte den B-Knopf gedrückt um zu\n"
-	.string "rennen, während du die Turbotreter an\n"
-	.string "hast.“$"
+	.string "Die Anleitung der TURBOTRETER:\p"
+	.string "“Drücke B zum Umschalten zwischen\n"
+	.string "Gehen und Rennen - oder ändere den\l"
+	.string "Modus in den Optionen.”$"
 
 PlayersHouse_1F_Text_TicketFromBrineyCameForYou:
-	.string "OPA: {PLAYER}, da kam was für dich.\p"
-	.string "Irgendein alter Seebär hat das\n"
-	.string "geschickt.\p"
-	.string "Bevor du fragst:\n"
-	.string "Nein, ich hab's nicht aufgemacht.\p"
-	.string "Diesmal.$"
+	.string "OPA: {PLAYER}, hier ist Post für\n"
+	.string "dich angekommen.\p"
+	.string "Ein alter Seemann hat es geschickt.\n"
+	.string "Nein, ich hab es nicht geöffnet.$"
 
 PlayersHouse_1F_Text_PortsInSlateportLilycove:
 	.string "OPA: Ein Fährticket?\p"
-	.string "Dann versuch's mal in GRAPHITPORT\n"
-	.string "oder SEEGRASULB.\p"
-	.string "Und fall nicht über Bord.\n"
-	.string "Ich hab keine Lust, dich da rauszufischen.$"
-
+	.string "Die Fähre legt in GRAPHITPORT\n"
+	.string "oder SEEGRASULB ab. Pass auf dich\l"
+	.string "auf da draußen auf See.$"
 
 PlayersHouse_1F_Text_IsThatABreakingStory:
-	.string "OPA: Ruhe mal kurz.\n"
-	.string "Das sieht nach 'ner Eilmeldung aus.$"
+	.string "OPA: Still mal kurz.\n"
+	.string "Da kommt eine Eilmeldung rein.$"
 
 PlayersHouse_1F_Text_LatiEmergencyNewsFlash:
-	.string "Hier sind die Sondernachrichten.\p"
-	.string "Wir haben die Meldung erhalten, dass in\n"
-	.string "der HOENN-Region ein GRSSSS…\l"
-	.string "farbiges Pokémon gesichtet wurde.\p"
-	.string "Die Identität des Pokémon konnte\n"
-	.string "bisher nicht festgestellt werden.\p"
-	.string "Und damit schalten wir wieder um in\n"
-	.string "unser laufendes Programm.$"
+	.string "EILMELDUNG: Über der HOENN-Region\n"
+	.string "wurde soeben ein GRSSSS…\l"
+	.string "farbenes Pokémon gesichtet.\p"
+	.string "Unsere Sensoren konnten die genaue\n"
+	.string "Signatur nicht zuordnen.\p"
+	.string "Wir halten Sie auf dem Laufenden.$"
 
 PlayersHouse_1F_Text_WhatColorDidTheySay:
-	.string "OPA: Hast du das gesehen, {PLAYER}?\p"
-	.string "Welche Farbe hatte das Vieh denn?$"
+	.string "OPA: Hast du das gehört, {PLAYER}?\p"
+	.string "Welche Farbe hatte das Pokémon\n"
+	.string "noch gleich?$"
 
 PlayersHouse_1F_Text_StillUnknownPokemon:
-	.string "OPA: Siehst du?\p"
-	.string "Schon wieder irgendein Pokémon,\n"
-	.string "das keiner richtig zuordnen kann.\p"
-	.string "Früher war das hier einfacher.$"
+	.string "OPA: Schon wieder eine Sichtung,\n"
+	.string "die kein Gerät richtig erfasst.\p"
+	.string "Diese Region steckt voller Rätsel.$"

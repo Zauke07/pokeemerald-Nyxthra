@@ -71,7 +71,8 @@ InsideOfTruck_EventScript_MovingBox::
 	end
 
 InsideOfTruck_Text_BoxPrintedWithMonLogo:
-	.string "Auf der Kiste ist ein Pokémon-Logo.\p"
-	.string "Es ist ein Umzugs- und Lieferservice\n"
-	.string "einer Pokémon-Firma.$"
-
+	.string "Eine Frachtkiste mit Hoenn-Siegel.\n"
+	.string "Darauf klebt ein Warnzettel:\p"
+	.string "“Achtung auf den Südstraßen:\n"
+	.string "Ungewöhnliche Nebelbänke und\l"
+	.string "unruhige wilde Pokémon gemeldet.”$"

@@ -4973,123 +4973,139 @@ Route103_EventScript_StartJulianaBattleQUAXLY::
 	end
 
 Route103_Text_MayRoute103Pokemon:
-	.string "{COLOR RIVAL_CLR}{RIVAL}: Hm… Ich glaube, auf ROUTE 103\n"
-	.string "gibt’s ein paar wilde Brocken.$"
+	.string "{COLOR RIVAL_CLR}{RIVAL}: Hm… Die Messwerte auf\n"
+	.string "ROUTE 103 schlagen wieder aus.\p"
+	.string "Und die wilden Pokémon wirken hier\n"
+	.string "viel nervöser als letzte Woche…$"
 
 Route103_Text_MayLetsBattle:
-	.string "{COLOR RIVAL_CLR}{RIVAL}: Ey, {PLAYER}{KUN}!\p"
-	.string "…Ah, ich seh schon. Mein Dad hat dir\n"
-	.string "also auch eins geschenkt, hm?\p"
-	.string "Na dann - lass mal sehen, wie du dich\n"
-	.string "im echten Kampf schlägst!\p"
-	.string "Wird Zeit, dass du das Trainerleben\n"
-	.string "am eigenen Leib erfährst!$"
+	.string "{COLOR RIVAL_CLR}{RIVAL}: Hey, {PLAYER}{KUN}!\p"
+	.string "Du warst das also vorhin auf\n"
+	.string "ROUTE 101? Mein Dad hat mir kurz\l"
+	.string "geschrieben, was passiert ist.\p"
+	.string "Wenn diese Nebel-Risse wirklich\n"
+	.string "häufiger werden, müssen wir wissen,\l"
+	.string "ob wir darauf vorbereitet sind.\p"
+	.string "Zeig mir, wie gut du mit deinem\n"
+	.string "neuen Partner klar kommst!$"
 
 Route103_Text_MayDefeat:
-	.string "Alter! Gar nicht mal schlecht!\n"
-	.string "Du hast Talent, sag ich dir!$"
+	.string "Wow… Du behältst echt einen\n"
+	.string "kühlen Kopf im Kampf!$"
 
 Route103_Text_MayTimeToHeadBack:
-	.string "{COLOR RIVAL_CLR}{RIVAL}: Okay, Respekt…\n"
-	.string "Jetzt check ich, warum mein Vater dich\l"
-	.string "wollte.\p"
-	.string "Dein Pokémon hängt jetzt schon an dir,\n"
-	.string "obwohl ihr euch kaum kennt.\p"
-	.string "Du hast das Zeug, richtig\n"
-	.string "durchzustarten.\p"
-	.string "Komm, zurück zum LABOR!{COLOR DARK_GRAY}$"
+	.string "{COLOR RIVAL_CLR}{RIVAL}: Respekt, {PLAYER}{KUN}…\p"
+	.string "Jetzt verstehe ich, warum mein Dad\n"
+	.string "dich sofort ins Labor holen wollte.\p"
+	.string "Dein Pokémon vertraut dir schon\n"
+	.string "jetzt - genau das werden wir\l"
+	.string "brauchen, wenn sich die Lage zuspitzt.\p"
+	.string "Komm, gehen wir zurück ins LABOR!{COLOR DARK_GRAY}$"
 
 Route103_Text_BrendanRoute103Pokemon:
-	.string "{COLOR RIVAL_CLR}{RIVAL}: Sieht aus, als gäbe es hier auf\n"
-	.string "ROUTE 103 ein paar seltene Pokémon.$"
+	.string "{COLOR RIVAL_CLR}{RIVAL}: Seltsam… Die Pokémon auf\n"
+	.string "ROUTE 103 meiden die Nordseite.\l"
+	.string "Irgendetwas liegt hier in der Luft.$"
 
 Route103_Text_BrendanLetsBattle:
-	.string "{COLOR RIVAL_CLR}{RIVAL}: Yo {PLAYER}!\p"
-	.string "…Ah, dir wurde auch eins geschenkt?\n"
-	.string "Dann lass uns gleich mal die Kräfte messen!\p"
-	.string "Ich zeig dir, wie man als Trainer denkt\n"
-	.string "und kämpft. Bereit? Los geht’s!$"
+	.string "{COLOR RIVAL_CLR}{RIVAL}: Hey, {PLAYER}!\p"
+	.string "Mein Dad hat mir von dem Vorfall\n"
+	.string "auf ROUTE 101 erzählt - und dass\l"
+	.string "du das Pokémon behalten durftest.\p"
+	.string "Wenn hier wirklich etwas Größeres\n"
+	.string "anrollt, will ich sehen, wie stark\l"
+	.string "du und dein Partner seid.\p"
+	.string "Bereit für einen ersten Test?$"
 
 Route103_Text_BrendanDefeat:
-	.string "Nicht schlecht, {PLAYER}!\n"
-	.string "Du hast ganz schön Biss.$"
+	.string "Stark, {PLAYER}!\n"
+	.string "Du hast echt ein Gespür für Kämpfe.$"
 
 Route103_Text_BrendanTimeToHeadBack:
-	.string "{COLOR RIVAL_CLR}{RIVAL}: Jetzt versteh ich meinen Vater.\n"
-	.string "Du hast den Draht zu Pokémon.\p"
-	.string "Selbst mit wenig Erfahrung wirkt dein Team\n"
-	.string "so, als wär’s schon ewig bei dir.\p"
-	.string "Ab zurück zum LABOR - das wird spannend.{COLOR DARK_GRAY}$"
+	.string "{COLOR RIVAL_CLR}{RIVAL}: Okay, ich sehe, was mein\n"
+	.string "Dad gemeint hat.\p"
+	.string "Ihr zwei passt jetzt schon gut\n"
+	.string "zusammen - als wärt ihr längst ein\l"
+	.string "eingespieltes Team.\p"
+	.string "Zurück ins LABOR. Mein Dad will\n"
+	.string "uns die neuen Daten zeigen.{COLOR DARK_GRAY}$"
 
 Route103_Text_RedRoute103Pokemon:
-	.string "{COLOR RIVAL_CLR}{RIVAL}: Hm… Auf ROUTE 103 treiben sich\n"
-	.string "einige echt zähe Pokémon rum.$"
+	.string "{COLOR RIVAL_CLR}{RIVAL}: …Auf ROUTE 103 liegt eine\n"
+	.string "seltsame Spannung in der Luft.$"
 
 Route103_Text_RedLetsBattle:
-	.string "{COLOR RIVAL_CLR}{RIVAL}: Du hast also ein Pokémon, {PLAYER}…?\p"
-	.string "Dann beweis, dass du damit umgehen kannst.\p"
-	.string "Keine Ausreden. Kein Zurück.\n"
-	.string "Nur Kampf.$"
+	.string "{COLOR RIVAL_CLR}{RIVAL}: {PLAYER}…\n"
+	.string "Du hast also das Pokémon von BIRK.\p"
+	.string "Draußen zieht etwas Dunkles auf.\n"
+	.string "Beweis mir, dass du bestehen kannst.\p"
+	.string "Kein Zögern. Kämpfen wir.$"
 
 Route103_Text_RedDefeated:
 	.string "Du bist stärker als erwartet…\n"
-	.string "Ich unterschätze dich nicht nochmal.$"
+	.string "Gut.$"
 
 Route103_Text_RedTimeToHeadBack:
-	.string "{COLOR RIVAL_CLR}{RIVAL}: Okay. Du hast’s drauf.\n"
-	.string "Kein Wunder, dass du auserwählt wurdest.\p"
-	.string "Zurück zum LABOR.\n"
+	.string "{COLOR RIVAL_CLR}{RIVAL}: Du hast das Zeug dazu,\n"
+	.string "dieser Spur nachzugehen.\p"
+	.string "Zurück ins LABOR.\n"
 	.string "Das war erst der Anfang.{COLOR DARK_GRAY}$"
 
 Route103_Text_LeafRoute103Pokemon:
-	.string "{COLOR RIVAL_CLR}{RIVAL}: Oha… Die Pokémon hier sehen\n"
-	.string "echt ungewöhnlich aus…$"
+	.string "{COLOR RIVAL_CLR}{RIVAL}: Die Pokémon hier auf\n"
+	.string "ROUTE 103 wirken total aufgewühlt…$"
 
 Route103_Text_LeafLetsBattle:
-	.string "{COLOR RIVAL_CLR}{RIVAL}: Hey {PLAYER}!\p"
-	.string "Na, auch ein Geschenk bekommen?\p"
-	.string "Lass uns das gleich klären!\n"
-	.string "eins gegen eins!\p"
-	.string "Hoffentlich kannst du einstecken!$"
+	.string "{COLOR RIVAL_CLR}{RIVAL}: Hey, {PLAYER}!\p"
+	.string "Du hast also auf ROUTE 101 ausge-\n"
+	.string "holfen und deinen Starter bekommen!\p"
+	.string "Lass uns gleich testen, wie gut\n"
+	.string "dein Team harmoniert - eins gegen\l"
+	.string "eins!$"
 
 Route103_Text_LeafDefeated:
-	.string "Woah! Gar nicht mal übel.\n"
-	.string "Ich seh Potenzial!$"
+	.string "Whoa! Gar nicht übel - in euch\n"
+	.string "steckt echtes Potenzial!$"
 
 Route103_Text_LeafTimeToHeadBack:
-	.string "{COLOR RIVAL_CLR}{RIVAL}: Du verstehst dein Team, das sieht man.\p"
-	.string "Vielleicht gehörst du zu denen,\n"
-	.string "die echt was reißen.$\p"
-	.string "Auf ins LABOR - das Abenteuer ruft!{COLOR DARK_GRAY}$"
+	.string "{COLOR RIVAL_CLR}{RIVAL}: Du spürst genau, was dein\n"
+	.string "Pokémon braucht.\p"
+	.string "Bei allem, was gerade in HOENN\n"
+	.string "passiert, ist das Gold wert.\p"
+	.string "Komm mit zurück ins LABOR!{COLOR DARK_GRAY}$"
 
 Route103_Text_LucasRoute103Pokemon:
-	.string "{COLOR RIVAL_CLR}{RIVAL}: Hm… Manche sagen, auf dieser Route\n"
-	.string "gibt’s Pokémon mit seltsamer Aura…$"
+	.string "{COLOR RIVAL_CLR}{RIVAL}: Hm… Auf dieser Route\n"
+	.string "meldet mein Scanner immer wieder\l"
+	.string "kurze Ausschläge…$"
 
 Route103_Text_LucasLetsBattle:
-	.string "{COLOR RIVAL_CLR}{RIVAL}: Du hast also ein Pokémon bekommen?\p"
-	.string "Ich bin gespannt, was du drauf hast.\p"
-	.string "Das hier wird kein Spielplatzkampf!$"
+	.string "{COLOR RIVAL_CLR}{RIVAL}: {PLAYER}, richtig?\n"
+	.string "Du hast den Vorfall auf ROUTE 101\l"
+	.string "gestoppt.\p"
+	.string "Ich will sehen, wie du kämpfst,\n"
+	.string "bevor wir uns tiefer in dieses\l"
+	.string "Rätsel stürzen. Zeig, was du kannst!$"
 
 Route103_Text_LucasDefeated:
-	.string "Du bist vorbereitet…\n"
-	.string "Vielleicht sogar besser als ich.$"
+	.string "Beeindruckend… Du warst bestens\n"
+	.string "auf diesen Kampf eingestellt.$"
 
 Route103_Text_LucasTimeToHeadBack:
-	.string "{COLOR RIVAL_CLR}{RIVAL}: Das reicht erstmal.\n"
-	.string "Zurück zum LABOR.\n"
-	.string "Ich glaub, du bist jemand, den man\n"
-	.string "im Auge behalten sollte.{COLOR DARK_GRAY}$"
+	.string "{COLOR RIVAL_CLR}{RIVAL}: Das reicht mir als Beweis.\p"
+	.string "Lass uns zurück ins LABOR gehen -\n"
+	.string "PROF. BIRK wartet auf unseren\l"
+	.string "Bericht.{COLOR DARK_GRAY}$"
 
 Route103_Text_ShouldHaveBroughtPotion:
-	.string "Mein Pokémon ist total platt…\n"
-	.string "Hätte ich mal nen TRANK eingepackt.$"
+	.string "Uff… Mein Pokémon ist völlig am\n"
+	.string "Ende. Die wilden Pokémon hier sind\l"
+	.string "heute ungewöhnlich angriffslustig.$"
 
 Route103_Text_ShortcutToOldale:
-	.string "Wenn du das Wasser hier überquerst,\n"
-	.string "kommst du viel schneller nach\n"
-	.string "ROSALTSTADT zurück.\p"
-	.string "Aber hey - nass wirst du trotzdem.$"
+	.string "Wer das Wasser überqueren kann,\n"
+	.string "spart sich auf dem Rückweg nach\l"
+	.string "ROSALTSTADT einen langen Umweg.$"
 
 Route103_Text_RouteSign:
 	.string "ROUTE 103\n"

@@ -1069,126 +1069,121 @@ LittlerootTown_EventScript_Boy::
 	end
 
 LittlerootTown_Text_BirchSpendsDaysInLab:
-	.string "PROF. BIRK hockt den ganzen Tag\n"
-	.string "in seinem Labor… oder rennt wie'n Irrer\l"
-	.string "durchs Gras, als wär er besessen…\p"
-	.string "Manchmal glaub ich, der hat zu viel\n"
-	.string "Sonderbonbon geschnupft.$"
+	.string "PROF. BIRK sitzt kaum noch im Labor.\n"
+	.string "Seit Tagen misst er draußen auf\l"
+	.string "ROUTE 101 seltsame Energiewerte.\p"
+	.string "Manche sagen, im Norden habe sich\n"
+	.string "dunkler Nebel über das Gras gelegt…$"
 
 LittlerootTown_Text_OurNewHomeLetsGoInside:
-	.string "OPA: {PLAYER}, wir sind da!\p"
-	.string "15 Jahre alt und schon im Umzugswagen\n"
-	.string "zwischen Kisten eingepfercht… herrlich!\p"
-	.string "Aber hey - willkommen in WURZELHEIM!\p"
-	.string "Klein, friedlich,\n"
-	.string "kaum Empfang - perfekt!\p"
-	.string "Deine Eltern hätten wahrscheinlich\n"
-	.string "irgendwas Netteres dazu gesagt.\p"
-	.string "Ich bin aber nicht deine Eltern.\p"
-	.string "Komm, schauen wir uns die Bude an.$"
+	.string "OPA: {PLAYER}, wir sind da.\p"
+	.string "WURZELHEIM - weit weg vom Lärm der\n"
+	.string "großen Städte.\p"
+	.string "Seit der Katastrophe damals ist\n"
+	.string "HOENN nirgends mehr ganz ruhig,\l"
+	.string "aber hier können wir neu anfangen.\p"
+	.string "Deine Eltern hätten diesen Ort\n"
+	.string "gemocht. Komm, gehen wir rein.$"
 
 LittlerootTown_Text_WaitPlayer:
-	.string "OPA: Warte, {PLAYER}!$"
-	.string "OPA: Warte, {PLAYER}!$"
+	.string "OPA: Warte kurz, {PLAYER}!$"
 
 LittlerootTown_Text_WearTheseRunningShoes:
-	.string "OPA: {PLAYER}, schon mit PROF. BIRK\n"
-	.string "gequatscht?\p"
-	.string "Oh! Das POKéMON steht dir gut.\n"
-	.string "Fast so, als wüsstest du, was du tust.\p"
-	.string "Hier, nimm die TURBOTRETER.\p"
-	.string "Mit deinen alten Latschen holt dich ja\n"
-	.string "jedes Zigzachs ein.$"
+	.string "OPA: {PLAYER}, du warst also bei\n"
+	.string "PROF. BIRK draußen auf der Route?\p"
+	.string "Und das Pokémon weicht dir schon\n"
+	.string "nicht mehr von der Seite…\p"
+	.string "Wenn da draußen wirklich etwas\n"
+	.string "im Gange ist, brauchst du gutes\l"
+	.string "Schuhwerk. Nimm die TURBOTRETER.$"
 
 LittlerootTown_Text_SwitchShoesWithRunningShoes:
 	.string "{PLAYER} zieht die TURBOTRETER an.$"
 
 LittlerootTown_Text_ExplainRunningShoes:
-	.string "OPA: Und bevor du damit abhaust…\n"
-	.string "kurz die Anleitung!\p"
+	.string "OPA: Kurz zur Technik, bevor du\n"
+	.string "losstürmst:\p"
 	.string "“Mit TURBOTRETERN:\n"
-	.string "Drück B einmal = Rennen AN.\l"
-	.string "Drück B nochmal = Rennen AUS.”\p"
-	.string "Wenn du willst, kannst du das in den\n"
-	.string "Optionen auch umstellen,\l"
-	.string "damit man B gedrückt halten muss.\p"
-	.string "Alles klar?\n"
-	.string "Dann verschwinde, bevor ich sentimental werde.$"
+	.string "B einmal drücken = Rennen AN.\l"
+	.string "B nochmal drücken = Rennen AUS.”\p"
+	.string "In den Optionen kannst du das auch\n"
+	.string "umstellen, falls du B lieber\l"
+	.string "gedrückt hältst.$"
 
 LittlerootTown_Text_ComeHomeIfAnythingHappens:
 	.string "…\n"
 	.string "…\p"
-	.string "Mein kleines Quarantäne-Kind zieht\n"
-	.string "los mit POKéMON… wie die Zeit vergeht!\p"
-	.string "Dein Vater würde platzen vor Stolz.\n"
-	.string "Oder Sorge. Oder beidem.\p"
-	.string "Aber im Ernst:\n"
-	.string "Wenn was schiefläuft, komm heim.\p"
-	.string "Bis dahin: Sei frech, wild und wunderbar!$"
+	.string "15 Jahre alt und schon mit einem\n"
+	.string "eigenen Pokémon unterwegs…\p"
+	.string "Deine Eltern wären stolz auf dich.\n"
+	.string "Pass auf dich auf da draußen.\p"
+	.string "Und wenn die Dinge zu brenzlig\n"
+	.string "werden, weißt du, wo mein Tisch\l"
+	.string "steht. Geh deinen Weg, {PLAYER}.$"
 
 LittlerootTown_Text_CanUsePCToStoreItems:
-	.string "Jo, das da is’n PC.\n"
-	.string "Kein TikTok-Terminal, du Opfer.\p"
-	.string "Hier speicherst du Items.\n"
-	.string "Nicht deine Fortnite-Skins, klar?\p"
-	.string "Und Cloud? Die is nicht hier,\n"
-	.string "also heul woanders, Kevin.$"
+	.string "Über das PC-Netzwerk kannst du\n"
+	.string "Pokémon und Items sicher lagern.\p"
+	.string "Allerdings flackert die Leitung\n"
+	.string "seit ein paar Tagen - angeblich\l"
+	.string "wegen Störsignalen aus dem Norden.$"
 
 LittlerootTown_Text_IfYouGoInGrassPokemonWillJumpOut:
-	.string "Äh… Ähm… Hihi…\p"
-	.string "Im hohen Gras lauern wilde POKéMON.\n"
-	.string "Wie Tinder, nur mit mehr Kratzern.$"
+	.string "Im hohen Gras warten wilde Pokémon.\n"
+	.string "Und in letzter Zeit wirken manche\l"
+	.string "von ihnen seltsam aufgescheucht…$"
 
 LittlerootTown_Text_DangerousIfYouDontHavePokemon:
-	.string "Wenn du kein POKéMON hast,\n"
-	.string "bist du basically Futter.\p"
-	.string "Geh nicht rein. Du wurdest gewarnt.$"
+	.string "Ohne eigenes Pokémon solltest du\n"
+	.string "auf keinen Fall ins hohe Gras.\p"
+	.string "Gerade heute liegt eine merkwürdige\n"
+	.string "Spannung in der Luft.$"
 
 LittlerootTown_Text_CanYouGoSeeWhatsHappening:
-	.string "Uhm… Hallo?\p"
-	.string "Da ist ein creepy POKéMON irgendwo da\n"
-	.string "drüben. Macht üble Geräusche!\p"
-	.string "Ich würd ja nachsehen, aber ich bin\n"
-	.string "absolut nicht versichert.\p"
-	.string "Hilfst du mir? Vielleicht stirbt ja wer.$"
+	.string "Hey! Du da, warte mal!\p"
+	.string "Da drüben auf ROUTE 101 ist gerade\n"
+	.string "dunkelvioletter Nebel aufgezogen!\p"
+	.string "Jemand ruft um Hilfe - ein wildes\n"
+	.string "Pokémon scheint völlig durchzudrehen!\p"
+	.string "Ich traue mich ohne Pokémon nicht\n"
+	.string "hin… Bitte, schau schnell nach!$"
 
 LittlerootTown_Text_YouSavedBirch:
-	.string "Du hast PROF. BIRK gerettet!\n"
-	.string "Krass, dachte echt, der ist fällig!$"
+	.string "Du hast PROF. BIRK aus dem Nebel\n"
+	.string "geholt! Was für ein Glück, dass\l"
+	.string "du rechtzeitig da warst!$"
 
 LittlerootTown_Text_GoodLuckCatchingPokemon:
-	.string "Pokébälle check? Zielwasser check?\n"
-	.string "Na dann - viel Glück beim Fangen!$"
+	.string "Mit einem eigenen Pokémon und\n"
+	.string "Pokébällen bist du gewappnet.\l"
+	.string "Bleib wachsam da draußen!$"
 
 LittlerootTown_Text_TownSign:
 	.string "WURZELHEIM\n"
-	.string "“Wo WLAN stirbt und Träume beginnen.”$"
+	.string "“Still am Rand einer veränderten\l"
+	.string "Region.”$"
 
 LittlerootTown_Text_ProfBirchsLab:
-	.string "LABOR von PROF. BIRK\n"
-	.string "Betreten auf eigene Gefahr.$"
+	.string "FORSCHUNGSLABOR von PROF. BIRK\n"
+	.string "“Anomalie- & Habitatforschung”$"
 
 LittlerootTown_Text_PlayersHouseM:
-	.string "Wohnsitz von {PLAYER}\n"
-	.string "Schuhe bitte anlassen.$"
+	.string "HAUS von {PLAYER} & OPA$"
 
 LittlerootTown_Text_PlayersHouseF:
-	.string "Wohnsitz von {PLAYER}\n"
-	.string "Schuhe bitte ausziehen.$"
+	.string "HAUS von {PLAYER} & OPA$"
 
 LittlerootTown_Text_ProfBirchsHouse:
-	.string "PROF. BIRKS HAUS\n"
-	.string "Kein Eintritt ohne Laborkittel.$"
+	.string "HAUS von PROF. BIRK$"
 
 LittlerootTown_Text_BirchSomethingToShowYouAtLab:
-	.string "PROF. BIRK: Na, {PLAYER}{KUN}!\n"
-	.string "Das war wilde Action da draußen!\p"
-	.string "Ich hab sofort gesehen, du bist kein\n"
-	.string "Durchschnitts-Kid. Respekt!\p"
-	.string "Übrigens… du hast noch meinen POKéDEX,\n"
-	.string "oder? Ich will dir was zeigen.\p"
-	.string "Komm rüber ins Labor.\n"
-	.string "Und keine Panik - keine Experimente.$"
+	.string "PROF. BIRK: {PLAYER}{KUN}!\n"
+	.string "Gut, dass ich dich erwische.\p"
+	.string "Was da draußen auf ROUTE 101\n"
+	.string "passiert ist, war kein Zufall.\p"
+	.string "Komm mit ins Labor - meine Geräte\n"
+	.string "haben etwas aufgezeichnet, das du\l"
+	.string "dir unbedingt ansehen musst.$"
 
 LittlerootTown_EventScript_RotNochKeinChamp::
 	msgbox LittlerootTown_Text_RotNochKeinChamp, MSGBOX_NPC

@@ -237,44 +237,54 @@ Route101_Movement_BirchApproachPlayer:
 	step_end
 
 Route101_Text_HelpMe:
-	.string "Ey… AAAAAHHHHH!!!\n"
-	.string "Was zur Hölle!?$"
+	.string "H-Hilfe! Zurück!\n"
+	.string "Der Scanner spielt völlig verrückt!$"
 
 Route101_Text_PleaseHelp:
-	.string "YO! DU DA!\n"
-	.string "HILF MIR, ICH WERD GEFRESSEN!!!\p"
-	.string "Im Beutel da…\n"
-	.string "Da is’n BALL, nimm den! MACH SCHNELL!$"
+	.string "Du da - komm schnell her!\p"
+	.string "Dieser dunkle Nebelstoß hat das\n"
+	.string "Pokémon völlig außer sich gebracht!\p"
+	.string "In meinem Feldkoffer liegen\n"
+	.string "Pokébälle - nimm einen und dräng\l"
+	.string "es zurück! Schnell!$"
 
 Route101_Text_DontLeaveMe:
-	.string "W-Wo willst du hin!?\n"
-	.string "Lass mich hier nicht sterben, du Psycho!!!$"
+	.string "Warte - geh nicht weg!\n"
+	.string "Allein bekomme ich es nicht\l"
+	.string "beruhigt!$"
 
 Route101_Text_YouSavedMe:
-	.string "PROF. BIRK: Alter… ich… lebe noch…\p"
-	.string "Ich wollte bloß ein Pokémon beobachten,\n"
-	.string "und plötzlich krieg ich ein Bodycheck!\p"
-	.string "Danke, echt. Sonst wär ich jetzt\l"
-	.string "Pokéfutter.\p"
-	.string "Moment mal…\n"
-	.string "Bist du {PLAYER}{KUN}, der Neue?\p"
-	.string "Hier draußen ist's bisschen lost,\n"
-	.string "lass uns lieber in mein Labor gehen.$"
+	.string "PROF. BIRK: Puh… das war knapp.\n"
+	.string "Vielen Dank für dein schnelles\l"
+	.string "Eingreifen!\p"
+	.string "Ich habe hier nur eine merkwürdige\n"
+	.string "Energiespitze gemessen - plötzlich\l"
+	.string "zog violetter Nebel auf und das\l"
+	.string "Pokémon griff ohne Warnung an.\p"
+	.string "Moment… du bist {PLAYER}{KUN},\n"
+	.string "von nebenan, oder?\p"
+	.string "Hier draußen sollten wir nicht\n"
+	.string "länger bleiben. Komm mit ins\l"
+	.string "Labor - wir müssen reden.$"
 
 Route101_Text_TakeTiredPokemonToPokeCenter:
-	.string "Dein Team ist durch?\n"
-	.string "Dann ab zum CENTER.\p"
-	.string "In Rosaltstadt - einfach um die Ecke.\n"
-	.string "Sag einfach, du kennst mich.$"
+	.string "Wenn dein Team nach einem Kampf\n"
+	.string "angeschlagen ist, geh direkt ins\l"
+	.string "POKéMON-CENTER von ROSALTSTADT.\p"
+	.string "Gerade jetzt, wo die wilden Pokémon\n"
+	.string "so unruhig sind, ist Vorsicht\l"
+	.string "besser als Nachsicht.$"
 
 Route101_Text_WildPokemonInTallGrass:
-	.string "Im hohen Gras? Digga, da lauert alles.\p"
-	.string "Wenn du Bock auf Fangen hast,\n"
-	.string "geh rein - aber schrei nicht nach Mama.$"
+	.string "Im hohen Gras tauchen seit einiger\n"
+	.string "Zeit Pokémon auf, die früher nie\l"
+	.string "in HOENN gesehen wurden.\p"
+	.string "Ohne eigenes Team solltest du\n"
+	.string "wirklich nicht vom Weg abkommen.$"
 
 Route101_Text_RouteSign:
 	.string "ROUTE 101\n"
-	.string "{UP_ARROW} ROSALTSTADT (da gibt's WLAN)$"
+	.string "{UP_ARROW} ROSALTSTADT$"
 
 Route101_EventScript_Glumanda::
 	specialvar VAR_RESULT, IsWildRandomizerEnabled
