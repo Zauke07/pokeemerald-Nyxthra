@@ -104,7 +104,37 @@ Route111_Messlager_Movement_GruntLeave:
 
 Route111_Messlager_EventScript_Sender::
 	goto_if_unset FLAG_BADGE03_GET, Route111_Messlager_EventScript_SenderOff
+	goto_if_unset FLAG_DEFEATED_MESSLAGER, Route111_Messlager_EventScript_SenderNormal
+	goto_if_set FLAG_NYX_STORY_N2_DONE, Route111_Messlager_EventScript_SenderAfterN2
+	@ Hinweis auf die Spuren an der Grabung (Entscheidung 2)
+	msgbox Route111_Messlager_Text_SenderTracks, MSGBOX_SIGN
+	end
+
+Route111_Messlager_EventScript_SenderNormal::
 	msgbox Route111_Messlager_Text_Sender, MSGBOX_SIGN
+	end
+
+@ Nach Entscheidung 2: Sender zeigt den gewaehlten Weg.
+@ Wer die Devon-Unterlagen gelesen hat (Entscheidung 1, Weg B), versteht die Frequenz.
+Route111_Messlager_EventScript_SenderAfterN2::
+	call Route111_EventScript_StoryReadNode2
+	goto_if_eq VAR_RESULT, 2, Route111_Messlager_EventScript_SenderN2B
+	goto_if_eq VAR_RESULT, 3, Route111_Messlager_EventScript_SenderN2C
+	msgbox Route111_Messlager_Text_SenderN2A, MSGBOX_SIGN
+	goto Route111_Messlager_EventScript_SenderN1Check
+
+Route111_Messlager_EventScript_SenderN2B::
+	msgbox Route111_Messlager_Text_SenderN2B, MSGBOX_SIGN
+	goto Route111_Messlager_EventScript_SenderN1Check
+
+Route111_Messlager_EventScript_SenderN2C::
+	msgbox Route111_Messlager_Text_SenderN2C, MSGBOX_SIGN
+
+Route111_Messlager_EventScript_SenderN1Check::
+	call Route111_EventScript_StoryReadNode1
+	goto_if_ne VAR_RESULT, 2, Route111_Messlager_EventScript_SenderEnd
+	msgbox Route111_Messlager_Text_SenderN1B, MSGBOX_SIGN
+Route111_Messlager_EventScript_SenderEnd::
 	end
 
 Route111_Messlager_EventScript_SenderOff::
@@ -172,3 +202,37 @@ Route111_Messlager_Text_Sender:
 	.string "“Empfänger: ORRE. Betreff:\n"
 	.string "Herzsperre, Test 3 erfolgreich.”\p"
 	.string "Die Sendung ist schon raus.$"
+
+Route111_Messlager_Text_SenderTracks:
+	.string "Ein Sender. Auf dem Display steht:\p"
+	.string "“Empfänger: ORRE. Betreff:\n"
+	.string "Herzsperre, Test 3 erfolgreich.”\p"
+	.string "Im Sand daneben sind frische Spuren.\n"
+	.string "Sie führen nach Süden, zur Grabung\l"
+	.string "am alten Bachbett.$"
+
+Route111_Messlager_Text_SenderN2A:
+	.string "Der Sender ist still. Im Sand davor\n"
+	.string "sind Spuren, die nach Süden führen.\p"
+	.string "Das Absol ist geflohen, aber es hat\n"
+	.string "dich gesehen.$"
+
+Route111_Messlager_Text_SenderN2B:
+	.string "Der Sender ist still. Daneben liegt\n"
+	.string "eine Notiz: “Warren und Lyra sind\l"
+	.string "informiert.”$"
+
+Route111_Messlager_Text_SenderN2C:
+	.string "Der Sender wurde angezapft. Auf dem\n"
+	.string "Display blinkt:\p"
+	.string "“Ziel: SCHACHT 111.\n"
+	.string "Kristalltransport nach ORRE.”\p"
+	.string "Die Koordinaten zeigen zur Mine\n"
+	.string "unter der Grabung, Richtung\l"
+	.string "Tiefenstollen.$"
+
+Route111_Messlager_Text_SenderN1B:
+	.string "Die Frequenz kommt dir bekannt vor.\n"
+	.string "So etwas stand in den Devon-\l"
+	.string "Unterlagen über den Resonanz-\l"
+	.string "Stabilisator.$"

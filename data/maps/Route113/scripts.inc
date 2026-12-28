@@ -240,6 +240,7 @@ Route113_EventScript_LyraScene::
 	setvar VAR_LAST_TALKED, LOCALID_ROUTE113_LYRA
 	trainerbattle_no_intro TRAINER_ROUTE113_LYRA, Route113_Text_LyraDefeat
 	msgbox Route113_Text_LyraAfter, MSGBOX_DEFAULT
+	call_if_set FLAG_NYX_STORY_N2_DONE, Route113_EventScript_LyraStoryN2React
 	closemessage
 	fadedefaultbgm
 	applymovement LOCALID_ROUTE113_LYRA, Route113_Movement_LyraLeave
@@ -286,3 +287,18 @@ Route113_Text_LyraAfter:
 	.string "mir die Herzsperre selbst an.\p"
 	.string "Halt du in HOENN die Augen offen.\n"
 	.string "Bis dann!$"
+
+@ Nyxthra: Story-Verzweigung Entscheidung 2, Weg B - Lyra weiss vom Crypto-Absol.
+Route113_EventScript_LyraStoryN2React::
+	call Route111_EventScript_StoryReadNode2
+	goto_if_ne VAR_RESULT, 2, Route113_EventScript_LyraStoryN2ReactEnd
+	msgbox Route113_Text_LyraStoryN2B, MSGBOX_DEFAULT
+Route113_EventScript_LyraStoryN2ReactEnd::
+	return
+
+Route113_Text_LyraStoryN2B:
+	.string "LYRA: Danke auch, dass du mich vor\n"
+	.string "dem Crypto-Absol gewarnt hast.\p"
+	.string "Ein Pokémon, das nichts mehr fühlt …\n"
+	.string "Das darf nicht noch einmal passieren.\l"
+	.string "Ich passe in HOENN mit auf!$"

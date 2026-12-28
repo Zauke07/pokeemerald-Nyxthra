@@ -44,6 +44,7 @@ Route111_OnTransition:
 	call Route111_EventScript_CheckSetSandstorm
 	call GabbyAndTy_EventScript_UpdateLocation
 	call Route111_EventScript_TryShowWarren
+	call Route111_EventScript_StoryN2SetupTracker
 	goto_if_not_defeated TRAINER_VICKY, Route111_EventScript_SetWinstratesNotDefeated
 	end
 
@@ -852,6 +853,7 @@ Route111_EventScript_WarrenScene::
 	setvar VAR_LAST_TALKED, LOCALID_ROUTE111_WARREN
 	trainerbattle_no_intro TRAINER_ROUTE111_WARREN, Route111_Text_WarrenDefeat
 	msgbox Route111_Text_WarrenAfter, MSGBOX_DEFAULT
+	call_if_set FLAG_NYX_STORY_N2_DONE, Route111_EventScript_WarrenStoryN2React
 	closemessage
 	fadedefaultbgm
 	getplayerxy VAR_TEMP_0, VAR_TEMP_1
@@ -912,3 +914,352 @@ Route111_Text_WarrenAfter:
 	.string "haben noch viel zu lernen.\p"
 	.string "Ich wage mich jetzt in den\n"
 	.string "Sandsturm. Pass auf dich auf!$"
+
+@ =====================================================================
+@ Nyxthra: Story-Verzweigung Entscheidung 2 - "Das Crypto-Absol"
+@ Spurenleser an der Grabung am alten Bachbett (Route 111 Sued, 8,132).
+@ Erscheint erst, wenn die Crypto-Szene im Messlager vorbei ist
+@ (FLAG_DEFEATED_MESSLAGER). Wahl in Bits 2-3 von VAR_NYX_STORY_CHOICES:
+@ 0 offen, 1 A (Absol beruhigen), 2 B (Warren & Lyra warnen), 3 C (Sender anzapfen).
+@ FLAG_NYX_STORY_N2_DONE 0x2A0, FLAG_NYX_STORY_N2_REWARD 0x2A1,
+@ FLAG_HIDE_NYX_STORY_N2_TRACKER 0x2A2.
+@ Alte Spielstaende: Wer das Messlager schon abgeschlossen hat, findet den
+@ Spurenleser einfach an der Grabung und kann die Entscheidung normal treffen.
+@ =====================================================================
+
+Route111_EventScript_StoryN2SetupTracker::
+	goto_if_unset FLAG_DEFEATED_MESSLAGER, Route111_EventScript_StoryN2HideTracker
+	clearflag FLAG_HIDE_NYX_STORY_N2_TRACKER
+	return
+
+Route111_EventScript_StoryN2HideTracker::
+	setflag FLAG_HIDE_NYX_STORY_N2_TRACKER
+	return
+
+Route111_EventScript_StoryN2Tracker::
+	lock
+	faceplayer
+	goto_if_set FLAG_NYX_STORY_N2_DONE, Route111_EventScript_StoryN2After
+	msgbox Route111_Text_StoryN2Intro, MSGBOX_DEFAULT
+Route111_EventScript_StoryN2Choice::
+	multichoice 0, 0, MULTI_NYX_STORY_CRYPTO_ABSOL, FALSE
+	switch VAR_RESULT
+	case 0, Route111_EventScript_StoryN2ChoiceA
+	case 1, Route111_EventScript_StoryN2ChoiceB
+	case 2, Route111_EventScript_StoryN2ChoiceC
+	goto Route111_EventScript_StoryN2AskAgain   @ B-Taste: nochmal fragen, nichts wird gespeichert
+
+Route111_EventScript_StoryN2AskAgain::
+	msgbox Route111_Text_StoryN2AskAgain, MSGBOX_DEFAULT
+	goto Route111_EventScript_StoryN2Choice
+
+@ A: Absol beruhigen - es flieht, laesst aber ein Bueschel Fell zurueck.
+Route111_EventScript_StoryN2ChoiceA::
+	msgbox Route111_Text_StoryN2ChoiceA_Follow, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_PLAYER, Route111_Movement_StoryN2WalkDown
+	waitmovement 0
+	delay 20
+	msgbox Route111_Text_StoryN2ChoiceA_Absol, MSGBOX_DEFAULT
+	closemessage
+	playse SE_PIN
+	applymovement LOCALID_PLAYER, Common_Movement_ExclamationMark
+	waitmovement 0
+	delay 16
+	msgbox Route111_Text_StoryN2ChoiceA_Flee, MSGBOX_DEFAULT
+	setvar VAR_0x8006, 1
+	goto Route111_EventScript_StoryN2ChoiceDone
+
+@ B: Warren & Lyra warnen.
+Route111_EventScript_StoryN2ChoiceB::
+	msgbox Route111_Text_StoryN2ChoiceB, MSGBOX_DEFAULT
+	setvar VAR_0x8006, 2
+	goto Route111_EventScript_StoryN2ChoiceDone
+
+@ C: Cipher-Sender anzapfen. Wer die Devon-Unterlagen gelesen (1B) oder
+@ kopiert (1C) hat, erkennt die Begriffe wieder.
+Route111_EventScript_StoryN2ChoiceC::
+	msgbox Route111_Text_StoryN2ChoiceC_Tap, MSGBOX_DEFAULT
+	call Route111_EventScript_StoryReadNode1
+	goto_if_eq VAR_RESULT, 2, Route111_EventScript_StoryN2ChoiceC_Known
+	goto_if_eq VAR_RESULT, 3, Route111_EventScript_StoryN2ChoiceC_Known
+	goto Route111_EventScript_StoryN2ChoiceC_End
+Route111_EventScript_StoryN2ChoiceC_Known::
+	msgbox Route111_Text_StoryN2ChoiceC_Known, MSGBOX_DEFAULT
+Route111_EventScript_StoryN2ChoiceC_End::
+	msgbox Route111_Text_StoryN2ChoiceC_After, MSGBOX_DEFAULT
+	setvar VAR_0x8006, 3
+
+Route111_EventScript_StoryN2ChoiceDone::
+	call Route111_EventScript_StoryWriteNode2
+	setflag FLAG_NYX_STORY_N2_DONE
+	goto Route111_EventScript_StoryN2Reward
+
+Route111_Movement_StoryN2WalkDown:
+	walk_in_place_slow_down
+	delay_16
+	delay_16
+	step_end
+
+@ Nach der Wahl: Belohnung nachreichen, falls der Beutel voll war,
+@ sonst passender Folgedialog je Weg.
+Route111_EventScript_StoryN2After::
+	goto_if_unset FLAG_NYX_STORY_N2_REWARD, Route111_EventScript_StoryN2Reward
+	call Route111_EventScript_StoryReadNode2
+	goto_if_eq VAR_RESULT, 2, Route111_EventScript_StoryN2AfterB
+	goto_if_eq VAR_RESULT, 3, Route111_EventScript_StoryN2AfterC
+	msgbox Route111_Text_StoryN2AfterA, MSGBOX_DEFAULT
+	release
+	end
+
+Route111_EventScript_StoryN2AfterB::
+	msgbox Route111_Text_StoryN2AfterB, MSGBOX_DEFAULT
+	release
+	end
+
+Route111_EventScript_StoryN2AfterC::
+	msgbox Route111_Text_StoryN2AfterC, MSGBOX_DEFAULT
+	release
+	end
+
+@ Belohnung je Weg. Ist der Beutel voll, bleibt sie offen und wird beim
+@ naechsten Ansprechen nachgereicht.
+Route111_EventScript_StoryN2Reward::
+	call Route111_EventScript_StoryReadNode2
+	goto_if_eq VAR_RESULT, 2, Route111_EventScript_StoryN2RewardB
+	goto_if_eq VAR_RESULT, 3, Route111_EventScript_StoryN2RewardC
+	checkitemspace ITEM_SOOTHE_BELL, 1
+	goto_if_eq VAR_RESULT, FALSE, Route111_EventScript_StoryN2RewardBagFull
+	msgbox Route111_Text_StoryN2RewardA, MSGBOX_DEFAULT
+	giveitem ITEM_SOOTHE_BELL
+	goto Route111_EventScript_StoryN2RewardGiven
+
+Route111_EventScript_StoryN2RewardB::
+	checkitemspace ITEM_RARE_CANDY, 1
+	goto_if_eq VAR_RESULT, FALSE, Route111_EventScript_StoryN2RewardBagFull
+	msgbox Route111_Text_StoryN2RewardB, MSGBOX_DEFAULT
+	giveitem ITEM_RARE_CANDY
+	goto Route111_EventScript_StoryN2RewardGiven
+
+@ Weg C: Fluchtseil + Hypertrank. Beide muessen Platz haben, sonst wird
+@ nichts gegeben. Hat der Spieler keins von beiden, braucht es zwei freie
+@ Plaetze: Dann wird das Fluchtseil probeweise gegeben und bei fehlendem
+@ Platz fuer den Hypertrank wieder zurueckgenommen.
+Route111_EventScript_StoryN2RewardC::
+	checkitemspace ITEM_ESCAPE_ROPE, 1
+	goto_if_eq VAR_RESULT, FALSE, Route111_EventScript_StoryN2RewardBagFull
+	checkitemspace ITEM_HYPER_POTION, 1
+	goto_if_eq VAR_RESULT, FALSE, Route111_EventScript_StoryN2RewardBagFull
+	checkitem ITEM_ESCAPE_ROPE, 1
+	goto_if_eq VAR_RESULT, TRUE, Route111_EventScript_StoryN2RewardC_Give
+	checkitem ITEM_HYPER_POTION, 1
+	goto_if_eq VAR_RESULT, TRUE, Route111_EventScript_StoryN2RewardC_Give
+	additem ITEM_ESCAPE_ROPE, 1
+	checkitemspace ITEM_HYPER_POTION, 1
+	goto_if_eq VAR_RESULT, TRUE, Route111_EventScript_StoryN2RewardC_UndoProbe
+	removeitem ITEM_ESCAPE_ROPE, 1
+	goto Route111_EventScript_StoryN2RewardBagFull
+Route111_EventScript_StoryN2RewardC_UndoProbe::
+	removeitem ITEM_ESCAPE_ROPE, 1
+Route111_EventScript_StoryN2RewardC_Give::
+	msgbox Route111_Text_StoryN2RewardC, MSGBOX_DEFAULT
+	giveitem ITEM_ESCAPE_ROPE
+	giveitem ITEM_HYPER_POTION
+Route111_EventScript_StoryN2RewardGiven::
+	setflag FLAG_NYX_STORY_N2_REWARD
+	release
+	end
+
+Route111_EventScript_StoryN2RewardBagFull::
+	msgbox Route111_Text_StoryN2RewardBagFull, MSGBOX_DEFAULT
+	release
+	end
+
+@ Liefert Entscheidung 1 (Bits 0-1 von VAR_NYX_STORY_CHOICES) in VAR_RESULT.
+Route111_EventScript_StoryReadNode1::
+	copyvar VAR_0x8007, VAR_NYX_STORY_CHOICES
+Route111_EventScript_StoryReadNode1Loop::
+	goto_if_lt VAR_0x8007, 4, Route111_EventScript_StoryReadNode1Done
+	subvar VAR_0x8007, 4
+	goto Route111_EventScript_StoryReadNode1Loop
+Route111_EventScript_StoryReadNode1Done::
+	copyvar VAR_RESULT, VAR_0x8007
+	return
+
+@ Liefert Entscheidung 2 (Bits 2-3 von VAR_NYX_STORY_CHOICES) in VAR_RESULT.
+Route111_EventScript_StoryReadNode2::
+	copyvar VAR_0x8007, VAR_NYX_STORY_CHOICES
+	setvar VAR_0x8008, 0
+Route111_EventScript_StoryReadNode2Div::
+	goto_if_lt VAR_0x8007, 4, Route111_EventScript_StoryReadNode2Mod
+	subvar VAR_0x8007, 4
+	addvar VAR_0x8008, 1
+	goto Route111_EventScript_StoryReadNode2Div
+Route111_EventScript_StoryReadNode2Mod::
+Route111_EventScript_StoryReadNode2ModLoop::
+	goto_if_lt VAR_0x8008, 4, Route111_EventScript_StoryReadNode2Done
+	subvar VAR_0x8008, 4
+	goto Route111_EventScript_StoryReadNode2ModLoop
+Route111_EventScript_StoryReadNode2Done::
+	copyvar VAR_RESULT, VAR_0x8008
+	return
+
+@ Schreibt VAR_0x8006 (1 = A, 2 = B, 3 = C) in die Bits 2-3 von
+@ VAR_NYX_STORY_CHOICES. Bits 0-1 (Entscheidung 1) und 4-7 bleiben erhalten.
+Route111_EventScript_StoryWriteNode2::
+	copyvar VAR_0x8007, VAR_NYX_STORY_CHOICES
+	setvar VAR_0x8008, 0
+Route111_EventScript_StoryWriteNode2Div::
+	goto_if_lt VAR_0x8007, 4, Route111_EventScript_StoryWriteNode2Low
+	subvar VAR_0x8007, 4
+	addvar VAR_0x8008, 1
+	goto Route111_EventScript_StoryWriteNode2Div
+Route111_EventScript_StoryWriteNode2Low::
+	copyvar VAR_0x8009, VAR_0x8007          @ Bits 0-1
+	setvar VAR_0x8005, 0
+Route111_EventScript_StoryWriteNode2High::
+	goto_if_lt VAR_0x8008, 4, Route111_EventScript_StoryWriteNode2Combine
+	subvar VAR_0x8008, 4
+	addvar VAR_0x8005, 1                    @ Bits 4-7
+	goto Route111_EventScript_StoryWriteNode2High
+Route111_EventScript_StoryWriteNode2Combine::
+	copyvar VAR_NYX_STORY_CHOICES, VAR_0x8009
+	goto_if_eq VAR_0x8006, 2, Route111_EventScript_StoryWriteNode2B
+	goto_if_eq VAR_0x8006, 3, Route111_EventScript_StoryWriteNode2C
+	addvar VAR_NYX_STORY_CHOICES, 4
+	goto Route111_EventScript_StoryWriteNode2Upper
+Route111_EventScript_StoryWriteNode2B::
+	addvar VAR_NYX_STORY_CHOICES, 8
+	goto Route111_EventScript_StoryWriteNode2Upper
+Route111_EventScript_StoryWriteNode2C::
+	addvar VAR_NYX_STORY_CHOICES, 12
+Route111_EventScript_StoryWriteNode2Upper::
+	goto_if_eq VAR_0x8005, 0, Route111_EventScript_StoryWriteNode2Done
+	addvar VAR_NYX_STORY_CHOICES, 16
+	subvar VAR_0x8005, 1
+	goto Route111_EventScript_StoryWriteNode2Upper
+Route111_EventScript_StoryWriteNode2Done::
+	return
+
+Route111_Text_StoryN2Intro:
+	.string "SPURENLESER: Pst! Sieh dir das an.\n"
+	.string "Hier im alten Bachbett sind Spuren.\p"
+	.string "Große Pfoten, tief eingedrückt.\n"
+	.string "Sie kommen vom Messlager im Norden\l"
+	.string "und führen in die Schlucht.\p"
+	.string "Das war ein Absol. Es ist gerannt,\n"
+	.string "als wäre es auf der Flucht.\p"
+	.string "Was willst du jetzt tun?$"
+
+Route111_Text_StoryN2AskAgain:
+	.string "SPURENLESER: Die Spuren sind noch\n"
+	.string "frisch. Entscheide dich in Ruhe.$"
+
+Route111_Text_StoryN2ChoiceA_Follow:
+	.string "Du folgst den Spuren leise in die\n"
+	.string "Schlucht. Der Spurenleser bleibt\l"
+	.string "ein Stück hinter dir.$"
+
+Route111_Text_StoryN2ChoiceA_Absol:
+	.string "Zwischen den Felsen steht das\n"
+	.string "Absol. Sein Blick ist kalt und leer,\l"
+	.string "doch es zittert am ganzen Körper.\p"
+	.string "Du bleibst stehen, gehst in die\n"
+	.string "Hocke und sprichst ganz leise mit\l"
+	.string "ihm.$"
+
+Route111_Text_StoryN2ChoiceA_Flee:
+	.string "Das Absol weicht zurück … und flieht\n"
+	.string "tiefer in die Schlucht, Richtung\l"
+	.string "Mine.\p"
+	.string "Im Sand bleibt ein Büschel weißes\n"
+	.string "Fell liegen.\p"
+	.string "Für einen Moment hat es dich\n"
+	.string "angesehen. Vielleicht merkt es sich,\l"
+	.string "dass du ihm nichts tun wolltest.$"
+
+Route111_Text_StoryN2ChoiceB:
+	.string "Du erzählst dem Spurenleser, was im\n"
+	.string "Messlager geschehen ist, und bittest\l"
+	.string "ihn, WARREN und LYRA zu warnen.\p"
+	.string "SPURENLESER: Gute Idee. Vier Augen\n"
+	.string "sehen mehr als zwei.\p"
+	.string "Wenig später kommt eine Nachricht:\n"
+	.string "Beide wissen Bescheid. Die Spur des\l"
+	.string "Absols führt weiter zur Grabung und\l"
+	.string "hinunter Richtung Tiefenstollen.$"
+
+Route111_Text_StoryN2ChoiceC_Tap:
+	.string "Du erinnerst dich an den Sender im\n"
+	.string "Messlager und zapfst mit dem\l"
+	.string "Spurenleser den Funkverkehr an.\p"
+	.string "SENDER: “Transport vorbereiten.\n"
+	.string "Ziel: SCHACHT 111. Die Kristalle\l"
+	.string "gehen weiter nach ORRE.”$"
+
+Route111_Text_StoryN2ChoiceC_Known:
+	.string "{PLAYER}: Diese Begriffe kenne ich …\n"
+	.string "In den Devon-Unterlagen stand genau\l"
+	.string "das: der Resonanz-Stabilisator und\l"
+	.string "eine Lieferung über den Schacht.$"
+
+Route111_Text_StoryN2ChoiceC_After:
+	.string "SPURENLESER: SCHACHT 111 … Das muss\n"
+	.string "die Mine unter der Grabung sein.\p"
+	.string "Pass auf. Wenn die merken, dass\n"
+	.string "jemand mithört, werden sie vorsichtig.$"
+
+Route111_Text_StoryN2RewardA:
+	.string "SPURENLESER: Du warst sanft zu ihm.\n"
+	.string "Nimm das hier. Es beruhigt Pokémon,\l"
+	.string "die Angst haben.$"
+
+Route111_Text_StoryN2RewardB:
+	.string "SPURENLESER: WARREN hat das hier für\n"
+	.string "dich dagelassen. Als Dankeschön.$"
+
+Route111_Text_StoryN2RewardC:
+	.string "SPURENLESER: In einer der Kisten am\n"
+	.string "Messlager lag noch etwas. Nimm es,\l"
+	.string "falls du dort unten in die Enge\l"
+	.string "gerätst.$"
+
+Route111_Text_StoryN2RewardBagFull:
+	.string "SPURENLESER: Oh, dein Beutel ist\n"
+	.string "voll. Ich hebe es für dich auf.\l"
+	.string "Komm wieder, wenn du Platz hast.$"
+
+Route111_Text_StoryN2AfterA:
+	.string "SPURENLESER: Das Büschel Fell liegt\n"
+	.string "noch hier. Das Absol ist tiefer in\l"
+	.string "die Schlucht geflohen, Richtung Mine.\p"
+	.string "Aber es hat dich gesehen. Ich glaube,\n"
+	.string "es hat gespürt, dass du es gut meinst.$"
+
+Route111_Text_StoryN2AfterB:
+	.string "SPURENLESER: WARREN und LYRA wissen\n"
+	.string "Bescheid. Sie behalten die Grabung\l"
+	.string "und den Tiefenstollen im Auge.\p"
+	.string "Zusammen finden wir das Absol.$"
+
+Route111_Text_StoryN2AfterC:
+	.string "SPURENLESER: Der Funkverkehr nennt\n"
+	.string "immer wieder SCHACHT 111.\p"
+	.string "Dort unten bringen sie die Kristalle\n"
+	.string "für ORRE zusammen.$"
+
+@ Weg B: Warren erinnert sich nach seinem Pflichtkampf an die Warnung.
+Route111_EventScript_WarrenStoryN2React::
+	call Route111_EventScript_StoryReadNode2
+	goto_if_ne VAR_RESULT, 2, Route111_EventScript_WarrenStoryN2ReactEnd
+	msgbox Route111_Text_WarrenStoryN2B, MSGBOX_DEFAULT
+Route111_EventScript_WarrenStoryN2ReactEnd::
+	return
+
+Route111_Text_WarrenStoryN2B:
+	.string "WARREN: Und danke, dass du mich vor\n"
+	.string "dem Absol gewarnt hast. Ein Pokémon\l"
+	.string "mit so einem leeren Blick …\p"
+	.string "Ich behalte die Wüste und die\n"
+	.string "Grabung im Auge. Wenn ich etwas\l"
+	.string "sehe, sage ich dir Bescheid!$"

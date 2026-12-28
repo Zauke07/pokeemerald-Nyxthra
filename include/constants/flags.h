@@ -730,9 +730,9 @@
 #define FLAG_ITEM_GERUESTSCHACHT_NUGGET       0x29D // Nyxthra: Item-Ball Nugget im Geruestschacht
 #define FLAG_NYX_STORY_N1_REWARD  0x29E // Nyxthra: Story-Verzweigung, Zusatzbelohnung Entscheidung 1 erhalten
 #define FLAG_ITEM_GERUESTSCHACHT_SONDERBONBON 0x29F // Nyxthra: Item-Ball Sonderbonbon im Geruestschacht
-#define FLAG_UNUSED_0x2A0  0x2A0 // Unused Flag
-#define FLAG_UNUSED_0x2A1  0x2A1 // Unused Flag
-#define FLAG_UNUSED_0x2A2  0x2A2 // Unused Flag
+#define FLAG_NYX_STORY_N2_DONE  0x2A0 // Nyxthra: Story-Verzweigung, Entscheidung 2 (Crypto-Absol) getroffen
+#define FLAG_NYX_STORY_N2_REWARD  0x2A1 // Nyxthra: Story-Verzweigung, Belohnung Entscheidung 2 erhalten
+#define FLAG_HIDE_NYX_STORY_N2_TRACKER  0x2A2 // Nyxthra: Spurenleser an der Grabung (Route 111 Sued) ausblenden
 #define FLAG_UNUSED_0x2A3  0x2A3 // Unused Flag
 #define FLAG_UNUSED_0x2A4  0x2A4 // Unused Flag
 #define FLAG_UNUSED_0x2A5  0x2A5 // Unused Flag
