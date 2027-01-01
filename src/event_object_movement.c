@@ -3222,7 +3222,9 @@ static void SpawnLightSprite(s16 x, s16 y, s16 camX, s16 camY, u32 lightType)
         sprite->oam.objMode = ST_OAM_OBJ_BLEND;
         sprite->oam.affineMode = ST_OAM_AFFINE_NORMAL;
         sprite->x += 8;
-        sprite->y += 22 + sprite->centerToCornerVecY;
+        // Der Lichtschein der Straßenlaternen beginnt jetzt erst auf der Kachel
+        // des Laternenkopfs, damit er die Kachel darüber (Füße des Spielers) nicht erreicht.
+        sprite->y += 27 + sprite->centerToCornerVecY;
         break;
     case LIGHT_TYPE_PKMN_CENTER_SIGN:
     case LIGHT_TYPE_POKE_MART_SIGN:
