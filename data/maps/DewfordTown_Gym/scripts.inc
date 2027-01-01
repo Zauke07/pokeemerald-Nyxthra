@@ -375,12 +375,12 @@ DewfordTown_Gym_Text_CristianPostBattle:
 DewfordTown_Gym_Text_BrawlyIntro:
 	.string "Ich bin KAMILLO -\n"
 	.string "der Wellenbrecher von FAUSTAUHAVEN!\p"
-	.string "Ich hab in dieser finsteren Höhle meine\n"
-	.string "Stärke geschärft - wie ein Fels in\l"
-    .string "der Brandung.\p"
-	.string "Willst du gegen mich antreten?\n"
-	.string "Dann zeig, aus welchem Holz du\l"
-    .string "geschnitzt bist!$"
+	.string "Selbst die Brandung um die Insel\n"
+	.string "schlägt seit Tagen einen seltsamen,\l"
+	.string "unruhigen Takt.\p"
+	.string "Umso wichtiger ist ein fester Stand\n"
+	.string "in der Dunkelheit. Zeig mir, ob du\l"
+	.string "meiner Welle gewachsen bist!$"
 
 DewfordTown_Gym_Text_BrawlyDefeat:
 	.string "Whoa!\n"
@@ -410,9 +410,10 @@ DewfordTown_Gym_Text_RegisteredBrawly:
 	.string "im PokéNav eingetragen.$"
 
 DewfordTown_Gym_Text_BrawlyPostBattle:
-	.string "Du wirst mal wie eine große Welle\n"
-	.string "sein - mitreißend, beeindruckend,\l"
-	.string "unausweichlich für jeden TRAINER.$"
+	.string "Du hältst selbst dann stand, wenn\n"
+	.string "die See unruhig wird.\p"
+	.string "Mit dieser Stärke wirst du wie eine\n"
+	.string "große Welle durch HOENN ziehen!$"
 
 DewfordTown_Gym_Text_GymStatue:
 	.string "Pokémon ARENA von FAUSTAUHAVEN$"

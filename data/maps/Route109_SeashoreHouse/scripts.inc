@@ -104,11 +104,11 @@ Route109_SeashoreHouse_EventScript_TrainersNotCompleted::
 Route109_SeashoreHouse_Text_SeashoreHouseIntro:
 	.string "Ich bin der Besitzer des STRANDHAUSes.\n"
 	.string "Du kannst MR. MARE zu mir sagen.\p"
-	.string "Heißen Pokémon-Kämpfen zuzusehen,\n"
-	.string "liebe ich über alles!\p"
-	.string "Zeig mir, wie heiß dein Herz lodert!\p"
-	.string "Wenn du alle TRAINER besiegen kannst,\n"
-	.string "werde ich dich belohnen!$"
+	.string "Seit dieses unheimliche Summen vom\n"
+	.string "Meer herüberzieht, sind viele Gäste\l"
+	.string "nervös. Da helfen nur heiße Kämpfe!\p"
+	.string "Besiege alle TRAINER hier drinnen,\n"
+	.string "dann wartet eine Belohnung auf dich!$"
 
 Route109_SeashoreHouse_Text_ShowMeSomeHotMatches:
 	.string "Zeig mir heiße Kämpfe!\p"

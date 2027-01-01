@@ -5180,74 +5180,86 @@ Route110_Movement_BirchExit4:
 	step_end
 
 Route110_Text_WeCantTalkAboutAquaActivities::
-    .string "TEAM AQUA macht hier Business, Kapito?\n"
-    .string "Zisch ab, bevor wir dich als Köder\l"
-    .string "für Tohaido benutzen!$"
+	.string "TEAM AQUA sichert hier die Straße\n"
+	.string "nach Norden. Geh weiter - das geht\l"
+	.string "dich nichts an!$"
 
 Route110_Text_KickUpARuckus::
-    .string "Ich hab richtig Bock, in GRAPHITPORT\n"
-    .string "ein paar Läden zu zerlegen und\l"
-    .string "Stress zu schieben. Wer will was?!$"
+	.string "Wir halten die Augen offen, damit\n"
+	.string "weder DEVON noch TEAM MAGMA unseren\l"
+	.string "Leuten in GRAPHITPORT in die Quere\l"
+	.string "kommen.$"
 
 Route110_Text_MyFirstJobInAqua::
-    .string "Mein erster Job bei TEAM AQUA und ich\n"
-    .string "muss hier Wache schieben…\l"
-    .string "Ich zitter schon vor Wut, Alter!$"
+	.string "Mein erster Einsatz für TEAM AQUA\n"
+	.string "und ich muss hier Wache stehen…\p"
+	.string "Vorhin sind fremde Techniker Richtung\n"
+	.string "Kraftwerk geschlichen. Die gehörten\l"
+	.string "garantiert nicht zu uns…$"
 
 Route110_Text_AquaActionsBringSmiles::
-    .string "Wenn TEAM AQUA fertig ist, werdet\n"
-    .string "ihr alle flennen! Das wird ein Spaß!$"
+	.string "Wenn ADRIAN erst die Quelle des Rufs\n"
+	.string "erreicht, wird ganz HOENN verstehen,\l"
+	.string "warum TEAM AQUA handeln musste!$"
 
 Route110_Text_MayLetsBattle::
-    .string "{COLOR RIVAL_CLR}{RIVAL}: Oh, guck mal an, {PLAYER}{KUN}.\n"
-    .string "Lebst du auch noch?\p"
-    .string "Während du nur dumm rumgestanden\n"
-    .string "bist, hab ich meine POKéMON zu\l"
-    .string "echten Killern trainiert.\p"
-    .string "Lust auf ’ne Abreibung? Dann kann ich\n"
-    .string "endlich mal wieder lachen!{COLOR DARK_GRAY}$"
+	.string "{COLOR RIVAL_CLR}{RIVAL}: {PLAYER}{KUN}! Gut, dass ich\n"
+	.string "dich hier treffe!\p"
+	.string "Ich bin dem Signal von der Küste aus\n"
+	.string "nach Norden gefolgt. Hier auf ROUTE\l"
+	.string "110 stört der Ruf sogar die Leitungen\l"
+	.string "am RADWEG.\p"
+	.string "Vor MALVENFROH will ich sehen, wie\n"
+	.string "stark dein Team geworden ist! Bereit\l"
+	.string "für einen Kampf?{COLOR DARK_GRAY}$"
 
 Route110_Text_MayDefeat::
-    .string "Was zum Teufel?!\n"
-    .string "Hast du etwa gecheatet?$"
+	.string "Uff… Du bist wirklich noch stärker\n"
+	.string "geworden, {PLAYER}{KUN}!$"
 
 Route110_Text_MayTakeThis::
-    .string "{COLOR RIVAL_CLR}{RIVAL}: Boah, hast wohl heimlich\n"
-    .string "gedopt, was?\p"
-    .string "Nimm das Teil hier und nerv mich nicht.\n"
-    .string "Soll ja keiner sagen, ich sei geizig!{COLOR DARK_GRAY}$"
+	.string "{COLOR RIVAL_CLR}{RIVAL}: Stark gekämpft! Kein Wunder,\n"
+	.string "dass TEAM AQUA dich nicht aufhalten\l"
+	.string "konnte.\p"
+	.string "Hier, nimm das mit - ich habe es an\n"
+	.string "der Küste benutzt, um seltsame\l"
+	.string "Metallsignale aufzuspüren.{COLOR DARK_GRAY}$"
 
 Route110_Text_MayExplainItemfinder::
-    .string "{COLOR RIVAL_CLR}{RIVAL}: Das ist ein DETEKTOR.\p"
-    .string "Damit findest du den Müll, den andere\n"
-    .string "verloren haben. Passt ja zu dir.\p"
-    .string "Zieh Leine, {PLAYER}{KUN}.\p"
-    .string "Echt peinlich, dich hier zu sehen.\n"
-    .string "Trainier gefälligst mal ordentlich!{COLOR DARK_GRAY}$"
+	.string "{COLOR RIVAL_CLR}{RIVAL}: Das ist ein DETEKTOR.\p"
+	.string "Er schlägt an, wenn irgendwo in der\n"
+	.string "Nähe etwas verborgen liegt. Gerade\l"
+	.string "jetzt kann der Gold wert sein.\p"
+	.string "Ich schaue mich schon mal Richtung\n"
+	.string "MALVENFROH um. Pass auf dich auf,\l"
+	.string "{PLAYER}{KUN}!{COLOR DARK_GRAY}$"
 
 Route110_Text_BrendanLetsBattle::
-    .string "{COLOR RIVAL_CLR}{RIVAL}: Ey, {PLAYER}.\n"
-    .string "Treibst dich wieder im Dreck rum?\l"
-    .string "Was geht?\p"
-    .string "Deine POKéMON sehen aus wie Abfall.\n"
-    .string "Ich zeig dir mal, wie echte Kämpfe\l"
-    .string "funktionieren!{COLOR DARK_GRAY}$"
+	.string "{COLOR RIVAL_CLR}{RIVAL}: Hey, {PLAYER}! Da bist du ja.\p"
+	.string "Ich habe an der Küste weiter gemessen.\n"
+	.string "Der Ruf zieht jetzt landeinwärts -\l"
+	.string "sogar die Masten am RADWEG brummen\l"
+	.string "manchmal mit.\p"
+	.string "Vor MALVENFROH sollten wir unsere\n"
+	.string "Teams testen. Bereit für einen Kampf?{COLOR DARK_GRAY}$"
 
 Route110_Text_BrendanDefeat::
-    .string "Tzz…\n"
-    .string "War wohl nur Glück.$"
+	.string "Stark… Du hast wirklich nicht\n"
+	.string "nachgelassen!$"
 
 Route110_Text_BrendanTakeThis::
-    .string "{COLOR RIVAL_CLR}{RIVAL}: {PLAYER}, du hast trainiert,\n"
-    .string "während ich geschlafen hab, oder?\p"
-    .string "Egal, hier, nimm den Schrott!\n"
-    .string "Ich brauch das Ding eh nicht.{COLOR DARK_GRAY}$"
+	.string "{COLOR RIVAL_CLR}{RIVAL}: Respekt, {PLAYER}. Wenn die\n"
+	.string "Lage noch ernster wird, bist du auf\l"
+	.string "jeden Fall vorbereitet.\p"
+	.string "Hier, das solltest du mitnehmen!{COLOR DARK_GRAY}$"
 
 Route110_Text_BrendanExplainItemfinder::
-    .string "{COLOR RIVAL_CLR}{RIVAL}: Das ist ein DETEKTOR.\p"
-    .string "Damit kannst du im Dreck wühlen.\p"
-    .string "Ich geh jetzt weiter und such mir\n"
-    .string "was, das nicht so lahm ist wie du.{COLOR DARK_GRAY}$"
+	.string "{COLOR RIVAL_CLR}{RIVAL}: Das ist ein DETEKTOR.\p"
+	.string "Damit spürst du versteckte Gegenstände\n"
+	.string "auf - nützlich, wenn wir nach Spuren\l"
+	.string "suchen.\p"
+	.string "Ich ziehe voraus nach MALVENFROH.\n"
+	.string "Man sieht sich dort, {PLAYER}!{COLOR DARK_GRAY}$"
 
 Route110_Text_RideBikeAtFullSpeed::
     .string "Nichts geht über Vollgas auf dem\n"
@@ -5269,13 +5281,14 @@ Route110_Text_YouGotBikeFromRydel::
     .string "Geld verbrannt hast!$"
 
 Route110_Text_TwoRoads::
-    .string "Zwei Wege. Oben für die Coolen auf\n"
-    .string "Rädern, unten für das Fußvolk.\l"
-    .string "Bleib ruhig unten, wo du hingehörst!$"
+	.string "Oben der RADWEG, unten der Pfad durch\n"
+	.string "das hohe Gras.\p"
+	.string "Seit ein paar Tagen flackern oben auf\n"
+	.string "der Brücke abends oft die Lichter.$"
 
 Route110_Text_WalkOnTheLowRoad::
-    .string "Kein Fahrrad? Tja, dann musst du\n"
-    .string "wohl zu Fuß durch den Matsch kriechen.$"
+	.string "Ohne Fahrrad bleibt nur der untere\n"
+	.string "Weg durch das Gras. Sei aufmerksam!$"
 
 Route110_Text_BikeTechniques::
     .string "Wenn du keine Tricks kannst, bist du\n"
@@ -5337,45 +5350,46 @@ Route110_Text_AcroBikesDoNotQualify::
     .string "zählen hier nicht!$"
 
 Route110_Text_SlateportCitySign::
-    .string "ROUTE 110\n"
-    .string "{DOWN_ARROW} GRAPHITPORT CITY (Hier gibt's Stress)$"
+	.string "ROUTE 110\n"
+	.string "{DOWN_ARROW} GRAPHITPORT CITY$"
 
 Route110_Text_CyclingRoadSign::
-    .string "ASPHALT-HÖLLE$"
+	.string "KÜSTEN-RADWEG\n"
+	.string "“Nur für geübte Radfahrer!”$"
 
 Route110_Text_AquaWasHere::
-    .string "“TEAM AQUA hat hier hingepisst!”\p"
-    .string "Irgendein Lappen hat das Schild\n"
-    .string "beschmiert. Ein anderer Depp war’s:\p"
-    .string "“TEAM MAGMA lutscht Eier!”\n"
-    .string "steht da jetzt drüber.$"
+	.string "Auf dem Schild wurde ein Zeichen von\n"
+	.string "TEAM AQUA mit roter Farbe übermalt.\p"
+	.string "Darüber steht hastig: “TEAM MAGMA\n"
+	.string "war schneller.”\p"
+	.string "Und tief in die Ecke des Pfostens hat\n"
+	.string "jemand ein scharfes rotes R geritzt…$"
 
 Route110_Text_Route103Sign::
-    .string "ROUTE 110\n"
-    .string "{LEFT_ARROW} ROUTE 103 (Abkürzung für Faule)$"
+	.string "ROUTE 110\n"
+	.string "{LEFT_ARROW} ROUTE 103$"
 
 Route110_Text_SeasideParkingSign::
-    .string "PROLL-PARKPLATZ$"
+	.string "KÜSTEN-PARKPLATZ$"
 
 Route110_Text_MauvilleCitySign::
-    .string "ROUTE 110\n"
-    .string "{UP_ARROW} MALVENFROH CITY (Zocker-Paradies)$"
+	.string "ROUTE 110\n"
+	.string "{UP_ARROW} MALVENFROH CITY$"
 
 Route110_Text_TrainerTipsPrlzSleep::
-    .string "TIPPS für NOOBS\p"
-    .string "Mach den Gegner bewegungsunfähig,\n"
-    .string "dann kann er sich nicht wehren.\l"
-    .string "Feige, aber extrem effektiv!$"
+	.string "TIPPS für TRAINER\p"
+	.string "Statusprobleme wie PARALYSE oder\n"
+	.string "SCHLAF können selbst überlegene\l"
+	.string "Gegner ausbremsen.$"
 
 Route110_Text_TrainerTipsRegisterItems::
-    .string "TIPPS für NOOBS\p"
-    .string "Ordne deinen Beutel mit SELECT,\n"
-    .string "damit du dein Zeug schneller findest!$"
+	.string "TIPPS für TRAINER\p"
+	.string "Wichtige Basis-Items lassen sich auf\n"
+	.string "SELECT legen, um sie sofort zu nutzen.$"
 
 Route110_Text_TrickHouseSign::
-    .string "“Drei Schritte {RIGHT_ARROW} und zwei Schritte {UP_ARROW}\n"
-    .string "und du landest in diesem Psycho-Haus\l"
-    .string "vom RÄTSEL-FREAK.”$"
+	.string "“Drei Schritte {RIGHT_ARROW}, zwei Schritte {UP_ARROW}\n"
+	.string "führen zum RÄTSELHAUS!”$"
 
 Route110_Text_BestRecord::
     .string "DER KRASSESTE TYP…\p"
@@ -5388,32 +5402,32 @@ Route110_Text_ThereIsNoRecord::
     .string "für eine echte Herausforderung…$"
 
 Route110_Text_ImagineSeeingYouHere::
-    .string "PROF. BIRK: Oh, {PLAYER}{KUN}!\n"
-    .string "Musst du hier wieder rumlungern?\p"
-    .string "Wo steckt eigentlich {RIVAL}? Schon\n"
-    .string "wieder abgehängt worden?$"
+	.string "PROF. BIRK: {PLAYER}{KUN}! Was für ein\n"
+	.string "Zufall, dich hier zu treffen!\p"
+	.string "Ich nehme hier Messwerte, weil der Ruf\n"
+	.string "inzwischen bis ins Landesinnere zieht.\l"
+	.string "Hast du {RIVAL} unterwegs gesehen?$"
 
 Route110_Text_HeardYouInstallMatchCall::
-    .string "Ach, verstehe.\n"
-    .string "Ihr könnt euch wohl nicht riechen.\p"
-    .string "Dein POKéNAV hat jetzt den TRAINER/RUF.\n"
-    .string "Damit kann ich dich nerven, egal\l"
-    .string "wo du bist.\p"
-    .string "Ich trag mich mal ein, damit ich dein\n"
-    .string "Gequengel immer hören kann.\p"
-    .string "… … … … …\n"
-    .string "Fertig!$"
+	.string "Ah, {RIVAL} ist also schon weiter\n"
+	.string "Richtung MALVENFROH.\p"
+	.string "Gut, dass dein POKéNAV jetzt den\n"
+	.string "TRAINER/RUF hat! So kann ich dich\l"
+	.string "sofort erreichen, sobald MR. TRUMM\l"
+	.string "und ich unsere Daten verglichen haben.\p"
+	.string "Lass uns kurz verbinden…\n"
+	.string "… … … … … Fertig!$"
 
 Route110_Text_RegisteredBirchInPokenav::
-    .string "Der alte Sack BIRK hat sich in dein\n"
-    .string "POKéNAV gehackt.$"
+	.string "PROF. BIRK wurde im POKéNAV-\n"
+	.string "Verzeichnis eingetragen.$"
 
 Route110_Text_KeepAnEyeOutForRival::
-    .string "PROF. BIRK: {PLAYER}{KUN}…\p"
-    .string "Pass mal auf {RIVAL} auf, nicht dass\n"
-    .string "noch was Schlimmes passiert…\p"
-    .string "Ich hab jetzt Besseres zu tun.\n"
-    .string "Man riecht sich, {PLAYER}{KUN}.$"
+	.string "PROF. BIRK: In MALVENFROH kreuzen sich\n"
+	.string "viele Wege - dort erfährst du sicher,\l"
+	.string "was im Norden vor sich geht.\p"
+	.string "Pass auf dich und {RIVAL} auf,\n"
+	.string "{PLAYER}{KUN}!$"
 
 Route110_EventScript_Flemmli::
 	specialvar VAR_RESULT, IsWildRandomizerEnabled
