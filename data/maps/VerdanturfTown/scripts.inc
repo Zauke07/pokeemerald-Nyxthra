@@ -62,69 +62,61 @@ VerdanturfTown_EventScript_RusturfTunnelSign::
 	end
 
 VerdanturfTown_Text_ManTryingToDigTunnel::
-	.string "Mein Alter hat mir den Mist erzählt.\p"
-	.string "Er meint, im Tunnel hocken nur feige\n"
-	.string "Mist-POKéMON rum.\p"
-	.string "Die heulen sofort rum, wenn’s mal laut\n"
-	.string "wird. Voll die Pussys!\p"
-	.string "Deswegen haben die den Bau gestoppt.\n"
-	.string "Lächerlich, oder?\p"
-	.string "Aber da ist so ein Irrer, der meint,\n"
-	.string "er müsste den Tunnel alleine graben.$"
+	.string "Mein Vater hat erzählt, dass die\n"
+	.string "FLURMEL im Tunnel jedes Geräusch\l"
+	.string "verstärkt spüren.\p"
+	.string "Und seit dieser tiefe Ruf durch die\n"
+	.string "Berge zieht, sind sie noch unruhiger.\l"
+	.string "Darum ruhen die Maschinen im Tunnel.\p"
+	.string "Nur ein junger Mann gräbt drinnen\n"
+	.string "vorsichtig von Hand weiter.$"
 
 VerdanturfTown_Text_ManDugTunnelForLove::
-	.string "Da war so ein Simp, der hat den Tunnel\n"
-	.string "alleine für seine Alte gegraben.\p"
-	.string "Stell dir das mal vor. Wie dumm kann\n"
-	.string "man eigentlich sein?\l"
-	.string "Aber hey, wenigstens hat er Muckis.$"
+	.string "Der Durchbruch im METAFLURTUNNEL ist\n"
+	.string "geschafft - ganz ohne laute Maschinen,\l"
+	.string "damit die FLURMEL Ruhe haben!$"
 
 VerdanturfTown_Text_AirCleanHere::
-	.string "Der Wind steht hier so, dass wir den\n"
-	.string "ganzen Vulkan-Dreck nicht abkriegen.\p"
-	.string "Die Luft ist hier so ekelhaft sauber,\n"
-	.string "dass das ganze Dorf voll mit kranken\l"
-	.string "Schwächlingen und Heulsusen ist.$"
+	.string "Der Wind trägt die Vulkanasche vom\n"
+	.string "SCHLOTBERG an WIESENFLUR vorbei.\p"
+	.string "Darum kommen viele Menschen zum\n"
+	.string "Durchatmen hierher - gerade jetzt,\l"
+	.string "wo ganz HOENN so unruhig wirkt.$"
 
 VerdanturfTown_Text_MakeBattleTentDebut::
-	.string "Meine POKéMON und ich haben gerade\n"
-	.string "alles weggemoscht.\p"
-	.string "Jetzt geh ich ins KAMPFCAMP und zeig\n"
-	.string "den Versagern dort, wo der Hammer hängt.$"
+	.string "Meine POKéMON sind in Topform!\n"
+	.string "Im KAMPFCAMP hier prüfe ich, ob wir\l"
+	.string "für die Routen im Norden bereit sind.$"
 
 VerdanturfTown_Text_GuyTryingToBustThroughCave::
-	.string "Siehst du das Loch neben dem Laden?\p"
-	.string "Da drin ist ein Psycho, der Felsen mit\n"
-	.string "bloßen Händen zerlegen will, um auf die\l"
-	.string "andere Seite zu kommen.\p"
-	.string "Wär das geil, wenn der mal fertig wird…\n"
-	.string "Dann müsste ich nicht ewig laufen, um\l"
-	.string "in METAROST CITY Leute abzuziehen.$"
+	.string "Siehst du den Tunneleingang neben dem\n"
+	.string "Markt? Dort drinnen versucht jemand,\l"
+	.string "den Fels ohne Maschinen zu öffnen.\p"
+	.string "Wenn der Weg nach METAROST wieder\n"
+	.string "frei ist, spart das allen viel Zeit.$"
 
 VerdanturfTown_Text_EasyToGetToRustboroNow::
-	.string "Der Tunnel neben dem Supermarkt ist\n"
-	.string "endlich offen. Gott sei Dank!\p"
-	.string "Jetzt kommt man ruckzuck nach\n"
-	.string "METAROST CITY, um bei DEVON die\l"
-	.string "Regale leerzuräumen.$"
+	.string "Der METAFLURTUNNEL ist endlich offen!\p"
+	.string "Jetzt kommt man direkt nach METAROST\n"
+	.string "CITY, ohne den ganzen Umweg übers\l"
+	.string "Meer nehmen zu müssen.$"
 
 VerdanturfTown_Text_TownSign::
-	.string "WIESENFLUR\p"
-	.string "“Ein snobistisches Kaff voller sauberer\n"
-	.string "Luft und kranker Lappen.”$"
+	.string "WIESENFLUR\n"
+	.string "“Das friedliche Dorf im frischen Wind”$"
 
 VerdanturfTown_Text_WandasHouse::
-	.string "HEIKES BRUCHBUDE$"
+	.string "HEIKES HAUS$"
 
 VerdanturfTown_Text_BattleTentSign::
 	.string "KAMPFCAMP WIESENFLUR\n"
-	.string "“Wo du lernst, wie man richtig aufgibt!”$"
+	.string "“Vertraue dem Herzen deiner POKéMON!”$"
 
 VerdanturfTown_Text_RusturfTunnelSign::
 	.string "METAFLURTUNNEL\n"
-	.string "“Verbindung für Leute, die zu faul zum\p"
-	.string "Laufen sind.\n"
-	.string "Baustopp wegen Heul-Attacken.”$"
+	.string "“Verbindung nach METAROST CITY -\l"
+	.string "Bauarbeiten zum Schutz der FLURMEL\l"
+	.string "ausgesetzt.”$"
 
 @ Nyxthra: Schild vor der Gewächshaus-Arena (Arena 12)
 VerdanturfTown_EventScript_GymSign::

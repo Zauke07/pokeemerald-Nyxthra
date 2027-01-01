@@ -83,36 +83,27 @@ VerdanturfTown_WandasHouse_EventScript_WallysAuntEverGrande::
 	end
 
 VerdanturfTown_WandasHouse_Text_StrongerSpeech::
-	.string "HEIKO: Tja, du hast zwar gewonnen,\n"
-	.string "{PLAYER}, aber bild dir bloß nichts ein!\p"
-	.string "Ich hab jetzt einen Masterplan.\n"
-	.string "Mein TRASLA und ich werden die ARENen\p"
-	.string "komplett rasieren. Ich werd der Boss,\n"
-	.string "während du noch im Matsch spielst.\p"
-	.string "Zitter schon mal, {PLAYER}.\n"
-	.string "Bald zieh ich dir die Ohren lang!\p"
-	.string "Und dann zeig ich dir mal, wie man\n"
-	.string "richtig kämpft, du Amateur!$"
+	.string "ONKEL: Ah, {PLAYER}{KUN}!\n"
+	.string "HEIKO hat viel von eurem Kampf in\l"
+	.string "MALVENFROH erzählt.\p"
+	.string "Seitdem trainiert er ruhiger und\n"
+	.string "überlegter - die Niederlage hat ihm\l"
+	.string "wirklich gutgetan.$"
 
 VerdanturfTown_WandasHouse_Text_StrongerSpeechShort::
-	.string "HEIKO: Putz schon mal deine Orden,\n"
-	.string "{PLAYER}. Bald gehör'n sie mir!\p"
-	.string "Dann polier ich dir die Fresse,\n"
-	.string "dass du Sterne siehst!$"
+	.string "ONKEL: HEIKO wirkt viel gefasster,\n"
+	.string "seit ihr in MALVENFROH gekämpft habt.$"
 
 VerdanturfTown_WandasHouse_Text_WallysNextDoor::
-	.string "ONKEL: Oh! {PLAYER}{KUN}!\n"
-	.string "Der nervige Bengel hockt nebenan.\p"
-	.string "Aber pass mal auf:\p"
-	.string "Die Luft hier ist so gut, dass HEIKO\n"
-	.string "endlich aufgehört hat, rumzuheulen.\p"
-	.string "Oder er hat gemerkt, dass er mit seiner\n"
-	.string "Mitleids-Tour hier nicht weit kommt.\l"
-	.string "Sein POKéMON tut mir echt leid…$"
+	.string "ONKEL: HEIKO ist im Nebenzimmer bei\n"
+	.string "seinen POKéMON.$"
 
 VerdanturfTown_WandasHouse_Text_WallySlippedOff::
-	.string "HEIKO hat sich endlich verpisst…\n"
-	.string "Soll er doch woanders nerven…$"
+	.string "ONKEL: Stell dir vor… HEIKO ist ganz\n"
+	.string "allein aufgebrochen, um stärker zu\l"
+	.string "werden!\p"
+	.string "Ein bisschen Sorge macht man sich ja\n"
+	.string "schon - aber er weiß, was er tut.$"
 
 VerdanturfTown_WandasHouse_Text_WallyGoneThatFar::
 	.string "ONKEL: Ernsthaft?\n"
@@ -121,47 +112,44 @@ VerdanturfTown_WandasHouse_Text_WallyGoneThatFar::
 	.string "muss den Kerl bis zur Rente füttern…$"
 
 VerdanturfTown_WandasHouse_Text_MeetWanda::
-	.string "HEIKE: Wer zur Hölle bist du?\n"
-	.string "Ach, warte mal…\p"
-	.string "Du bist {PLAYER}. HEIKO hat ständig\n"
-	.string "von dir gelabert, echt nervig.\p"
-	.string "Ich bin seine Cousine.\n"
-	.string "Guck nicht so blöd!\p"
-	.string "Seit er hier ist, hat er zumindest\n"
-	.string "aufgehört, das Bad vollzukotzen.$"
+	.string "HEIKE: Du musst {PLAYER} sein!\n"
+	.string "HEIKO hat mir von dir erzählt.\p"
+	.string "Ich bin seine Cousine. Seit er hier\n"
+	.string "in WIESENFLUR ist, geht es ihm viel\l"
+	.string "besser.\p"
+	.string "Nur seit diesem seltsamen Summen in\n"
+	.string "den Bergen wirkt er so entschlossen,\l"
+	.string "als wolle er ganz HOENN schützen.$"
 
 VerdanturfTown_WandasHouse_Text_DontWorryAboutWally::
-	.string "HEIKE: Mach dir keinen Kopf um HEIKO.\n"
-	.string "Unkraut vergeht nicht.\p"
-	.string "Der Kleine ist zäher als er aussieht.\n"
-	.string "Und wenn nicht - sein POKéMON regelt.$"
+	.string "HEIKE: Mach dir keine Sorgen um HEIKO.\n"
+	.string "Er ist zäher, als viele denken - und\l"
+	.string "sein TRASLA lässt ihn nicht im Stich.$"
 
 VerdanturfTown_WandasHouse_Text_CanSeeGirlfriendEveryDay::
-	.string "Dank dir kann ich meine Olle jetzt\n"
-	.string "jeden Tag sehen. Ob ich happy bin?\l"
-	.string "Klar, jetzt kann ich sie endlich\l"
-	.string "kontrollieren!$"
+	.string "Dank dir kann ich HEIKE jetzt jeden\n"
+	.string "Tag besuchen, ohne den weiten Weg\l"
+	.string "übers Meer. Vielen Dank nochmal!$"
 
 VerdanturfTown_WandasHouse_Text_DaughtersBoyfriendDriven::
-	.string "Der Typ meiner Tochter ist ein echter\n"
-	.string "Psycho.\p"
-	.string "Er gräbt wie ein Besessener diesen\n"
-	.string "Tunnel, nur um sie zu stalken.\p"
-	.string "Meine Tochter kriegt langsam Panik und\n"
-	.string "schaut jeden Tag, ob er schon durch ist.$"
+	.string "Der Freund meiner Tochter arbeitet\n"
+	.string "jeden Tag still im METAFLURTUNNEL,\l"
+	.string "damit die beiden sich sehen können.\p"
+	.string "Und weil er keine lauten Maschinen\n"
+	.string "nutzt, bleiben auch die FLURMEL ruhig.$"
 
 VerdanturfTown_WandasHouse_Text_DaughtersBoyfriendWasDigging::
-	.string "Unfassbar! Der Freak hat den Tunnel\n"
-	.string "tatsächlich mit den Händen gegraben!\p"
-	.string "Vollkommen geisteskrank!$"
+	.string "Unglaublich - mit deiner Hilfe ist\n"
+	.string "der Tunnel endlich durchbrochen!\l"
+	.string "Die beiden sind überglücklich.$"
 
 VerdanturfTown_WandasHouse_Text_IfAnythingHappenedToWally::
-	.string "Wenn HEIKO abkratzt, krieg ich Stress\n"
-	.string "mit seinen Eltern in BLÜTENBURG.\l"
-	.string "Darauf hab ich echt keinen Bock…$"
+	.string "Hoffentlich passiert HEIKO unterwegs\n"
+	.string "nichts… Seine Eltern in BLÜTENBURG\l"
+	.string "machen sich sicher schon Gedanken.$"
 
 VerdanturfTown_WandasHouse_Text_WallyWasInEverGrande::
-	.string "HEIKO ist in PRACHTPOLIS CITY?\p"
-	.string "Sein Vater in BLÜTENBURG kriegt bestimmt\n"
-	.string "’nen Herzinfarkt, wenn er das hört.$"
+	.string "HEIKO hat es bis PRACHTPOLIS CITY\n"
+	.string "geschafft? Seine Eltern in BLÜTENBURG\l"
+	.string "werden vor Stolz platzen!$"
 

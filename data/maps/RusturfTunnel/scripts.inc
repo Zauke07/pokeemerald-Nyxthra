@@ -471,42 +471,44 @@ RusturfTunnel_Text_ThankYouLetsGoHomePeeko:
 
 RusturfTunnel_Text_WhyCantTheyKeepDigging:
 	.string "… …\p"
-	.string "Warum graben die nicht weiter?\n"
-	.string "Was ist das Problem? Zu faul?\p"
-	.string "Meine Queen wartet in WIESENFLUR…\n"
-	.string "Hinter diesem hässlichen Felsen.\p"
-	.string "Wäre der Tunnel fertig, wär ich täglich\n"
-	.string "drüben. Stattdessen steh ich hier rum.$"
+	.string "Die Maschinen mussten stoppen, weil\n"
+	.string "der Lärm die FLURMEL verstört - und\l"
+	.string "seit dieses tiefe Brummen durch den\l"
+	.string "Fels hallt, sind sie noch sensibler.\p"
+	.string "Dabei wartet HEIKE direkt hinter\n"
+	.string "diesem Felsen in WIESENFLUR auf mich…$"
 
 RusturfTunnel_Text_ToGetToVerdanturf:
-	.string "Wenn du von METAROST nach WIESENFLUR\n"
-	.string "willst, viel Spaß: erst FAUSTAU, dann\n"
-	.string "GRAPHITPORT, MALVENFROH…\n"
-	.string "ein kompletter Roadtrip.$"
+	.string "Ohne den Tunnel muss man von METAROST\n"
+	.string "erst über FAUSTAUHAVEN, GRAPHITPORT\l"
+	.string "und MALVENFROH bis nach WIESENFLUR.$"
 
 RusturfTunnel_Text_YouShatteredBoulderTakeHM:
-	.string "Heilige Scheiße, du hast den Brocken\n"
-	.string "zerlegt?!\p"
-	.string "Ich bin baff. Hier, nimm die VM.\n"
-	.string "Verdient ist verdient!$"
+	.string "Du hast den Felsen mit ZERTRÜMMERER\n"
+	.string "auf einen Schlag geöffnet?!\p"
+	.string "Vielen Dank! Damit sind die FLURMEL\n"
+	.string "sicher und der Weg ist frei!\p"
+	.string "Bitte nimm diese VM als Dankeschön!$"
 
 RusturfTunnel_Text_ExplainStrength:
-	.string "Das hier ist STÄRKE.\p"
-	.string "Bring’s nem Pokémon mit Muckis bei,\n"
-	.string "dann kann’s tonnenschwere Steine\n"
-	.string "durch die Gegend werfen.$"
+	.string "Das ist VM04 - STÄRKE.\p"
+	.string "Damit können deine POKéMON schwere\n"
+	.string "Felsen verschieben, die dir auf den\l"
+	.string "Routen im Norden den Weg versperren.$"
 
 RusturfTunnel_Text_WandaReunion:
-	.string "HEIKE!\n"
-	.string "Endlich wieder vereint, Baby!\p"
-	.string "HEIKE: Ich… Ich kann’s kaum glauben…\p"
-	.string "Lass uns nach Hause gehen und Vögeln!$"
+	.string "HEIKE! Endlich sind wir wieder\n"
+	.string "zusammen!\p"
+	.string "HEIKE: Ich kann es kaum glauben!\n"
+	.string "Danke, {PLAYER}! Komm, wir gehen\l"
+	.string "nach Hause nach WIESENFLUR!$"
 
 RusturfTunnel_Text_BoyfriendOnOtherSideOfRock:
-	.string "Mein Boyfriend ist direkt dahinter…\n"
-	.string "Er… Er macht das für alle, nicht nur für mich.\p"
-	.string "Er schuftet sich die Finger blutig,\n"
-	.string "und ich steh hier. Legendär.$"
+	.string "Mein Freund gräbt ganz allein auf der\n"
+	.string "anderen Seite des Felsens, damit die\l"
+	.string "FLURMEL keinen Lärm ertragen müssen.\p"
+	.string "Wenn nur jemand diesen letzten Brocken\n"
+	.string "zertrümmern könnte…$"
 
 RusturfTunnel_Text_MikeIntro:
 	.string "Was ist ein wilder Typ auf nem Berg?\n"

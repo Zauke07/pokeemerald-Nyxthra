@@ -314,12 +314,16 @@ Route117_Text_DayCarePokemonHadNewMove:
 	.string "bracht habe. Ich war total überrascht.$"
 
 Route117_Text_ArentTheseFlowersPretty:
-	.string "Was meinst du?\n"
-	.string "Sind diese Blumen nicht wunderhübsch?\p"
-	.string "Ich habe sie alle selber gepflanzt.$"
+	.string "Die Blumen hier blühen so ruhig,\n"
+	.string "als wäre draußen nichts los…\p"
+	.string "Nur abends, wenn es still wird,\n"
+	.string "spürt man manchmal ein schwaches\l"
+	.string "Vibrieren im Boden.$"
 
 Route117_Text_AirIsTastyHere:
-	.string "Die Luft hier ist wunderbar frisch.$"
+	.string "Die Luft hier ist wunderbar klar -\n"
+	.string "aber gestern schlichen fremde Männer\l"
+	.string "an der PENSION vorbei. Seltsam…$"
 
 Route117_Text_RouteSignVerdanturf:
 	.string "ROUTE 117\n"
