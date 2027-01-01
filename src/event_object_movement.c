@@ -3171,21 +3171,6 @@ void UpdateLightSprite(struct Sprite *sprite)
     } else {
         sprite->invisible = FALSE;
     }
-    if (sprite->sLightType == LIGHT_TYPE_BALL)
-    {
-        // Steht der Spieler direkt hinter (nördlich) der Laterne, ragen seine Füße
-        // in den Lichtschein. Dann liegt der Schein vor dem Spieler, damit die Füße
-        // hinter dem Licht verschwinden. Auf, neben oder vor der Laterne bleibt der
-        // Schein hinter dem Spieler (subpriority 0xFF), sonst würde er die Figur
-        // überdecken: Der GBA überblendet kein Sprite mit einem anderen Sprite.
-        // Priorität bleibt 2, der Laternenkopf auf BG1 liegt also weiter vor dem Schein.
-        const struct ObjectEvent *player = &gObjectEvents[gPlayerAvatar.objectEventId];
-        if (player->currentCoords.x == sprite->sLightXPos
-         && player->currentCoords.y == sprite->sLightYPos - 1)
-            sprite->subpriority = 0;
-        else
-            sprite->subpriority = 0xFF;
-    }
     // Note: Don't set window registers during hardware fade!
     Weather_SetBlendCoeffs(7, BASE_SHADOW_INTENSITY);
 }
