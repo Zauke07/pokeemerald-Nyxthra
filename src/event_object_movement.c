@@ -3136,6 +3136,23 @@ void UpdateLightSprite(struct Sprite *sprite)
         return;
     }
 
+    if (sprite->sLightType == LIGHT_TYPE_BALL)
+    {
+        // Nur die Laterne, hinter der der Spieler direkt steht, verschiebt ihren
+        // Lichtschein nach unten. Beim Betreten und Verlassen der Kachel folgt der
+        // Lichtschein gleichmäßig der tatsächlichen Position des Spielers.
+        const struct Sprite *player = &gSprites[gPlayerAvatar.spriteId];
+        s32 dx = abs(player->x - sprite->x);
+        s32 dy = abs((player->y - player->centerToCornerVecY)
+                   - (sprite->y - sprite->centerToCornerVecY) + 22);
+        s32 dist = dx + dy;
+        sprite->subpriority = 0xFF;
+        if (dist >= 16)
+            sprite->y2 = 0;
+        else
+            sprite->y2 = (5 * (16 - dist) + 8) / 16;
+    }
+
     if (gTimeOfDay != TIME_NIGHT)
     {
         sprite->invisible = TRUE;
@@ -3222,9 +3239,7 @@ static void SpawnLightSprite(s16 x, s16 y, s16 camX, s16 camY, u32 lightType)
         sprite->oam.objMode = ST_OAM_OBJ_BLEND;
         sprite->oam.affineMode = ST_OAM_AFFINE_NORMAL;
         sprite->x += 8;
-        // Der Lichtschein der Straßenlaternen beginnt jetzt erst auf der Kachel
-        // des Laternenkopfs, damit er die Kachel darüber (Füße des Spielers) nicht erreicht.
-        sprite->y += 27 + sprite->centerToCornerVecY;
+        sprite->y += 22 + sprite->centerToCornerVecY;
         break;
     case LIGHT_TYPE_PKMN_CENTER_SIGN:
     case LIGHT_TYPE_POKE_MART_SIGN:
