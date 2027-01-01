@@ -1414,10 +1414,8 @@ SootopolisCity_Text_WhatIsThatGreenPokemon:
 	.string "Drecks-Pokémon?!$"
 
 SootopolisCity_Text_WhereDidLegendariesGo:
-	.string "Groudon und Kyogre…\n"
-	.string "Wo haben die sich verkrochen?\p"
-	.string "Gehen die jetzt woanders hin,\n"
-	.string "um die Map zu griefen?$"
+	.string "Sie sind verschwunden… Der Himmel\n"
+	.string "klart endlich wieder auf!$"
 
 SootopolisCity_Text_TwoPokemonArentAngry:
 	.string "Ich glaub, die beiden Viecher\n"
@@ -1461,20 +1459,15 @@ SootopolisCity_Text_GreenOneSettlesThings:
 	.string "Kompletter Plottwist, Digga!$"
 
 SootopolisCity_Text_SeeingLegendWithOwnEyes:
-	.string "Irgendein Lore-Scheiß sagt,\n"
-	.string "dass Land und Meer durch so\l"
-	.string "einen Bosskampf entstanden sind.\p"
-	.string "Und ich guck mir das live an!\p"
-	.string "Krank, ich dachte, sowas\n"
-	.string "gibt's nur auf Twitch!$"
+	.string "Mitten im Krater von XENEROVILLE\n"
+	.string "prallen zwei Urzeit-Giganten auf-\l"
+	.string "einander - als hätte etwas sie aus\l"
+	.string "dem Schlaf gerissen!$"
 
 SootopolisCity_Text_SawLegendWithOwnEyes:
-	.string "Irgendein Lore-Scheiß sagt,\n"
-	.string "dass Land und Meer durch so\l"
-	.string "einen Bosskampf entstanden sind.\p"
-	.string "Und ich hab's live gesehen!\p"
-	.string "Krank, ich dachte, sowas\n"
-	.string "gibt's nur auf Twitch!$"
+	.string "Ich habe gesehen, wie der smaragdgrüne\n"
+	.string "Drache aus den Wolken herabstieß…\l"
+	.string "Diesen Anblick vergesse ich nie.$"
 
 SootopolisCity_Text_BigPokemonFighting:
 	.string "Da prügeln sich zwei fette\n"
@@ -1505,20 +1498,13 @@ SootopolisCity_Text_CityRegainedCalm:
 	.string "Die Stadt chillt jetzt wieder…$"
 
 SootopolisCity_Text_CaveOfOriginPleaseLeave:
-	.string "Was willst du, du Opfer?\p"
-	.string "Das hier ist die Urzeithöhle.\p"
-	.string "Hier spawnen tote Pokémon\n"
-	.string "vom Pyroberg neu, sagt man.\p"
-	.string "Also verpiss dich.$"
+	.string "Die URZEITHÖHLE ist gesperrt. Geh\n"
+	.string "bitte zurück in Sicherheit!$"
 
 SootopolisCity_Text_LeadSuperiorTrainerToCave:
-	.string "Ein Tryharder mit krassen\n"
-	.string "Skills und null Reallife…\p"
-	.string "Jemand, der das Meta checkt\n"
-	.string "und jedes Pokémon kennt…\p"
-	.string "Wenn so ein Freak auftaucht,\n"
-	.string "soll ich ihn zu Wassili\l"
-	.string "in die Höhle lassen.$"
+	.string "Ein Trainer von außergewöhnlicher\n"
+	.string "Stärke… WASSILI wartet bereits tief\l"
+	.string "in der URZEITHÖHLE auf dich.$"
 
 SootopolisCity_Text_AwakenedPokemonClash:
 	.string "Krank…\p"
@@ -1527,9 +1513,9 @@ SootopolisCity_Text_AwakenedPokemonClash:
 	.string "dritten gecarried…$"
 
 SootopolisCity_Text_CaveOfOriginSleepsToo:
-	.string "Die Urzeithöhle…\p"
-	.string "Wo der Beef vorbei ist, kann\n"
-	.string "die Höhle auch wieder pennen…$"
+	.string "Endlich herrscht wieder Ruhe über\n"
+	.string "XENEROVILLE - und auch die URZEITHÖHLE\l"
+	.string "schläft wieder.$"
 
 SootopolisCity_Text_SootopolisSkyBeautiful:
 	.string "Xeneroville sitzt in einem\n"
@@ -1558,13 +1544,11 @@ SootopolisCity_Text_NightSkyFavoriteScenery:
 	.string "Echt mein Lieblings-Spot.$"
 
 SootopolisCity_Text_WeatherWentWild:
-	.string "Heute Morgen war noch geiles\n"
-	.string "Wetter, aber dann…\p"
-	.string "Plötzlich ballert es Regen\n"
-	.string "und Gewitter ohne Ende.\p"
-	.string "Das Wetter ist komplett\n"
-	.string "am Durchdrehen!\p"
-	.string "Waren das diese kack Viecher?$"
+	.string "TROY: {PLAYER}{KUN}! Gut, dass du es\n"
+	.string "nach XENEROVILLE geschafft hast.\p"
+	.string "Schau in den Krater - GROUDON und\n"
+	.string "KYOGRE zerreißen das gesamte Klima!\l"
+	.string "Komm mit mir zur URZEITHÖHLE!$"
 
 SootopolisCity_Text_YouBroughtFlyingMon:
 	.string "Oh?\p"
@@ -1573,12 +1557,9 @@ SootopolisCity_Text_YouBroughtFlyingMon:
 	.string "Kranker Carrys-Move von dir!$"
 
 SootopolisCity_Text_GroudonPleaseStop:
-	.string "Marc: G… Groudon…\n"
-	.string "Hör auf mit dem Scheiß!\p"
-	.string "Ich hab kapiert, dass du OP\n"
-	.string "bist, du Missgeburt!\p"
-	.string "Wenn du weiter reintrollst,\n"
-	.string "löschst du ganz Hoenn aus!$"
+	.string "MARC: GROUDON… Hör auf!\p"
+	.string "Ich wollte den Ruf ersticken - nicht\n"
+	.string "dass HOENN in eurem Zorn untergeht…$"
 
 SootopolisCity_Text_AfterAllOurScheming:
 	.string "Marc: Kyogre und Groudon sind\n"
@@ -1590,13 +1571,10 @@ SootopolisCity_Text_AfterAllOurScheming:
 	.string "Fuhahaha… Kompletter Witz…$"
 
 SootopolisCity_Text_KyogreCalmDown:
-	.string "Adrian: Kyogre! Was geht ab?!\n"
-	.string "Guck mal! Der Rote Orb!\l"
-	.string "Komm mal runter, du Penner!\p"
-	.string "… … … … … …\n"
-	.string "… … … … … …\p"
-	.string "Verdammte Scheiße!\n"
-	.string "Das Ding ist komplett AFK!$"
+	.string "ADRIAN: KYOGRE, beruhige dich!\p"
+	.string "Du warst gar nicht die Quelle des\n"
+	.string "Rufs… wir haben euch beide umsonst\l"
+	.string "geweckt!$"
 
 SootopolisCity_Text_TryingMeaninglessToPokemon:
 	.string "Adrian: Kyogre und Groudon\n"
@@ -1632,40 +1610,43 @@ SootopolisCity_Text_DoesThisMakeYourFearPokemon:
 	.string "das überhaupt? Weißt du eh.$"
 
 SootopolisCity_Text_HereWereAreHelpWallace:
-	.string "Troy: Okay, da sind wir!\p"
-	.string "Da drinnen chillt so ein Typ\n"
-	.string "namens Wassili.\p"
-	.string "Du hast die Skills, um ihn\n"
-	.string "zu carrien. Mach das mal.$"
+	.string "TROY: Hier ist die URZEITHÖHLE.\n"
+	.string "WASSILI wartet drinnen - geh hinein,\l"
+	.string "{PLAYER}{KUN}!$"
 
 SootopolisCity_Text_KnowWhatsNeededToHelpHim:
 	.string "Troy: Du hast safe die Skills,\n"
 	.string "um ihn zu carrien, Digga.$"
 
 SootopolisCity_Text_NeverBeenToSkyPillar:
-	.string "Troy: Der Himmelturm…\p"
-	.string "War noch nie an dem Spot.\n"
-	.string "Kein Plan, wo der auf der\l"
-	.string "Map genau spawnt.$"
+	.string "TROY: Der HIMMELTURM… Nur RAYQUAZA\n"
+	.string "kann diesen Kampf beenden. Beeil dich,\l"
+	.string "{PLAYER}{KUN}!$"
 
 SootopolisCity_Text_SoThatsRayquaza:
-	.string "Troy: Also das ist Rayquaza…\p"
-	.string "Krank, wie die anderen beiden\n"
-	.string "direkt gekniffen haben…$"
+	.string "TROY: Das war RAYQUAZA… Der Himmel\n"
+	.string "über XENEROVILLE ist gerettet.\p"
+	.string "Und doch… spürst du es auch,\n"
+	.string "{PLAYER}{KUN}?\p"
+	.string "GROUDON und KYOGRE schlafen wieder -\n"
+	.string "aber ein schwaches, kaltes Echo des\l"
+	.string "Rufs ist nicht verschwunden.\p"
+	.string "Was auch immer die beiden geweckt hat,\n"
+	.string "es liegt viel tiefer… und seine Spur\l"
+	.string "reicht weit über HOENN hinaus.$"
 
 SootopolisCity_Text_MaxieArchieLeft:
-	.string "Troy: Marc und Adrian haben\n"
-	.string "sich wohl verpisst.\p"
-	.string "Vielleicht bringen sie den\n"
-	.string "Loot zum Pyroberg zurück…$"
+	.string "WASSILI: MARC und ADRIAN haben ihre\n"
+	.string "Fehler eingesehen und bringen beide\l"
+	.string "KUGELN zum PYROBERG zurück.\p"
+	.string "Doch TROY hat recht: Die Stürme sind\n"
+	.string "vorbei, aber die eigentliche Ursache\l"
+	.string "des Rufs wartet noch im Verborgenen.$"
 
 SootopolisCity_Text_HaventYouScaledSkyPillar:
-	.string "Wassili: Oh?\n"
-	.string "{PLAYER}{KUN}?\p"
-	.string "Hast du dich noch nicht den\n"
-	.string "Himmelturm hochgegrindet?\p"
-	.string "Geh da rauf, du fauler Sack.\n"
-	.string "Das schaffst du locker…$"
+	.string "WASSILI: Der HIMMELTURM liegt auf\n"
+	.string "ROUTE 131 - nur RAYQUAZA kann den\l"
+	.string "Kampf in XENEROVILLE stoppen!$"
 
 SootopolisCity_Text_AquaMagmaDidntMeanHarm:
 	.string "Wassili: {PLAYER}{KUN}…\p"
@@ -1684,16 +1665,13 @@ SootopolisCity_Text_ThankYouForHelpAcceptThis:
 	.string "Loot von mir als Belohnung.$"
 
 SootopolisCity_Text_ExplainWaterfallGoToGym:
-	.string "Das ist die VM Kaskade.\p"
-	.string "Damit kannst du Wasserfälle\n"
-	.string "hochpushen, wenn du den\l"
-	.string "Schauerorden hast.\p"
-	.string "Wo kriegt man den?\n"
-	.string "Weißt du doch, du Noob!\p"
-	.string "Genau, klatsch den Arena-\n"
-	.string "leiter von Xeneroville weg.\p"
-	.string "Geh durch die Tür da, wenn\n"
-	.string "du bereit bist zu tryharden.$"
+	.string "WASSILI: Nimm diese VM - KASKADE -\n"
+	.string "als Zeichen unseres Dankes.\p"
+	.string "Fordere nun meinen Meister JUAN in\n"
+	.string "der ARENA von XENEROVILLE heraus.\p"
+	.string "Du wirst jede Stärke brauchen - für\n"
+	.string "die LIGA… und für das, was jenseits\l"
+	.string "des Horizonts auf uns wartet.$"
 
 SootopolisCity_Text_DazzledByMentor:
 	.string "Wassili: Du wirst dich umgucken,\n"

@@ -195,60 +195,50 @@ SootopolisCity_Gym_1F_Text_GymGuidePostVictory:
 	.string "direkt in die Pokémon-Liga reinpushen!$"
 
 SootopolisCity_Gym_1F_Text_JuanIntro:
-	.string "Lass mich dich was fragen, du Lappen.\n"
-	.string "Wusstest du das schon?\l"
-	.string "Ach, ich brauche nicht bescheiden zu tun.\p"
-	.string "Ich war es, der Wassili beigebracht hat,\n"
-	.string "wie man nicht wie ein kompletter Noob\l"
-	.string "spielt.\p"
-	.string "Eigentlich hatte ich meinen Job als\n"
-	.string "Leiter schon längst an den Nagel gehängt.\p"
-	.string "Aber jemand musste Wassilis Platz ein-\n"
-	.string "nehmen, weil der Typ lieber Champ spielt.\p"
-	.string "Aber genug gelabert.\n"
-	.string "Lass uns die Scheiße hinter uns bringen.\p"
-	.string "Mach dich bereit, von meiner perfekten\n"
-	.string "Wasser-Kunst weggespült zu werden!$"
+	.string "Willkommen in der ARENA von\n"
+	.string "XENEROVILLE. Ich bin JUAN.\p"
+	.string "Du warst es also, der RAYQUAZA gerufen\n"
+	.string "und unsere Stadt vor dem Untergang\l"
+	.string "bewahrt hat.\p"
+	.string "Doch wahre Größe zeigt sich erst, wenn\n"
+	.string "der Sturm vorbei ist - und neue\l"
+	.string "Schatten am Horizont aufziehen.\p"
+	.string "Zeig mir die Eleganz deiner Stärke!$"
 
 @ Text gekürzt, um den Vanilla-Buffer-Overflow zu verhindern.
 SootopolisCity_Gym_1F_Text_JuanDefeat:
-	.string "Ahahaha! Ein Glitch!\n"
-	.string "Na gut, du hast wohl gewonnen.\p"
-	.string "Du hast zwar Skills, aber im Vergleich\n"
-	.string "zu mir siehst du aus wie ein Bauer.\p"
-	.string "Hier, nimm diesen dreckigen Schauerorden\n"
-	.string "und verschwinde aus meinen Augen.$"
+	.string "Brillant… Einfach atemberaubend!\p"
+	.string "Eine solche Ruhe und Entschlossenheit\n"
+	.string "habe ich seit WASSILI nicht gesehen.\p"
+	.string "Der SCHAUERORDEN gehört ganz dir!$"
 
 SootopolisCity_Gym_1F_Text_ReceivedRainBadge:
-	.string "{PLAYER} hat sich den Schauerorden\n"
-	.string "von Juan gegrabbt.$"
+	.string "{PLAYER} erhält den SCHAUERORDEN von\n"
+	.string "JUAN!$"
 
 SootopolisCity_Gym_1F_Text_ExplainRainBadgeTakeThis:
-	.string "Mit dem Schauerorden im Gepäck hören\n"
-	.string "jetzt alle Pokémon auf deine Befehle.\p"
-	.string "Und du kannst Kaskade benutzen, um\n"
-	.string "Wasserfälle hochzupushen.\p"
-	.string "Damit du diese Demütigung nie vergisst,\n"
-	.string "nimm noch diesen Müll hier mit…$"
+	.string "Mit allen acht ORDEN gehorchen dir nun\n"
+	.string "sämtliche POKéMON - und du darfst\l"
+	.string "KASKADE außerhalb von Kämpfen nutzen.\p"
+	.string "Der Weg zur POKéMON LIGA in\n"
+	.string "PRACHTPOLIS CITY steht dir offen.\p"
+	.string "Nimm auch noch diese TM als Zeichen\n"
+	.string "meiner Anerkennung.$"
 
 SootopolisCity_Gym_1F_Text_ExplainWaterPulse:
-	.string "Die TM, die ich dir zugeworfen habe,\n"
-	.string "enthält Aquawelle.\p"
-	.string "Die ballert den Gegnern Ultraschall in\n"
-	.string "den Kopf und verwirrt sie komplett.\p"
-	.string "… … … … … …$"
+	.string "TM03 enthält AQUAWELLE - ein Angriff,\n"
+	.string "der Gegner mit rhythmischen Wellen\l"
+	.string "verwirren kann.$"
 
 SootopolisCity_Gym_1F_Text_RegisteredJuan:
-	.string "Gym-Leader Juan wurde in den PokéNav\n"
-	.string "reingeklatscht.$"
+	.string "ARENALEITER JUAN wurde im POKéNAV\n"
+	.string "eingetragen.$"
 
 SootopolisCity_Gym_1F_Text_JuanPostBattle:
-	.string "Jeder Tryharder, der alle Orden aus\n"
-	.string "Hoenn zusammengesammelt hat, sollte\l"
-	.string "sich jetzt zur Liga verpissen.\p"
-	.string "Ganz im Osten von Hoenn, auf der Insel\n"
-	.string "Prachtpolis City.\p"
-	.string "Dort wartet die Pokémon-Liga auf dich.$"
+	.string "Die Krise von XENEROVILLE ist gebannt,\n"
+	.string "doch spüre ich, dass deine eigentliche\l"
+	.string "Prüfung erst noch beginnt, {PLAYER}.\p"
+	.string "Trag den SCHAUERORDEN mit Stolz!$"
 
 SootopolisCity_Gym_1F_Text_GoGetFortreeBadge:
 	.string "Dir fehlt noch ein scheiß Orden aus\n"
@@ -260,41 +250,26 @@ SootopolisCity_Gym_1F_Text_GymStatue:
 	.string "Pokémon-Arena Xeneroville$"
 
 SootopolisCity_Gym_1F_Text_GymStatueCertified:
-	.string "Pokémon-Arena Xeneroville\p"
-	.string "Juans zertifizierte Tryharder:\n"
+	.string "POKéMON ARENA von XENEROVILLE\p"
+	.string "JUANS ANERKANNTE TRAINER:\n"
 	.string "{PLAYER}$"
 
 SootopolisCity_Gym_1F_Text_JuanPreRematch:
-	.string "Juan: Ah, meine Arena war gerade so\n"
-	.string "schön chillig…\p"
-	.string "Aber unser kleiner Tryharder ist zurück,\n"
-	.string "um sich noch eine Abreibung zu holen!\p"
-	.string "Von mir aus, du nerviger Stalker!\p"
-	.string "Ich werde dich gerne nochmal komplett\n"
-	.string "nassmachen!$"
+	.string "JUAN: Ah, CHAMP {PLAYER}! Wie schön,\n"
+	.string "dich wieder in XENEROVILLE zu sehen.\p"
+	.string "Lass uns erneut die Kunst des Kampfes\n"
+	.string "zelebrieren!$"
 
 SootopolisCity_Gym_1F_Text_JuanRematchDefeat:
-	.string "Ahahaha, schon wieder weggeluckt!\n"
-	.string "Du hast mich echt nochmal besiegt!$"
+	.string "Wieder einmal makellos gespielt!$"
 
 SootopolisCity_Gym_1F_Text_JuanPostRematch:
-	.string "Juan: Wenn ich dich fragen würde, ob\n"
-	.string "du mein Sklave werden willst, würdest\l"
-	.string "du sicher ablehnen.\p"
-	.string "Ich würde dir ja meine geile Jacke\n"
-	.string "schenken…\p"
-	.string "Aber die ist dir eh viel zu teuer.\n"
-	.string "Verpiss dich jetzt lieber.$"
+	.string "JUAN: Deine Stärke wächst mit jeder\n"
+	.string "Begegnung. Ich freue mich schon auf\l"
+	.string "unser nächstes Duell!$"
 
 SootopolisCity_Gym_1F_Text_JuanRematchNeedTwoMons:
-	.string "Juan: Ah, meine Arena war gerade\n"
-	.string "so schön chillig…\p"
-	.string "Aber der kleine Tryharder ist\n"
-	.string "zurück für die nächste Klatsche!\p"
-	.string "Von mir aus…\n"
-	.string "Ich mach dich gerne nochmal-\p"
-	.string "Moment mal, du Bauer.\n"
-	.string "Du hast ja nur ein Pokémon dabei.\p"
-	.string "Komm mit mindestens zwei Viechern\n"
-	.string "wieder, sonst ist das zu blöd.$"
+	.string "JUAN: Für unseren Rückkampf bringe\n"
+	.string "bitte mindestens zwei kampffähige\l"
+	.string "POKéMON mit, {PLAYER}.$"
 

@@ -178,6 +178,9 @@ SkyPillar_Top_Movement_CameraPanDown:
 	step_end
 
 SkyPillar_Top_Text_RayquazaFlewOff:
-	.string "Das erwachte RAYQUAZA ist\n"
-	.string "davongeflogen…$"
+	.string "Mit einem gewaltigen Brüllen stößt\n"
+	.string "RAYQUAZA durch die Sturmwolken hinab\l"
+	.string "Richtung XENEROVILLE!\p"
+	.string "In der klaren Höhenluft bleibt nur ein\n"
+	.string "fernes, kaltes Echo zurück…$"
 
