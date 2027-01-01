@@ -216,104 +216,80 @@ SeafloorCavern_Room9_Movement_Delay32:
 	step_end
 
 SeafloorCavern_Room9_Text_ArchieHoldItRightThere:
-	.string "Adrian: Halt stopp, du Lappen.$"
+	.string "ADRIAN: Halt! Keinen Schritt weiter!$"
 
 SeafloorCavern_Room9_Text_ArchieSoItWasYou:
-	.string "Adrian: Hehehe…\n"
-	.string "Du bist also der Tryhard.$"
+	.string "ADRIAN: Fufufu… Du also wieder,\n"
+	.string "{PLAYER}. Bis auf den Grund des\l"
+	.string "Ozeans bist du mir gefolgt!$"
 
 SeafloorCavern_Room9_Text_ArchieBeholdKyogre:
-	.string "Adrian: Guck dir das an!\p"
-	.string "Ist das nicht ein geiler Vibe?\n"
-	.string "Kyogre pennt hier einfach!\p"
-	.string "Ich farme schon ewig auf\n"
-	.string "diesen verfickten Moment hin…$"
+	.string "ADRIAN: Sieh es dir an - KYOGRE,\n"
+	.string "der Herrscher der Tiefsee!\p"
+	.string "Seit Wochen hören wir diesen tiefen\n"
+	.string "Ruf über dem Meer. Ich war sicher,\l"
+	.string "dass KYOGRE nach uns ruft!\p"
+	.string "Und jetzt halte ich die ROTE KUGEL\n"
+	.string "in Händen, um ihm zu antworten!$"
 
 SeafloorCavern_Room9_Text_ArchieYouMustDisappear:
-	.string "Adrian: Krass, dass dein Level\n"
-	.string "reicht, um mir zu folgen.\p"
-	.string "Aber jetzt ist Game Over.\p"
-	.string "Für meinen Masterplan muss ich\n"
-	.string "dein Team jetzt leider löschen!$"
+	.string "ADRIAN: Kein Wort mehr, {PLAYER}!\n"
+	.string "Hier unten entscheidet sich HOENNs\l"
+	.string "Schicksal - und du hältst mich nicht\l"
+	.string "auf!$"
 
 SeafloorCavern_Room9_Text_ArchieDefeat:
-	.string "Was?!\n"
-	.string "Von so einem Noob rasiert?!$"
+	.string "ADRIAN: Unmöglich… Selbst hier unten\n"
+	.string "besiegst du mich?!$"
 
 SeafloorCavern_Room9_Text_ArchieWithThisRedOrb:
-	.string "Adrian: Hehehe…\p"
-	.string "Okay, du hast echt Skills.\n"
-	.string "Respekt für den Grind.\p"
-	.string "Aber!\n"
-	.string "Ich hab hier den OP-Loot!\p"
-	.string "Mit dem Roten Orb mache ich\n"
-	.string "Kyogre jetzt zu meinem Pet!$"
+	.string "ADRIAN: Tss… Das ändert nichts!\p"
+	.string "Mit der ROTEN KUGEL wecke ich KYOGRE\n"
+	.string "und bringe endlich Klarheit über\l"
+	.string "diesen Ruf!$"
 
 SeafloorCavern_Room9_Text_RedOrbShinesByItself:
-	.string "Der Rote Orb blinkt plötzlich\n"
-	.string "komplett wild rum!$"
+	.string "Die ROTE KUGEL beginnt von selbst\n"
+	.string "unheimlich hell aufzuglühen!$"
 
 SeafloorCavern_Room9_Text_ArchieWhereDidKyogreGo:
-	.string "Adrian: Was zum Fick?!\p"
-	.string "Ich hab gar nichts gedrückt!\n"
-	.string "Warum buggt der Orb so rum…\p"
-	.string "Wo hat Kyogre sich hinportiert?$"
+	.string "ADRIAN: Was?! Ich habe die KUGEL noch\n"
+	.string "nicht einmal erhoben…\p"
+	.string "KYOGRE! Warte - wohin stürzt du?!$"
 
 SeafloorCavern_Room9_Text_ArchieAMessageFromOutside:
-	.string "Adrian: Hä? Discord-Nachricht\n"
-	.string "von den Typen draußen…$"
+	.string "ADRIAN: Ein Funkspruch von draußen?\n"
+	.string "KORDULA, was ist los?!$"
 
 SeafloorCavern_Room9_Text_ArchieWhatRainingTooHard:
-	.string "Adrian: Ja, was gibt's?\p"
-	.string "Hm…\n"
-	.string "Es schüttet wie Sau?\p"
-	.string "Geil… Genau so war das geplant.\n"
-	.string "Wir haben Kyogre gespawnt, um\l"
-	.string "die Map zu überfluten.\p"
-	.string "Was?!\p"
-	.string "Es regnet viel zu krass und\n"
-	.string "ihr geht alle drauf?\p"
-	.string "Das kann nicht sein…\n"
-	.string "Das Game ist verbuggt…\p"
-	.string "Campt da und haltet die\n"
-	.string "Stellung, ihr Lappen!$"
+	.string "ADRIAN: Was?! Sintflutartiger Regen\n"
+	.string "über ganz HOENN - und gleichzeitig\l"
+	.string "brennende Hitze?!\p"
+	.string "Unmöglich… Das wollte ich nicht!$"
 
 SeafloorCavern_Room9_Text_ArchieWhyDidKyogreDisappear:
-	.string "Adrian: Irgendwas stimmt nicht…\p"
-	.string "Der Rote Orb sollte Kyogre\n"
-	.string "eigentlich steuern…\p"
-	.string "Aber… Warum?\n"
-	.string "Warum ist Kyogre disconnected?\p"
-	.string "Warum?!$"
+	.string "ADRIAN: Warum… Warum hat KYOGRE\n"
+	.string "nicht auf die KUGEL gehört?!$"
 
 SeafloorCavern_Room9_Text_MaxieWhatHaveYouWrought:
-	.string "Marc: Was hast du da für\n"
-	.string "einen Bullshit gemacht?\p"
-	.string "Adrian… Du hast Kyogre\n"
-	.string "echt aufgeweckt, oder?\p"
-	.string "Was passiert wohl, wenn der\n"
-	.string "Regen die Map dauerhaft flutet?\p"
-	.string "Dann saufen wir alle ab, du\n"
-	.string "kompletter Vollidiot…$"
+	.string "MARC: ADRIAN! Du Narr - was hast du\n"
+	.string "getan?!\p"
+	.string "Erst ist mir GROUDON entglitten, und\n"
+	.string "nun hast du KYOGRE entfesselt!$"
 
 SeafloorCavern_Room9_Text_ArchieDontGetAllHighAndMighty:
-	.string "Adrian: W-was?!\n"
-	.string "Mach hier nicht auf dicke Hose!\p"
-	.string "Hat Team Magma nicht Groudon\n"
-	.string "komplett abgefuckt?\p"
-	.string "Solange ich den Roten Orb\n"
-	.string "habe, kann ich Kyogre carrien…\p"
-	.string "Ich muss es kontrollieren\n"
-	.string "können…$"
+	.string "ADRIAN: Halt still, MARC! Du hast es\n"
+	.string "doch selbst gespürt - beide reagierten\l"
+	.string "wie in Panik!\p"
+	.string "Warte… Wenn weder GROUDON noch KYOGRE\n"
+	.string "den Ruf ausgesandt haben… dann waren\l"
+	.string "sie selbst nur aufgeschreckt davon!$"
 
 SeafloorCavern_Room9_Text_MaxieWeDontHaveTimeToArgue:
-	.string "Marc: Wir haben keine Zeit\n"
-	.string "für diesen Kindergarten!\p"
-	.string "Geh raus und guck dir an,\n"
-	.string "was du angerichtet hast!\p"
-	.string "Das ist safe nicht die Map,\n"
-	.string "die wir haben wollten!$"
+	.string "MARC: …Daran will ich jetzt nicht\n"
+	.string "denken. Über uns zerbricht HOENN!\p"
+	.string "Wir müssen sofort an die Oberfläche!$"
 
 SeafloorCavern_Room9_Text_MaxieComeOnPlayer:
-	.string "Marc: {PLAYER}, los jetzt, wir\n"
-	.string "müssen uns hier verpissen!$"
+	.string "MARC: Komm mit, {PLAYER} - das ganze\n"
+	.string "Meer kocht bereits!$"
