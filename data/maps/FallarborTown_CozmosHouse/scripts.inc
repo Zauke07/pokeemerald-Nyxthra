@@ -65,62 +65,60 @@ FallarborTown_CozmosHouse_EventScript_CozmoIsHappy::
 	end
 
 FallarborTown_CozmosHouse_Text_MeteoriteWillNeverBeMineNow::
-	.string "PROF. KOSMO: Oh Mann…\n"
-	.string "Ich bin so ein Vollidiot. Warum hab ich\l"
-	.string "diesem TEAM MAGMA nur geglaubt?\l"
-	.string "Die haben mich abgezogen wie ’nen\l"
-	.string "Schuljungen…\p"
-	.string "Mein schöner METEORIT aus den\n"
-	.string "METEORFÄLLEN… Den krieg ich nie wieder.\l"
-	.string "Mein Leben ist so unfair! Mimimi…$"
+	.string "PROF. KOSMO: Wie konnte ich TEAM\n"
+	.string "MAGMA nur vertrauen…\p"
+	.string "Sie sagten, sie wollten untersuchen,\n"
+	.string "warum der METEORIT auf dieses tiefe\l"
+	.string "Summen in HOENN reagiert. Und dann\l"
+	.string "haben sie ihn mir in den METEORFÄLLEN\l"
+	.string "einfach entrissen!$"
 
 FallarborTown_CozmosHouse_Text_IsThatMeteoriteMayIHaveIt::
-	.string "Oh!\n"
-	.string "Häh?\p"
-	.string "Dieses Ding da…\p"
-	.string "Ist das etwa…?\p"
-	.string "Ist das der METEORIT, den diese\n"
-	.string "Halbstarken von TEAM MAGMA geklaut\l"
-	.string "haben?\p"
-	.string "Bitte, gib ihn mir! Ich brauch den!\p"
-	.string "Ich bin auch kein Schnorrer.\n"
-	.string "Hier, nimm diese TM und rück das\l"
-	.string "Teil endlich raus!$"
+	.string "Warte mal…\n"
+	.string "Ist das etwa…?!\p"
+	.string "Das ist der METEORIT aus den\n"
+	.string "METEORFÄLLEN! Du hast ihn TEAM MAGMA\l"
+	.string "tatsächlich wieder abgenommen!\p"
+	.string "Darf ich ihn wieder in Sicherheit\n"
+	.string "bringen? Ich schenke dir zum Dank\l"
+	.string "diese wertvolle TM!$"
 
 FallarborTown_CozmosHouse_Text_PleaseUseThisTM::
-	.string "PROF. KOSMO: Diese TM ist quasi mein\n"
-	.string "Schweigegeld. Nimm sie und lass mich\l"
-	.string "endlich mit meinem Stein allein!$"
+	.string "PROF. KOSMO: Nimm diese TM als Dank\n"
+	.string "- und danke, dass du den METEORITEN\l"
+	.string "aus falschen Händen gerettet hast!$"
 
 FallarborTown_CozmosHouse_Text_ReallyGoingToHelpMyResearch::
-	.string "PROF. KOSMO: Oh, ich fass es nicht.\n"
-	.string "Geil, einfach nur geil!\p"
-	.string "Jetzt kann ich endlich wieder so tun,\n"
-	.string "als würde ich hier wichtig forschen!$"
+	.string "PROF. KOSMO: Endlich ist der METEORIT\n"
+	.string "wieder sicher!\p"
+	.string "Jetzt kann ich in Ruhe prüfen, warum\n"
+	.string "er auf den Ruf aus der Tiefe reagiert,\l"
+	.string "ohne dass jemand ihn missbraucht.$"
 
 FallarborTown_CozmosHouse_Text_CrushedWithDisappointment::
-	.string "PROF. KOSMO: Ernsthaft?\n"
-	.string "Du willst mich echt so hängen lassen?\l"
-	.string "Du bist so ein mieser Typ…$"
+	.string "PROF. KOSMO: Verstehe… Dann pass\n"
+	.string "wenigstens gut auf den METEORITEN\l"
+	.string "auf, solange du ihn bei dir trägst.$"
 
 FallarborTown_CozmosHouse_Text_MayIHaveMeteorite::
-	.string "PROF. KOSMO: Bitte, gib mir den Stein!\p"
-	.string "Ich geb dir auch diesen TM-Müll dafür.\n"
-	.string "Komm schon, sei kein Arsch!$"
+	.string "PROF. KOSMO: Bitte, darf ich den\n"
+	.string "METEORITEN wieder untersuchen? Im\l"
+	.string "Gegenzug bekommst du meine TM.$"
 
 FallarborTown_CozmosHouse_Text_CozmoWentToMeteorFalls::
-	.string "PROF. KOSMO ist mit ein paar Typen von\n"
-	.string "TEAM MAGMA zu den METEORFÄLLEN\l"
-	.string "abgehauen. Der lässt sich auch von\l"
-	.string "jedem Honk einladen.$"
+	.string "PROF. KOSMO ist mit Männern von TEAM\n"
+	.string "MAGMA zu den METEORFÄLLEN gegangen.\p"
+	.string "Sie versprachen ihm neue Messdaten\n"
+	.string "zu diesem seltsamen Summen - aber mir\l"
+	.string "kamen sie überhaupt nicht geheuer vor!$"
 
 FallarborTown_CozmosHouse_Text_FeelSorryForCozmo::
-	.string "Der arme Professor…\n"
-	.string "Der hockt nur noch in der Ecke und\l"
-	.string "flennt. Das hält man im Kopf nicht aus.$"
+	.string "Der arme PROF. KOSMO… Er macht sich\n"
+	.string "schwere Vorwürfe, weil TEAM MAGMA\l"
+	.string "sein Vertrauen ausgenutzt hat.$"
 
 FallarborTown_CozmosHouse_Text_CozmoIsSoHappy::
-	.string "Guck dir den KOSMO an…\n"
-	.string "Der freut sich wie ’n Schnitzel über\l"
-	.string "diesen dämlichen Stein. Peinlich.$"
+	.string "PROF. KOSMO strahlt endlich wieder!\n"
+	.string "Vielen Dank, dass du ihm den\l"
+	.string "METEORITEN zurückgebracht hast.$"
 

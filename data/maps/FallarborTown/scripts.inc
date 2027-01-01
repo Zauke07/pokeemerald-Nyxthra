@@ -52,48 +52,49 @@ FallarborTown_EventScript_MoveTutorSign::
 	end
 
 FallarborTown_Text_ShadyCharactersCozmosHome::
-	.string "Hier geht irgendwas faul ab,\n"
-	.string "und ich krieg schlechte Laune!\p"
-	.string "Irgendwelche zwielichtigen Gestalten\n"
-	.string "rennen bei PROF. KOSMO ständig rein\l"
-	.string "und raus. Bestimmt die Mafia…$"
+	.string "Hier stimmt etwas ganz und gar nicht!\p"
+	.string "Leute in roten Uniformen sind bei\n"
+	.string "PROF. KOSMO ein- und ausgegangen und\l"
+	.string "haben über den METEORITEN und seltsame\l"
+	.string "Schwingungen geredet…$"
 
 FallarborTown_Text_RegionKnownForMeteors::
-	.string "Dieses Kaff ist seit Ewigkeiten für\n"
-	.string "Meteore bekannt. Toll, oder?\p"
-	.string "Die METEORFÄLLE wurden angeblich von\n"
-	.string "einem fetten Stein aus dem All aus-\l"
-	.string "gehöhlt. Wer's glaubt…$"
+	.string "Diese Gegend ist seit Urzeiten für\n"
+	.string "Meteore bekannt. Die METEORFÄLLE\l"
+	.string "entstanden durch einen gewaltigen\l"
+	.string "Einschlag.\p"
+	.string "Neulich meinten Wanderer, die Steine\n"
+	.string "dort würden im selben Takt brummen\l"
+	.string "wie das Meer im Süden…$"
 
 FallarborTown_Text_MyPreciousAzurill::
-	.string "Glotz nicht so! Guck dir lieber mal\n"
-	.string "mein wertvolles AZURILL an!\p"
-	.string "Es ist glitschig, weich und sieht viel\n"
-	.string "besser aus als deine Visage!$"
+	.string "Mein kleines AZURILL ist heute ganz\n"
+	.string "nervös. Spürt es etwa das Beben vom\l"
+	.string "SCHLOTBERG?$"
 
 FallarborTown_Text_Azurill::
-	.string "AZURILL: Roo-re-würg…$"
+	.string "AZURILL: Ruu-riii!$"
 
 FallarborTown_Text_HaveYouChallengedFlannery::
-	.string "Hast du dich schon mit FLAVIA aus\n"
-	.string "BAD LAVASTADT angelegt?\p"
-	.string "Ihr Oppa war mal ’ne große Nummer bei\n"
-	.string "den TOP VIER der LIGA.\p"
-	.string "Kein Wunder, dass das Mädel so ’ne\n"
-	.string "große Klappe hat. Vitamin B eben!$"
+	.string "Hast du schon gegen FLAVIA in BAD\n"
+	.string "LAVASTADT gekämpft?\p"
+	.string "Sie hat die ARENA erst vor Kurzem\n"
+	.string "übernommen, kämpft aber mit echtem\l"
+	.string "Feuer im Herzen!$"
 
 FallarborTown_Text_BattleTentSign::
 	.string "KAMPFCAMP LAUBWECHSELFELD\n"
-	.string "“Wo sich die größten Angeber treffen!”$"
+	.string "“Beweise dein Können im Kampf!”$"
 
 FallarborTown_Text_TownSign::
 	.string "LAUBWECHSELFELD\n"
-	.string "“Ein staubiges Kaff mit mickrigen Gärten.”$"
+	.string "“Ein ruhiges Dorf im Schatten der\l"
+	.string "Vulkane und Sterne.”$"
 
 FallarborTown_Text_MoveTutorSign::
 	.string "HAUS DES ATTACKEN-HELFERS\n"
-	.string "“Bringe deinen POKéMON Tricks bei,\n"
-	.string "die sie eh wieder vergessen.”$"
+	.string "“Erinnere deine POKéMON an vergessene\l"
+	.string "Attacken!”$"
 
 FallarborTown_EventScript_GymSign::
 	msgbox FallarborTown_Text_GymSign, MSGBOX_SIGN

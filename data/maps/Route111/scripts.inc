@@ -653,43 +653,42 @@ Route111_Text_VickyPostBattle::
 	.string "Irgendwann erwischen wir dich!$"
 
 Route111_Text_ToughToKeepWinningUpTheRanks::
-	.string "Wenn du deine Viecher weiter so\n"
-	.string "schlampig trainierst, krepierst du\l"
-	.string "spätestens in der Wüste.\p"
-	.string "Die TOP VIER der LIGA lachen sich\n"
-	.string "über Typen wie dich kaputt.$"
+	.string "Der Weg Richtung Norden wird rauer.\n"
+	.string "Seit ein paar Tagen heult sogar der\l"
+	.string "Wüstenwind in einem seltsamen Takt.\p"
+	.string "Wer hier unvorbereitet weiterzieht,\n"
+	.string "bekommt schnell Probleme.$"
 
 Route111_Text_WinstrateFamilyDestroyedMe::
-	.string "Diese SIHGERS-Sippe hat mich völlig\n"
-	.string "auseinandergenommen… viermal Stress\l"
-	.string "hintereinander… ich bin bedient.$"
+	.string "Die Familie SIHGERS hat mich ganz\n"
+	.string "schön ins Schwitzen gebracht - vier\l"
+	.string "Kämpfe direkt hintereinander!$"
 
 Route111_Text_RouteSignMauville::
 	.string "ROUTE 111\n"
-	.string "{DOWN_ARROW} MALVENFROH CITY (Zocker-Loch)$"
+	.string "{DOWN_ARROW} MALVENFROH CITY$"
 
 Route111_Text_WinstrateHouseSign::
-	.string "DAS HAUS DER SIHGERS\n"
-	.string "“Wir klatschen jeden, der blöd guckt!”$"
+	.string "HAUS DER FAMILIE SIHGERS\n"
+	.string "“Trainiere mit Herz und Ausdauer!”$"
 
 Route111_Text_RouteSign112::
 	.string "ROUTE 111\n"
-	.string "{LEFT_ARROW} ROUTE 112 (Noch mehr Ödnis)$"
+	.string "{LEFT_ARROW} ROUTE 112$"
 
 Route111_Text_RouteSign113::
 	.string "ROUTE 111\n"
-	.string "{LEFT_ARROW} ROUTE 113 (Asche-Dreck überall)$"
+	.string "{LEFT_ARROW} ROUTE 113$"
 
 Route111_Text_OldLadysRestStopSign::
-	.string "ABSTEIGE DER ALTEN HEXE\n"
-	.string "“Komm rein und zahl für ’n Bett.”$"
+	.string "RASTHAUS DER ALTEN DAME\n"
+	.string "“Gönn dir und deinen POKéMON Ruhe!”$"
 
 Route111_Text_TrainerTipsSpAtkSpDef::
-	.string "TIPPS FÜR DUMMIES\p"
-	.string "SP. ANG. heißt: Deine Spezial-Attacken\n"
-	.string "machen vielleicht mal Schaden.\p"
-	.string "SP. VER. heißt: Deine Verteidigung ist\n"
-	.string "vielleicht nicht ganz so mies.$"
+	.string "TIPPS für TRAINER\p"
+	.string "SP. ANG. bestimmt die Stärke deiner\n"
+	.string "Spezial-Attacken, SP. VER. schützt\l"
+	.string "deine POKéMON gegen sie.$"
 
 Route111_Text_ShouldBeMirageTowerAroundHere::
 	.string "Hier soll irgendwo ein Turm aus Sand\n"
@@ -726,15 +725,16 @@ Route111_Text_RootFossilDisappeared::
 	.string "Hättest wohl schneller sein müssen!$"
 
 Route111_Text_MauvilleUncleToldMeToTakeRockSmash::
-	.string "Verdammt!\p"
-	.string "Mein Onkel in MALVENFROH hat mich noch\n"
-	.string "gewarnt, dass ich ZERTRÜMMERER brauche.\p"
-	.string "Dieser durchgeknallte Typ gegenüber\n"
-	.string "vom Radladen… er hatte Recht!$"
+	.string "Mein Onkel in MALVENFROH hat mir\n"
+	.string "extra gesagt, ich soll ZERTRÜMMERER\l"
+	.string "mitnehmen - und jetzt blockieren\l"
+	.string "Felsen den Weg Richtung Norden!\p"
+	.string "Gerade jetzt, wo oben bei der\n"
+	.string "Messstation so merkwürdige Leute\l"
+	.string "herumschleichen…$"
 
 Route111_Text_TrainerHillSign::
-	.string "{RIGHT_ARROW} TRAINERBERG-EINGANG\p"
-	.string "“Komm hoch, wenn du kein Lappen bist!”$"
+	.string "{RIGHT_ARROW} TRAINERBERG-EINGANG$"
 
 Route111_Text_BillTrainerHillNotice::
 	.string "Yo, hier kurz als Hinweis:\p"

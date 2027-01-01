@@ -147,10 +147,11 @@ Route113_Text_AshCanBeFashionedIntoGlass:
 	.string "dort aber etwas Überraschendes finden.$"
 
 Route113_Text_FunWalkingThroughAsh:
-	.string "Es macht Spaß, durch die Vulkanasche zu\n"
-	.string "laufen, über Boden und Gras.\p"
-	.string "Du kannst genau erkennen, wo du her-\n"
-	.string "umgelaufen bist - total klasse!$"
+	.string "Die Vulkanasche liegt heute dichter\n"
+	.string "als sonst - als wäre der SCHLOTBERG\l"
+	.string "in letzter Zeit unruhiger geworden.\p"
+	.string "Wenigstens sieht man im grauen Staub\n"
+	.string "sofort, wer hier entlanggelaufen ist!$"
 
 Route113_Text_RouteSign111:
 	.string "ROUTE 113\n"

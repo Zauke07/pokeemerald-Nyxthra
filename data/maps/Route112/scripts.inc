@@ -107,40 +107,44 @@ Route112_EventScript_Shayla::
 	end
 
 Route112_Text_LeaderGoingToAwakenThing::
-	.string "Ey, meinst du der Boss zieht das echt\n"
-	.string "durch und weckt dieses Riesenvieh auf?$"
+	.string "Meinst du, MARC zieht das am\n"
+	.string "SCHLOTBERG wirklich durch, um diesem\l"
+	.string "Ruf aus dem Meer etwas entgegenzu-\l"
+	.string "setzen?$"
 
 Route112_Text_YeahWeNeedMeteorite::
-	.string "Logisch, Mann. Aber ohne diesen\n"
-	.string "METEORITen läuft hier gar nix.$"
+	.string "Klar! TEAM AQUA gräbt am Meer herum,\n"
+	.string "und wir brauchen diesen METEORITEN,\l"
+	.string "um die Energie des Vulkans zu bündeln.$"
 
 Route112_Text_OhThatsWhyCrewWentToFallarbor::
-	.string "Ach so! Deswegen sind die anderen\n"
-	.string "Spasten nach LAUBWECHSELFELD abgehauen.$"
+	.string "Deshalb sind unsere Leute also nach\n"
+	.string "LAUBWECHSELFELD zu PROF. KOSMO\l"
+	.string "aufgebrochen!$"
 
 Route112_Text_CantLetAnyonePassUntilTheyreBack::
-	.string "Ganz genau! Und solange die weg sind,\n"
-	.string "polieren wir jedem die Fresse, der\l"
-	.string "hier durchwill!$"
+	.string "Genau. Und bis der METEORIT hier ist,\n"
+	.string "kommt niemand zur SEILBAHN durch -\l"
+	.string "weder DEVON noch sonst wer!$"
 
 Route112_Text_NotEasyToGetBackToLavaridge::
-	.string "Ich hab Bock auf Zocken in MALVENFROH,\n"
-	.string "aber wenn ich diese Stufen runterspringe,\l"
-	.string "muss ich den ganzen Weg zurück nach\l"
-	.string "BAD LAVASTADT latschen. Kotzt mich an!$"
+	.string "Ich wollte eigentlich zurück nach\n"
+	.string "MALVENFROH, aber wenn ich diese\l"
+	.string "Stufen hinunterspringe, ist der Weg\l"
+	.string "zurück nach BAD LAVASTADT weit.$"
 
 Route112_Text_MtChimneyCableCarSign::
 	.string "SEILBAHN ZUM SCHLOTBERG\n"
-	.string "“Hochfahren oder runterfallen! {UP_ARROW}”$"
+	.string "“Bequem hinauf zum Gipfel! {UP_ARROW}”$"
 
 Route112_Text_MtChimneySign::
-	.string "SCHLOTBERG\p"
-	.string "“Entweder nach BAD LAVASTADT oder\n"
-	.string "hoch auf den Gipfel. Nerv nicht!”$"
+	.string "SCHLOTBERG\n"
+	.string "“Heimat des Vulkans - Weg nach\l"
+	.string "BAD LAVASTADT und zum Gipfel.”$"
 
 Route112_Text_RouteSignLavaridge::
 	.string "ROUTE 112\n"
-	.string "{LEFT_ARROW} BAD LAVASTADT (Heißes Pflaster)$"
+	.string "{LEFT_ARROW} BAD LAVASTADT$"
 
 Route112_EventScript_Plinfa::
 	specialvar VAR_RESULT, IsWildRandomizerEnabled
