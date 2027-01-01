@@ -140,31 +140,31 @@ LilycoveCity_DepartmentStore_1F_EventScript_FloorNamesSign::
 
 LilycoveCity_DepartmentStore_1F_Text_WelcomeToDeptStore::
 	.string "Willkommen im EINKAUFSZENTRUM von\n"
-	.string "SEEGRASULB CITY. Kauf was oder geh!$"
+	.string "SEEGRASULB CITY!$"
 
 LilycoveCity_DepartmentStore_1F_Text_IBuyAllSortsOfThings::
-	.string "Immer wenn ich hier aufkreuze, verballer\n"
-	.string "ich massig Kohle für allen möglichen\l"
-	.string "Mist. Macht halt süchtig, was?!$"
+	.string "Wenn man so viele Etagen voller Items\n"
+	.string "sieht, packt man immer mehr ein als\l"
+	.string "geplant - gerade vor langen Reisen!$"
 
 LilycoveCity_DepartmentStore_1F_Text_MomBuyingMeFurniture::
-	.string "Heute muss meine Mutter mir endlich\n"
-	.string "geile Möbel für meine Bude kaufen!$"
+	.string "Meine Mutter sucht heute neue Möbel\n"
+	.string "für unsere Geheimbasis aus!$"
 
 LilycoveCity_DepartmentStore_1F_Text_BuyingSomethingForAzumarill::
-	.string "Ich kauf hier gerade 'ne Belohnung für\n"
-	.string "mein AZUMARILL, weil es beim WETTBEWERB\l"
-	.string "die anderen so richtig nass gemacht hat.$"
+	.string "Ich hole eine kleine Belohnung für\n"
+	.string "mein AZUMARILL - es hat beim letzten\l"
+	.string "WETTBEWERB alles gegeben!$"
 
 LilycoveCity_DepartmentStore_1F_Text_Azumarill::
-	.string "AZUMARILL: Maririroo! (Ich will Kekse!)$"
+	.string "AZUMARILL: Maririroo!$"
 
 LilycoveCity_DepartmentStore_1F_Text_FloorNamesSign::
 	.string "1. OG: SERVICE-SCHALTER\n"
-	.string "      LOTTERIE-ECKE\p"
+	.string "       LOTTERIE-ECKE\p"
 	.string "2. OG: TRAINER-ZONE\p"
-	.string "3. OG: KAMPF-ZEUGS\p"
-	.string "4. OG: TM-ECKE\p"
+	.string "3. OG: KAMPF-ITEMS\p"
+	.string "4. OG: TM-ABTEILUNG\p"
 	.string "5. OG: POKéPUPPEN-ETAGE\p"
 	.string "DACH: DACHTERRASSE$"
 

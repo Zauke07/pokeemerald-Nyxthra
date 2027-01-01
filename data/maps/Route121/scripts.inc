@@ -169,22 +169,25 @@ Route121_EventScript_RematchCristin::
 	end
 
 Route121_Text_OkayMoveOutToMtPyre::
-	.string "Alles klar!\n"
-	.string "Abmarsch zum PYROBERG, ihr Lappen!$"
+	.string "Verstanden! Sofortiger Abmarsch zum\n"
+	.string "PYROBERG - TEAM MAGMA darf uns nicht\l"
+	.string "zuvorkommen!$"
 
 Route121_Text_AheadLoomsMtPyre::
-	.string "Da vorne ragt der PYROBERG auf……\p"
-	.string "Ein riesiger Steinhaufen für die Geister\n"
-	.string "verreckt…… äh, verstorbener POKéMON.$"
+	.string "Dort draußen im Nebel liegt der\n"
+	.string "PYROBERG - die letzte Ruhestätte der\l"
+	.string "POKéMON HOENNs.\p"
+	.string "Warum wohl so viele vermummte Leute\n"
+	.string "heute dorthin übersetzen?$"
 
 Route121_Text_MtPyrePierSign::
 	.string "ANLEGESTELLE PYROBERG\p"
-	.string "……Das Schild ist alt und total vergammelt.\n"
-	.string "Man kann das Gekritzel kaum noch lesen……$"
+	.string "Das verwitterte Schild zeigt hinaus\n"
+	.string "auf die neblige See…$"
 
 Route121_Text_SafariZoneSign::
-	.string "“Vollgestopft mit seltenen POKéMON!”\n"
-	.string "SAFARI-ZONE$"
+	.string "SAFARI-ZONE\n"
+	.string "“Heimat seltener POKéMON!”$"
 
 Route121_EventScript_Bauz::
 	specialvar VAR_RESULT, IsWildRandomizerEnabled

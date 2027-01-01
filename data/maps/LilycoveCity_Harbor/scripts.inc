@@ -535,50 +535,52 @@ LilycoveCity_Harbor_Movement_SailorBoardWithBrineyEast:
 	step_end
 
 LilycoveCity_Harbor_Text_FerryUnavailable::
-	.string "Was willst du? 'n Schiff?\p"
-	.string "Vergiss es, die Fähre fährt momentan\n"
-	.string "nicht. Musst wohl schwimmen……$"
+	.string "Tut mir leid, aber die Fähre legt\n"
+	.string "derzeit noch nicht ab.\p"
+	.string "Sobald die S.S. TIDAL aus GRAPHITPORT\n"
+	.string "eintrifft, nehmen wir den Betrieb auf.$"
 
 LilycoveCity_Harbor_Text_MayISeeYourTicket::
-	.string "Tag. Willst du mit der Fähre weg?\n"
-	.string "Zeig erst mal dein TICKET her.$"
+	.string "Willkommen am HAFEN von SEEGRASULB.\n"
+	.string "Darf ich bitte dein TICKET sehen?$"
 
 LilycoveCity_Harbor_Text_NoTicket::
-	.string "{PLAYER} hat kein TICKET dabei……\p"
-	.string "Tja, Pech gehabt.\p"
-	.string "Ohne TICKET kommst du hier nicht mal\n"
-	.string "auf die Planke!$"
+	.string "{PLAYER} hat kein TICKET dabei…\p"
+	.string "Tut mir leid - ohne gültiges TICKET\n"
+	.string "darfst du leider nicht an Bord.$"
 
 LilycoveCity_Harbor_Text_FlashTicketWhereTo::
-	.string "{PLAYER} wedelt mit dem TICKET herum.\p"
-	.string "Na gut, passt schon! Ist ja echt echt.\p"
-	.string "Und wo willst du jetzt hin?$"
+	.string "{PLAYER} zeigt das TICKET vor.\p"
+	.string "Wunderbar, alles in Ordnung!\n"
+	.string "Wohin soll deine Reise gehen?$"
 
 LilycoveCity_Harbor_Text_SailAnotherTime::
-	.string "Dann eben nicht. Nerv wen anders!$"
+	.string "Verstanden. Komm gern wieder, sobald\n"
+	.string "du in See stechen möchtest!$"
 
 LilycoveCity_Harbor_Text_SlateportItIs::
-	.string "Alles klar, ab nach GRAPHITPORT CITY!$"
+	.string "Alles klar - Kurs GRAPHITPORT CITY!$"
 
 LilycoveCity_Harbor_Text_BattleFrontierItIs::
-	.string "Gut, dann eben zur KAMPFZONE!$"
+	.string "Alles klar - Kurs KAMPFZONE!$"
 
 LilycoveCity_Harbor_Text_PleaseBoard::
-	.string "Zisch ab auf die Fähre und hock dich hin,\n"
-	.string "bis es losgeht.$"
+	.string "Bitte geh an Bord und mach es dir\n"
+	.string "gemütlich - wir legen gleich ab.$"
 
 LilycoveCity_Harbor_Text_WhereWouldYouLikeToGo::
-	.string "Na, wo soll's denn nun hingehen?$"
+	.string "Wohin darf es heute gehen?$"
 
 LilycoveCity_Harbor_Text_SailorFerryUnavailable::
-	.string "Solange die den Kahn nicht fertig haben,\n"
-	.string "drehen wir Matrosen hier Däumchen……\p"
-	.string "Die Penner in der WERFT von GRAPHITPORT\n"
-	.string "sollen mal den Arsch hochkriegen!$"
+	.string "Solange die S.S. TIDAL noch in der\n"
+	.string "WERFT von GRAPHITPORT liegt, herrscht\l"
+	.string "hier eigentlich Ruhe…\p"
+	.string "Nur letzte Nacht lag ein dunkles Boot\n"
+	.string "ohne Kennung im Hafen vor Anker.\l"
+	.string "Noch vor dem Morgengrauen war es weg.$"
 
 LilycoveCity_Harbor_Text_SailorFerryAvailable::
-	.string "Die S.S. TIDAL eiert endlich über's Meer.\p"
-	.string "Die Typen in GRAPHITPORT haben wohl doch\n"
-	.string "mal kurz aufgehört zu pennen.\p"
-	.string "Toll, jetzt muss ich mich auch noch\n"
-	.string "wieder bewegen!$"
+	.string "Die S.S. TIDAL fährt endlich wieder!\p"
+	.string "Trotzdem halten wir nachts die Augen\n"
+	.string "offen - hier im Hafen treiben sich\l"
+	.string "manchmal seltsame Gäste herum.$"
