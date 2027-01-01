@@ -441,71 +441,53 @@ MossdeepCity_SpaceCenter_2F_Text_WellTakeCareOfYou:
 	.string "wir dich gleich mit kalt, du Made!$"
 
 MossdeepCity_SpaceCenter_2F_Text_MaxieDontInterfere:
-	.string "Marc: Verpiss dich aus dem Weg!\n"
-	.string "Wag es nicht, dich hier einzumischen!$"
+	.string "MARC: TROY… und {PLAYER}! Immer\n"
+	.string "wieder stellt ihr euch mir in den Weg!$"
 
 MossdeepCity_SpaceCenter_2F_Text_StevenWhyStealRocketFuel:
-	.string "Troy: Team Magma…\p"
-	.string "Was zum Teufel wollt ihr eigentlich\n"
-	.string "mit dem Raketensprit?$"
+	.string "TROY: MARC, genug! GROUDON ist dir\n"
+	.string "bereits entglitten - wozu brauchst du\l"
+	.string "jetzt noch Raketentreibstoff?!$"
 
 MossdeepCity_SpaceCenter_2F_Text_MaxieUseFuelToEruptVolcano:
-	.string "Marc: Fufufu… Weil du so dumm fragst,\n"
-	.string "drück ich's dir jetzt rein.\p"
-	.string "Wir kippen den ganzen Dreck direkt\n"
-	.string "in den Schlotberg!\p"
-	.string "Da Groudon sich verpisst hat, brauchen\n"
-	.string "wir diesen dreckigen Vulkan eh nicht mehr!\p"
-	.string "Wir jagen den Bums mit dem Sprit hoch\n"
-	.string "und lassen alles komplett eskalieren!\p"
-	.string "Das wird ein absolut geisteskrankes\n"
-	.string "Feuerwerk!$"
+	.string "MARC: Weil dieser verfluchte Ruf\n"
+	.string "immer lauter wird!\p"
+	.string "Wenn GROUDON nicht auf mich hört,\n"
+	.string "dann überlade ich den SCHLOTBERG mit\l"
+	.string "Treibstoff und ersticke den Ruf im\l"
+	.string "Feuer der Erde!$"
 
 MossdeepCity_SpaceCenter_2F_Text_StevenAreYouReadyToBattle:
-	.string "Troy: {PLAYER}{KUN}!\n"
-	.string "Hilfst du mir jetzt mal, oder was?\p"
-	.string "Wir nehmen die Spasten jetzt im Duo-Q\n"
-	.string "hops! Hast du Eier?$"
+	.string "TROY: Das würde halb HOENN zerstören!\n"
+	.string "{PLAYER}{KUN}, kämpfst du an meiner\l"
+	.string "Seite gegen MARC und KALLE?$"
 
 MossdeepCity_SpaceCenter_2F_Text_StevenHurryGetReadyQuickly:
-	.string "Troy: Dann beweg deinen Arsch!\n"
-	.string "Mach dich ready, du Lappen!$"
+	.string "TROY: Mach dein Team schnell bereit -\n"
+	.string "uns läuft die Zeit davon!$"
 
 MossdeepCity_SpaceCenter_2F_Text_JustWantToExpandLand:
-	.string "Ich will doch nur…\n"
-	.string "Einfach nur mehr verficktes Land…$"
+	.string "MARC: Ihr begreift nicht, was unter\n"
+	.string "HOENN lauert…!$"
 
 MossdeepCity_SpaceCenter_Text_TabithaDefeat:
-	.string "Sogar mit Boss im Team verkackt…$"
+	.string "KALLE: Unmöglich… Beide gegen uns?!$"
 
 MossdeepCity_SpaceCenter_2F_Text_MaxieWeFailedIsAquaAlsoMisguided:
-	.string "Marc: Wir haben's verkackt, den verdammten\n"
-	.string "Vulkan hochzujagen…\p"
-	.string "Wir haben's verkackt, Groudon zu\n"
-	.string "kontrollieren, nachdem wir es geweckt haben…\p"
-	.string "Ist unser ganzer Plan mit dem Land\n"
-	.string "einfach nur kompletter Bullshit?\p"
-	.string "… … … … … …\n"
-	.string "… … … … … …\p"
-	.string "Wenn…\n"
-	.string "Wenn wir von Team Magma komplett\l"
-	.string "reingeschissen haben…\l"
-	.string "… … … … … …\p"
-	.string "Sind die Spasten von Team Aqua dann\n"
-	.string "genauso lost mit ihrem scheiß Wasser?$"
+	.string "MARC: …Gescheitert. Schon wieder.\p"
+	.string "Wenn nicht einmal GROUDON den Ruf\n"
+	.string "aufhalten konnte… was richtet ADRIAN\l"
+	.string "dann gerade mit der ROTEN KUGEL tief\l"
+	.string "unten im Meer an?!$"
 
 MossdeepCity_SpaceCenter_2F_Text_MaxieWeWillGiveUp:
-	.string "Marc: Verdammter Dreck…\n"
-	.string "Könnt euren Sprit behalten…\p"
-	.string "Ich muss jetzt mal 'ne Runde kiffen\n"
-	.string "und mein Leben überdenken…$"
+	.string "MARC: Rückzug, TEAM MAGMA! Wir lassen\n"
+	.string "den Treibstoff hier - es gibt etwas\l"
+	.string "Wichtigeres aufzuhalten!$"
 
 MossdeepCity_SpaceCenter_2F_Text_StevenThankYouComeSeeMeAtHome:
-	.string "Troy: Puh, das war echt Tryhard-Modus.\n"
-	.string "{PLAYER}{KUN}, danke für's Carrien.\p"
-	.string "Ich hab noch fetten Loot für dich als\n"
-	.string "Belohnung rumliegen.\p"
-	.string "Komm gleich mal bei mir in der Bude\n"
-	.string "vorbei und hol's dir ab.\p"
-	.string "Ach ja, ich wohn gar nicht in Metarost.\n"
-	.string "Meine Villa ist hier auf der Insel.$"
+	.string "TROY: Gute Arbeit, {PLAYER}{KUN}.\p"
+	.string "Aber MARCs Worte gefallen mir nicht…\n"
+	.string "Komm bitte gleich zu meinem Haus in\l"
+	.string "MOOSBACH CITY - ich habe etwas, das\l"
+	.string "du jetzt dringend brauchst.$"

@@ -575,15 +575,13 @@ MtChimney_Text_MaxieDefeat::
 	.string "Berechnungen am SCHLOTBERG?!$"
 
 MtChimney_Text_MaxieYouHaventSeenLastOfMagma::
-	.string "MARC: …Genug. Die Maschine ist\n"
-	.string "instabil - wir ziehen uns zurück.\p"
-	.string "Aber mach dir nichts vor, Kind.\n"
-	.string "Der Ruf aus der Tiefe schweigt nicht,\l"
+	.string "MARC: Denk bloß nicht, das sei das\n"
+	.string "Ende von TEAM MAGMA, {PLAYER},\l"
 	.string "nur weil du mich aufgehalten hast.\p"
 	.string "Selbst ohne den METEORITEN… sobald\n"
-	.string "TEAM MAGMA die ROTE KUGEL in Händen\l"
-	.string "hält, entscheiden wir über HOENNs\l"
-	.string "Zukunft!$"
+	.string "TEAM MAGMA die BLAUE KUGEL vom\l"
+	.string "PYROBERG in Händen hält, entscheiden\l"
+	.string "wir über HOENNs Zukunft!$"
 
 MtChimney_Text_TabithaIntro::
 	.string "Hehehe! Den ganzen Weg bis zum Gipfel\n"

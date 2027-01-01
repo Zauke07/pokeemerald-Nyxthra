@@ -304,10 +304,9 @@ MossdeepCity_SpaceCenter_1F_Text_RocketLaunchDemandsPerfection:
 	.string "rein. Warum? Weil der Grind never stops.$"
 
 MossdeepCity_SpaceCenter_1F_Text_MagmaHaveSightsOnSpaceCenter:
-	.string "Diese Team Magma-NPCs wollen unser\n"
-	.string "Space Center komplett abfucken.\p"
-	.string "Aber wir lassen uns von solchen Losern\n"
-	.string "doch nicht den Start versauen!$"
+	.string "Erst haben unbekannte Späher unsere\n"
+	.string "Messprotokolle ausgespäht - und jetzt\l"
+	.string "droht TEAM MAGMA mit einem Überfall!$"
 
 MossdeepCity_SpaceCenter_1F_Text_FoundThisYouCanHaveIt:
 	.string "Ich bin am Strand rumgepimmelt und hab\n"
@@ -320,10 +319,9 @@ MossdeepCity_SpaceCenter_1F_Text_HoennFamousForMeteorShowers:
 	.string "Spektakel.$"
 
 MossdeepCity_SpaceCenter_1F_Text_MagmaCantStealFuelTakeThis:
-	.string "Team Magma darf uns nicht den Sprit\n"
-	.string "griefen, das wär kompletter Absturz.\p"
-	.string "Ach, bevor ich's vergesse: Nimm diesen\n"
-	.string "ranzigen Stein, den ich gefunden hab.$"
+	.string "TEAM MAGMA darf unseren Raketen-\n"
+	.string "treibstoff auf keinen Fall stehlen!\l"
+	.string "Hier, nimm diesen SONNENSTEIN!$"
 
 MossdeepCity_SpaceCenter_1F_Text_CantStrollOnBeachWithMagma:
 	.string "Solange Team Magma hier rumcampt, kann\n"
@@ -353,75 +351,55 @@ MossdeepCity_SpaceCenter_1F_Text_MagmaWantsToSpoilMyDream:
 	.string "Nicht mit mir, ihr Bastarde!$"
 
 MossdeepCity_SpaceCenter_1F_Text_StevenMagmaCantBeAllowedToTakeFuel:
-	.string "Troy: Yo {PLAYER}{KUN}, hast du den\n"
-	.string "peinlichen Drohbrief gelesen?\p"
-	.string "Team Magma will hier den\n"
-	.string "Raketensprit abziehen.\p"
-	.string "Kein Plan, was die Loser damit\n"
-	.string "wollen, aber das geht nicht.\p"
-	.string "Ich campe hier noch kurz und\n"
-	.string "behalte die Spasten im Auge.\p"
-	.string "Geh du mal die Stadt abchecken\n"
-	.string "und nerv mich nicht.$"
+	.string "TROY: {PLAYER}{KUN}! Du kommst genau\n"
+	.string "rechtzeitig.\p"
+	.string "TEAM MAGMA will den Raketentreibstoff\n"
+	.string "stehlen - komm schnell mit nach oben!$"
 
 MossdeepCity_SpaceCenter_1F_Text_Grunt3Intro:
-	.string "Wie angekündigt: Wir ziehen jetzt den\n"
-	.string "Sprit ab, ihr Lappen!$"
+	.string "Halt! TEAM MAGMA übernimmt das\n"
+	.string "RAUMFAHRTZENTRUM!$"
 
 MossdeepCity_SpaceCenter_1F_Text_Grunt3Defeat:
-	.string "Scheiße, mein Tank ist leer…$"
+	.string "Urgh… schon wieder geschlagen!$"
 
 MossdeepCity_SpaceCenter_1F_Text_Grunt3PostBattle:
-	.string "Fühl dich nicht krass, nur weil du mich\n"
-	.string "weggeluckt hast, du Hurensohn!$"
+	.string "Oben wartet MARC bereits auf den\n"
+	.string "Treibstoff!$"
 
 MossdeepCity_SpaceCenter_1F_Text_Grunt1Intro:
-	.string "Wir haben den Brief geschrieben! Also\n"
-	.string "heult nicht, wir haben euch gewarnt!$"
+	.string "Niemand kommt die Treppe hinauf!$"
 
 MossdeepCity_SpaceCenter_1F_Text_Grunt1Defeat:
-	.string "Fick mein Leben…\n"
-	.string "Wir hätten einfach reinpushen sollen…$"
+	.string "Mist… meine POKéMON sind am Ende…$"
 
 MossdeepCity_SpaceCenter_1F_Text_Grunt1PostBattle:
-	.string "Ja, ist ja gut! Nächstes Mal kommen wir\n"
-	.string "ohne Ansage und boxen euch direkt weg.$"
+	.string "Selbst wenn du mich besiegst - oben\n"
+	.string "sind wir in der Überzahl!$"
 
 MossdeepCity_SpaceCenter_1F_Text_Grunt4Intro:
-	.string "Wir looten hier gleich den kompletten\n"
-	.string "Treibstoff aus dem Lager!\p"
-	.string "Wir lassen keinen einzigen Tropfen für\n"
-	.string "euch Opfer übrig!$"
+	.string "Stehen bleiben! Dieser Gang gehört\n"
+	.string "TEAM MAGMA!$"
 
 MossdeepCity_SpaceCenter_1F_Text_Grunt4Defeat:
-	.string "Ey, hast du 'nen Schluck Sprit für mich?\n"
-	.string "Nur einen kleinen Becher, bitte!$"
+	.string "Unmöglich… so stark?!$"
 
 MossdeepCity_SpaceCenter_1F_Text_Grunt4PostBattle:
-	.string "Was wir mit dem ganzen Treibstoff wollen?\p"
-	.string "Frag mich doch nicht! Unser Boss da oben\n"
-	.string "hat sich den Scheiß ausgedacht!$"
+	.string "MARC wird den SCHLOTBERG wieder zum\n"
+	.string "Ausbruch bringen!$"
 
 MossdeepCity_SpaceCenter_1F_Text_Grunt2Intro:
-	.string "Unser Boss hat gesagt, ich soll hier\n"
-	.string "campen und jeden abknallen, der durchwill!$"
+	.string "Wir lassen uns von einem Kind nicht\n"
+	.string "aufhalten!$"
 
 MossdeepCity_SpaceCenter_1F_Text_Grunt2Defeat:
-	.string "AAARGH! KOMPLETT REINGEINTET!$"
+	.string "Grrr… das gibt Ärger von MARC…$"
 
 MossdeepCity_SpaceCenter_1F_Text_Grunt2PostBattle:
-	.string "Digga, sag meinem Boss, dass ich nicht\n"
-	.string "afk war. Ich hab echt getryhardet…\l"
-	.string "… bis zum bitteren Ende…$"
+	.string "Geh nur hoch - MARC und KALLE warten!$"
 
 MossdeepCity_SpaceCenter_1F_Text_MagmaIntentToStealNotice:
-	.string "Was ist das?\n"
-	.string "Ein peinlicher Erpresserbrief?\p"
-	.string "“An die Nerds vom Space Center:\n"
-	.string "Was geht? Uns geht's super.\p"
-	.string "Wir kommen demnächst vorbei und rippen\n"
-	.string "euren Raketentreibstoff.\p"
-	.string "Heult leise und versucht nicht, uns\n"
-	.string "aufzuhalten. Wir nehmen den Shit eh mit.\p"
-	.string "Mehr Land, weniger Wasser, blablabla!\n"
-	.string "                             Team Magma”$"
+	.string "Ein Bekennerschreiben an der Wand:\p"
+	.string "“Wir holen uns den Raketentreibstoff,\n"
+	.string "um HOENNs Gleichgewicht zu erzwingen.\l"
+	.string "- TEAM MAGMA”$"

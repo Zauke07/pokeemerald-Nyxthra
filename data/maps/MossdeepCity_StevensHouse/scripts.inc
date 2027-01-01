@@ -148,68 +148,55 @@ MossdeepCity_StevensHouse_EventScript_DiveItemBall::
 	end
 
 MossdeepCity_StevensHouse_Text_YouveEarnedHMDive:
-	.string "Troy: {PLAYER}{KUN}…\p"
-	.string "Wie du siehst, ist hier nicht viel los,\n"
-	.string "aber das ist meine Bude.\p"
-	.string "Danke für den ganzen kranken Grind,\n"
-	.string "den du bisher abgeliefert hast.\p"
-	.string "Hier ist ein kleines Dankeschön von mir.\n"
-	.string "Das ist die VM Taucher.\p"
-	.string "Sei nicht schüchtern - du hast dir das\n"
-	.string "Teil echt verdient, du Maschine.$"
+	.string "TROY: {PLAYER}{KUN}… Danke für deine\n"
+	.string "Hilfe im RAUMFAHRTZENTRUM.\p"
+	.string "MARC ist aufgehalten, doch ADRIAN hat\n"
+	.string "das Tauchboot und die ROTE KUGEL.\p"
+	.string "Nimm diese VM - VM08 TAUCHER. Nur\n"
+	.string "damit erreichst du die Tiefsee.$"
 
 MossdeepCity_StevensHouse_Text_ExplainDive:
-	.string "Troy: Wenn du mit Surfer unterwegs bist,\n"
-	.string "achte auf die dunklen Flecken im Wasser.\p"
-	.string "Benutz Taucher, wenn das Wasser so tief\n"
-	.string "ist. Dann sinkst du direkt zum Grund.\p"
-	.string "Wenn du wieder hoch willst, drück einfach\n"
-	.string "nochmal Taucher.\p"
-	.string "Aber pass auf, an manchen Stellen kannst\n"
-	.string "du nicht auftauchen und gehst vielleicht\l"
-	.string "jämmerlich drauf.$"
+	.string "TROY: Achte beim Surfen auf tiefdunkle\n"
+	.string "Stellen im Wasser und nutze TAUCHER,\l"
+	.string "um zum Meeresgrund hinabzutauchen.\p"
+	.string "Um wieder aufzutauchen, setze TAUCHER\n"
+	.string "erneut an einer freien Stelle ein.$"
 
 MossdeepCity_StevensHouse_Text_UnderwateCavernBetweenMossdeepSootopolis:
-	.string "Troy: Angeblich gibt’s zwischen Moosbach\n"
-	.string "und Xeneroville 'ne Unterwasserhöhle.\p"
-	.string "Du weißt schon, die, die Kapitän Brigg\n"
-	.string "mit seinem U-Boot gefunden hat.\l"
-	.string "Ziemlich kranker Scheiß.$"
+	.string "TROY: Zwischen MOOSBACH CITY und\n"
+	.string "XENEROVILLE liegt die TIEFSEEHÖHLE,\l"
+	.string "die KPT. BRIGG entdeckt hat.\p"
+	.string "Dort unten schlägt der Ruf am\n"
+	.string "stärksten - beeil dich, {PLAYER}{KUN}!$"
 
 MossdeepCity_StevensHouse_Text_TakeBallContainingBeldum:
-	.string "{PLAYER} checkt den Pokéball.\p"
-	.string "Da hockt ein {STR_VAR_1} drin.\p"
-	.string "Willst du dir den Loot gönnen?$"
+	.string "{PLAYER} betrachtet den POKéBALL.\n"
+	.string "Darin ruht ein {STR_VAR_1}.\p"
+	.string "Möchtest du es mitnehmen?$"
 
 MossdeepCity_StevensHouse_Text_ObtainedBeldum:
-	.string "{PLAYER} hat sich das {STR_VAR_1} geschnappt.$"
+	.string "{PLAYER} erhält {STR_VAR_1}!$"
 
 MossdeepCity_StevensHouse_Text_NoSpaceForAnotherMon:
-	.string "Dein Team ist voll, du Noob.\n"
-	.string "Wo soll das Vieh denn noch hin?$"
+	.string "Dein Team ist voll. Schaffe erst Platz\n"
+	.string "in deinem Team.$"
 
 MossdeepCity_StevensHouse_Text_LeftPokeBallWhereItWas:
-	.string "{PLAYER} hat den Pokéball liegen lassen.\n"
-	.string "Ehre genommen.$"
+	.string "{PLAYER} lässt den POKéBALL auf dem\n"
+	.string "Tisch liegen.$"
 
 MossdeepCity_StevensHouse_Text_LetterFromSteven:
-	.string "Das ist ein Brief.\p"
-	.string "… … … … … …\p"
-	.string "An {PLAYER}{KUN}…\p"
-	.string "Ich bin mal kurz AFK, um mich selbst zu\n"
-	.string "finden und auf der Straße zu trainieren.\p"
-	.string "Werde erst mal nicht nach Hause kommen.\p"
-	.string "Tu mir mal einen Gefallen:\n"
-	.string "Nimm den Pokéball auf dem Tisch mit.\p"
-	.string "Da drin ist ein {STR_VAR_1}, mein absolutes\n"
-	.string "Lieblings-Viech.\p"
-	.string "Ich zähl auf dich.\p"
-	.string "Hoffentlich kreuzen sich unsere Wege\n"
-	.string "nochmal, du Legende.\p"
-	.string "Troy Trumm$"
+	.string "Ein Brief von TROY liegt hier.\p"
+	.string "“An {PLAYER}{KUN}…\p"
+	.string "Ich breche auf, um die Spuren dieses\n"
+	.string "Rufs auch jenseits von HOENN zu\l"
+	.string "verfolgen.\p"
+	.string "Nimm bitte das {STR_VAR_1} auf dem Tisch\n"
+	.string "mit - es gehört dir. Wir sehen uns\l"
+	.string "wieder, sobald die Zeit reif ist.\p"
+	.string "TROY TRUMM”$"
 
 MossdeepCity_StevensHouse_Text_CollectionOfRareRocks:
-	.string "Das ist eine Sammlung von seltenen\n"
-	.string "Steinen, die Troy irgendwo\l"
-	.string "aufgesammelt hat.$"
+	.string "Eine sorgfältig geordnete Sammlung\n"
+	.string "seltener Steine und Mineralien.$"
 
