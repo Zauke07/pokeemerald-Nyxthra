@@ -87,76 +87,62 @@ AquaHideout_B2F_EventScript_Grunt8::
 	end
 
 AquaHideout_B2F_Text_MattIntro::
-	.string "Hehehe……\p"
-	.string "Schon hier angekommen? Wir haben dich\n"
-	.string "wohl echt unterschätzt, du kleiner Wurm!\p"
-	.string "Aber hier ist Endstation!\p"
-	.string "Ich spiel in einer ganz anderen Liga als\n"
-	.string "die Versager, die du bisher besiegt hast.\p"
-	.string "Ich schinde keine Zeit.\n"
-	.string "Ich werd dich einfach pulverisieren!$"
+	.string "WOLFGANG: Hehehe… Bis ganz nach unten\n"
+	.string "durchgekämpft? Wir haben dich wohl\l"
+	.string "unterschätzt!\p"
+	.string "Aber hier ist Endstation! Ich halte\n"
+	.string "dich auf - und schlage dich direkt\l"
+	.string "zurück!$"
 
 AquaHideout_B2F_Text_MattDefeat::
-	.string "Hehehe……\n"
-	.string "Na toll, jetzt hab ich auch abgekackt……$"
+	.string "WOLFGANG: Hehehe… Was für eine Wucht!$"
 
 AquaHideout_B2F_Text_OurBossGotThroughHisPreparations::
-	.string "Hehehe!\p"
-	.string "Während ich dich ein bisschen verprügelt\n"
-	.string "habe, ist unser BOSS fertig geworden!$"
+	.string "WOLFGANG: Hehehe! Zu spät!\p"
+	.string "Während wir gekämpft haben, hat ADRIAN\n"
+	.string "das Tauchboot klargemacht!$"
 
 AquaHideout_B2F_Text_MattPostBattle::
-	.string "Hehehe!\p"
-	.string "Der BOSS ist schon längst auf dem Weg\n"
-	.string "zu einer Höhle tief unter dem Meer!\p"
-	.string "Wenn du ihn jagen willst, musst du die\n"
-	.string "ganze verdammte See vor SEEGRASULB\l"
-	.string "CITY absuchen.\p"
-	.string "Aber ob du da was findest?\n"
-	.string "Hehehe! Träum weiter!$"
+	.string "WOLFGANG: ADRIAN taucht bereits hinab\n"
+	.string "zur TIEFSEEHÖHLE, dorthin, wo der Ruf\l"
+	.string "am lautesten schlägt!\p"
+	.string "Wenn du ihn aufhalten willst, such die\n"
+	.string "gesamte See vor SEEGRASULB ab - aber\l"
+	.string "ohne Tauchgang findest du nichts!$"
 
 AquaHideout_B2F_Text_Grunt4Intro::
-	.string "Wahaha! Ich hab mir schon den Arsch\n"
-	.string "abgewartet! Du schuldest mir auch\l"
-	.string "einen Kampf, du Nervensäge!$"
+	.string "Endlich! Ich habe hier unten gewartet,\n"
+	.string "um Eindringlinge abzufangen!$"
 
 AquaHideout_B2F_Text_Grunt4Defeat::
-	.string "Erst ewig gewartet……\n"
-	.string "Und dann direkt kassiert……$"
+	.string "So lange gewartet - und so schnell\n"
+	.string "geschlagen…$"
 
 AquaHideout_B2F_Text_Grunt4PostBattle::
-	.string "BOSS……\n"
-	.string "Reicht das als Ablenkung?$"
+	.string "ADRIAN… hoffentlich hat die Zeit\n"
+	.string "gereicht!$"
 
 AquaHideout_B2F_Text_Grunt6Intro::
-	.string "Teleporter-Felder! Der ganze Stolz\n"
-	.string "unseres Verstecks!\p"
-	.string "Du hast doch keinen Plan mehr, wo\n"
-	.string "oben und unten ist, oder?\p"
-	.string "Den Gegner verwirren und mürbe machen,\n"
-	.string "und dann bumm! Das ist unser Plan!$"
+	.string "Unsere Teleporter-Felder sollen jeden\n"
+	.string "Eindringling im Kreis schicken - und\l"
+	.string "hier fange ich dich ab!$"
 
 AquaHideout_B2F_Text_Grunt6Defeat::
-	.string "Was ist los mit dir?\n"
-	.string "Du bist ja gar nicht am Ende!$"
+	.string "Du lässt dich davon gar nicht aus der\n"
+	.string "Ruhe bringen?!$"
 
 AquaHideout_B2F_Text_Grunt6PostBattle::
-	.string "Wo du es sagst…… Ich weiß nicht mal\n"
-	.string "mehr, wo ich den MEISTERBALL hingepfeffert\l"
-	.string "habe.\p"
-	.string "Wenn ich den verliere, reißt mir der BOSS\n"
-	.string "den Arsch bis zu den Ohren auf……$"
+	.string "Mist… jetzt weiß ich selbst nicht\n"
+	.string "mehr, hinter welchem Teleporter der\l"
+	.string "MEISTERBALL liegt…$"
 
 AquaHideout_B2F_Text_Grunt8Intro::
-	.string "Als ich bei TEAM AQUA angefangen habe,\n"
-	.string "musste ich erst mal diesen Mist mit den\l"
-	.string "Teleportern auswendig lernen.$"
+	.string "Seit ich bei TEAM AQUA bin, musste ich\n"
+	.string "jedes einzelne Teleporter-Feld lernen!$"
 
 AquaHideout_B2F_Text_Grunt8Defeat::
-	.string "Ich war zu sehr damit beschäftigt, über\n"
-	.string "diese blöden Felder nachzudenken……$"
+	.string "Ich war im Kopf noch bei den Feldern…$"
 
 AquaHideout_B2F_Text_Grunt8PostBattle::
-	.string "Ich sollte wohl eher mal lernen, wie man\n"
-	.string "richtig kämpft und nicht nur doof in der\l"
-	.string "Gegend rumsteht……$"
+	.string "Nach dieser Niederlage sollte ich wohl\n"
+	.string "lieber wieder Kämpfen trainieren…$"

@@ -125,99 +125,91 @@ MagmaHideout_4F_EventScript_Tabitha::
 	end
 
 MagmaHideout_4F_Text_Grunt11Intro:
-	.string "Ich will GROUDON auch sehen, aber sie\n"
-	.string "lassen mich nicht mal einen Blick drauf werfen…\p"
-	.string "Das frustriert mich total.\p"
-	.string "Oh nein!\n"
-	.string "Ich hab was über GROUDON ausgeplaudert!$"
+	.string "Ich will GROUDON auch endlich sehen,\n"
+	.string "aber niemand lässt mich näher heran…\p"
+	.string "Moment - ich hätte den Namen gar\n"
+	.string "nicht verraten dürfen!$"
 
 MagmaHideout_4F_Text_Grunt11Defeat:
-	.string "Ohne einen ruhigen Kopf kann man\n"
-	.string "wohl einfach nicht gewinnen…$"
+	.string "Mist… ich war viel zu nervös…$"
 
 MagmaHideout_4F_Text_Grunt11PostBattle:
-	.string "Ich frag mich, ob GROUDON überhaupt einen Schwanz hat?$"
+	.string "Da tief in der Lava spürt man die\n"
+	.string "Hitze bis in die Knochen…$"
 
 MagmaHideout_4F_Text_Grunt12Intro:
-	.string "Fuhahaha!\n"
-	.string "Bald! Sehr bald!\l"
-	.string "Dann erreichen wir unser großes Ziel!$"
+	.string "Fuhahaha! Gleich ist es so weit!\n"
+	.string "MARC bringt den Ruf endlich zum\l"
+	.string "Schweigen!$"
 
 MagmaHideout_4F_Text_Grunt12Defeat:
-	.string "Grrr…\n"
-	.string "So weit gekommen, und dann das?$"
+	.string "Grrr… So weit gekommen und dann das?!$"
 
 MagmaHideout_4F_Text_Grunt12PostBattle:
-	.string "MAXIE, Sir!\n"
-	.string "Ein Eindringling ist auf dem Weg zu dir!$"
+	.string "MARC, Sir! Ein Eindringling ist auf\n"
+	.string "dem Weg zur Kammer!$"
 
 MagmaHideout_4F_Text_Grunt13Intro:
-	.string "Du bist noch nicht fertig!\n"
-	.string "An mir kommst du nicht so leicht vorbei!$"
+	.string "Halt! An mir kommst du nicht vorbei!$"
 
 MagmaHideout_4F_Text_Grunt13Defeat:
-	.string "War ich echt so leicht umzuhauen?$"
+	.string "Unmöglich… du bist viel zu stark!$"
 
 MagmaHideout_4F_Text_Grunt13PostBattle:
-	.string "K-komm schon, noch ein Kampf…$"
+	.string "Selbst wenn du mich schlägst - MARC\n"
+	.string "ist längst bei GROUDON…$"
 
 MagmaHideout_4F_Text_TabithaIntro:
-	.string "Hehehe!\n"
-	.string "Du bist bis hier gekommen, also sag ich's dir!\p"
-	.string "Genau!\n"
-	.string "Da vorne schläft GROUDON!\p"
-	.string "MAXIE ist erst vor ein paar Sekunden\n"
-	.string "zu GROUDON gegangen!\p"
-	.string "Es wird gleich aufwachen!\n"
-	.string "Hehe! Hehehe!$"
+	.string "KALLE: Hehehe… Du bist also durch das\n"
+	.string "ganze Versteck bis hierher gekommen!\p"
+	.string "Tief dort vorn ruht GROUDON - und\n"
+	.string "MARC steht bereits mit der BLAUEN\l"
+	.string "KUGEL vor ihm!\p"
+	.string "Keine Sekunde länger halte ich mich\n"
+	.string "zurück - du kommst hier nicht durch!$"
 
 MagmaHideout_4F_Text_TabithaDefeat:
-	.string "Schon wieder erledigt…\n"
-	.string "Hehe…$"
+	.string "KALLE: Schon wieder geschlagen…\n"
+	.string "aber es ist ohnehin zu spät!$"
 
 MagmaHideout_4F_Text_TabithaPostBattle:
-	.string "…Während du dich hier mit mir aufgehalten hast,\n"
-	.string "hat MAXIE GROUDON längst geweckt…$"
+	.string "KALLE: Hörst du das Beben?! MARC hat\n"
+	.string "GROUDON bereits geweckt…$"
 
 MagmaHideout_4F_Text_MaxieAwakenGroudon:
-	.string "MAXIE: GROUDON…\p"
-	.string "Nichts konnte dich aus deinem\n"
-	.string "Schlaf im Magma wecken…\p"
-	.string "Doch diesen BLAUEN ORB hast du gesucht.\n"
-	.string "Oder nicht?\p"
-	.string "Ich habe dir den BLAUEN ORB gebracht.\n"
-	.string "Sein Glanz soll dich erwecken!\p"
-	.string "Und zeig mir…\n"
-	.string "Zeig mir die ganze Macht, die in dir steckt!$"
+	.string "MARC: GROUDON…\p"
+	.string "Jahrhunderte lang hat dich nichts aus\n"
+	.string "deinem Schlaf im Magma gerissen…\p"
+	.string "Doch der Ruf über HOENN wird immer\n"
+	.string "stärker - und ich habe die BLAUE KUGEL\l"
+	.string "vom PYROBERG gebracht, um dich zu\l"
+	.string "wecken und zu lenken!\p"
+	.string "Erwache, GROUDON - zeig mir deine\n"
+	.string "uralte Macht!$"
 
 MagmaHideout_4F_Text_MaxieGroudonWhatsWrong:
-	.string "MAXIE: GROUDON!\n"
-	.string "Was ist los?\p"
-	.string "War der BLAUE ORB nicht der Schlüssel?\p"
-	.string "GROUDON!\n"
-	.string "Wohin bist du verschwunden…$"
+	.string "MARC: GROUDON! Was geschieht hier?!\p"
+	.string "Reagiert die BLAUE KUGEL nicht auf\n"
+	.string "meinen Befehl?!\p"
+	.string "GROUDON! Wohin brichst du aus?!$"
 
 MagmaHideout_4F_Text_MaxieOhItWasYou:
-	.string "MAXIE: Oh, also warst du das?\p"
-	.string "Ich habe dich schon öfter gesehen,\n"
-	.string "wie du ungefragt herumgeschnüffelt hast…\p"
-	.string "Jetzt ist klar!\n"
-	.string "Du hast also einen billigen Trick abgezogen!$"
+	.string "MARC: Du schon wieder, {PLAYER}…\p"
+	.string "Erst der SCHLOTBERG, und jetzt drängst\n"
+	.string "du bis ins Herz unseres Verstecks vor!\p"
+	.string "Für dieses Chaos wirst du mir jetzt\n"
+	.string "Rede und Antwort stehen!$"
 
 MagmaHideout_4F_Text_MaxieDefeat:
-	.string "Was macht dich so gut im Umgang mit\n"
-	.string "POKéMON?$"
+	.string "Unfassbar… Selbst in diesem Moment\n"
+	.string "wankst du keinen Schritt…$"
 
 MagmaHideout_4F_Text_MaxieImGoingAfterGroudon:
-	.string "MAXIE: Es muss einen Grund geben,\n"
-	.string "warum GROUDON geflohen ist…\p"
-	.string "Das willst du mir doch sagen,\n"
-	.string "oder?\p"
-	.string "… … … … … …\n"
-	.string "… … … … … …\p"
-	.string "Hmph…\n"
-	.string "Du glaubst, ich hätte das nicht selbst erkannt?\p"
-	.string "Ohne GROUDON gibt es keinen Grund mehr\n"
-	.string "für diesen verfluchten Vulkan.\p"
-	.string "Ich gehe GROUDON nach. Also\n"
-	.string "trennen sich unsere Wege hier!$"
+	.string "MARC: Es gibt nur eine Erklärung,\n"
+	.string "warum GROUDON sich mir entzogen hat…\p"
+	.string "Die BLAUE KUGEL war nicht dafür\n"
+	.string "bestimmt, GROUDON zu bändigen… und\l"
+	.string "der Ruf hat es völlig aus dem Takt\l"
+	.string "gebracht.\p"
+	.string "Ohne GROUDON hält mich nichts mehr in\n"
+	.string "diesem Vulkan. Ich folge seiner Spur!$"

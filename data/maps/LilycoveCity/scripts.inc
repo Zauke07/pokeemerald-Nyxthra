@@ -4736,126 +4736,106 @@ LilycoveCity_EventScript_DontKnowAboutBerryBlender::
 	return
 
 LilycoveCity_Text_MayShoppingLetsBattle::
-	.string "{COLOR RIVAL_CLR}{RIVAL}: Oh, hey……\n"
-	.string "{PLAYER}{KUN}, bist du auch auf Shopping-Tour?\p"
-	.string "Ich hab mir haufenweise PUPPEN und\n"
-	.string "POSTER gegönnt.\p"
-	.string "Natürlich hab ich auch massig POKéMON\n"
-	.string "gefangen und ziehe sie richtig stramm.\p"
-	.string "Ehrlich gesagt frag ich mich, ob du deine\n"
-	.string "Viecher überhaupt im Griff hast.\p"
-	.string "Lass mal kämpfen, damit ich sehen kann,\n"
-	.string "ob du deine POKéMON nur ausführst oder\l"
-	.string "wirklich trainierst!{COLOR DARK_GRAY}$"
+	.string "{COLOR RIVAL_CLR}{RIVAL}: Oh, {PLAYER}{KUN}! Gut, dass\n"
+	.string "ich dich hier vorm EINKAUFSZENTRUM\l"
+	.string "treffe!\p"
+	.string "Die Gerüchte über TEAM AQUA in der\n"
+	.string "Bucht und den PYROBERG machen mich\l"
+	.string "echt nervös…\p"
+	.string "Lass uns kurz kämpfen - ich will\n"
+	.string "wissen, ob wir beide bereit für das\l"
+	.string "sind, was jetzt kommt!{COLOR DARK_GRAY}$"
 
 LilycoveCity_Text_MayNotRaisingPokemon::
-	.string "{COLOR RIVAL_CLR}{RIVAL}: Äh, warum nicht? {PLAYER}{KUN}, hast du\n"
-	.string "etwa Schiss oder deine POKéMON vernach-\l"
-	.string "lässigt?\p"
-	.string "Das ist ja mal 'ne echt schwache Leistung\n"
-	.string "als TRAINER……{COLOR DARK_GRAY}$"
+	.string "{COLOR RIVAL_CLR}{RIVAL}: Schon gut - sag Bescheid,\n"
+	.string "sobald dein Team bereit ist!{COLOR DARK_GRAY}$"
 
 LilycoveCity_Text_MayBattleMe::
-	.string "{COLOR RIVAL_CLR}{RIVAL}: Jetzt komm schon, kämpf gegen\n"
-	.string "mich! Ich will deine Gurkentruppe sehen!{COLOR DARK_GRAY}$"
+	.string "{COLOR RIVAL_CLR}{RIVAL}: Na, bereit für unseren\n"
+	.string "Kampf, {PLAYER}{KUN}?{COLOR DARK_GRAY}$"
 
 LilycoveCity_Text_MayWontBeBeaten::
-	.string "{COLOR RIVAL_CLR}{RIVAL}: Meine POKéMON lassen sich von\n"
-	.string "deinem Haufen sicher nicht abziehen!{COLOR DARK_GRAY}$"
+	.string "{COLOR RIVAL_CLR}{RIVAL}: Diesmal halte ich voll\n"
+	.string "dagegen - los geht's!{COLOR DARK_GRAY}$"
 
 LilycoveCity_Text_MayDefeat::
-	.string "…… …… …… ……\p"
-	.string "Ich erinner mich noch an unseren Kampf\n"
-	.string "auf ROUTE 103, {PLAYER}{KUN}.\p"
-	.string "Anscheinend hat dir die Abreibung damals\n"
-	.string "damals geholfen, so krass zu werden, was?$"
+	.string "… … … …\p"
+	.string "Ich muss an unseren allerersten Kampf\n"
+	.string "auf ROUTE 103 denken, {PLAYER}{KUN}.\p"
+	.string "Du bist unglaublich stark geworden.$"
 
 LilycoveCity_Text_MayGoingBackToLittleroot::
-	.string "{COLOR RIVAL_CLR}{RIVAL}: Ich werd wohl bald wieder nach\n"
-	.string "WURZELHEIM abhauen.\p"
-	.string "Ich hab genug POKéMON im Sack und mein\n"
-	.string "POKéDEX sieht top aus. Das muss ich\l"
-	.string "meinem Dad unter die Nase reiben.{COLOR DARK_GRAY}$"
+	.string "{COLOR RIVAL_CLR}{RIVAL}: Ich kehre erst mal nach\n"
+	.string "WURZELHEIM zurück und berichte meinem\l"
+	.string "Vater, was ich unterwegs gesehen habe.{COLOR DARK_GRAY}$"
 
 LilycoveCity_Text_MayYouGoingToCollectBadges::
-	.string "{PLAYER}{KUN}, was hast du jetzt vor?\p"
-	.string "Willst du echt alle ORDEN sammeln und die\n"
-	.string "POKéMON LIGA stressen?\p"
-	.string "Während du dich abmühst, mach ich meinen\n"
-	.string "POKéDEX fertig. Ich bin eh schneller!\p"
-	.string "Man sieht sich!$"
+	.string "Pass auf dich auf, {PLAYER}{KUN} -\n"
+	.string "egal ob du die LIGA anpeilst oder\l"
+	.string "TEAM AQUA verfolgst. Bis bald!$"
 
 LilycoveCity_Text_BrendanShoppingLetsBattle::
-	.string "{COLOR RIVAL_CLR}{RIVAL}: Oh, hey, {PLAYER}.\p"
-	.string "Ich erledige gerade Kram für meinen Dad.\n"
-	.string "Und nein, ich kauf hier keine PUPPEN!\p"
-	.string "Egal, ist ja schon 'ne Weile her.\p"
-	.string "Bock auf 'ne Abreibung? Mal sehen, wer\n"
-	.string "seine Viecher besser im Griff hat.{COLOR DARK_GRAY}$"
+	.string "{COLOR RIVAL_CLR}{RIVAL}: Hey, {PLAYER}! Schön, dich\n"
+	.string "in SEEGRASULB CITY zu sehen.\p"
+	.string "In der Bucht wimmelt es von TEAM AQUA,\n"
+	.string "und alle reden vom PYROBERG…\p"
+	.string "Bevor es ernst wird, lass uns noch\n"
+	.string "einmal unsere Teams messen!{COLOR DARK_GRAY}$"
 
 LilycoveCity_Text_BrendanNoConfidence::
-	.string "{COLOR RIVAL_CLR}{RIVAL}: Was ist los? Hast du keine Eier\n"
-	.string "in der Hose für 'nen echten Kampf?{COLOR DARK_GRAY}$"
+	.string "{COLOR RIVAL_CLR}{RIVAL}: Kein Stress - sprich mich\n"
+	.string "einfach an, wenn du bereit bist.{COLOR DARK_GRAY}$"
 
 LilycoveCity_Text_BrendanDefeat::
-	.string "Hmpf……\n"
-	.string "Du hast deine Viecher echt gut getrimmt.\p"
-	.string "Das wurmt mich jetzt schon ein bisschen,\n"
-	.string "wo ich doch viel länger dabei bin……$"
+	.string "Stark… Du und deine POKéMON seid\n"
+	.string "wirklich kaum noch aufzuhalten.$"
 
 LilycoveCity_Text_MovedLootIntoHideoutToday::
-	.string "Fufufu……\p"
-	.string "Heute haben wir noch mehr Diebesgut in\n"
-	.string "unser Versteck geschleppt……\p"
-	.string "W-wer bist du?! Verpiss dich!\n"
-	.string "Ich hab nur Selbstgespräche geführt!$"
+	.string "Fufufu… Die letzten Vorräte sind\n"
+	.string "endlich im Versteck verstaut…\p"
+	.string "H-he! Wer bist du?! Verschwind -\n"
+	.string "hier gibt es nichts zu sehen!$"
 
 LilycoveCity_Text_DontGoNearCaveInCove::
-	.string "He, du Blage!\p"
-	.string "Bleib bloß weg von der Höhle in der Bucht!\p"
-	.string "Warum? Weil ich es sage! Ich bin hier\n"
-	.string "der Erwachsene, also zisch ab!$"
+	.string "Halt! Bleib weg von der Höhle in der\n"
+	.string "Bucht - Sperrgebiet von TEAM AQUA!$"
 
 LilycoveCity_Text_GetLostMessingUpTraining::
-	.string "Häh? Was willst du hier glotzen?\p"
-	.string "Du störst unser Training, also zieh\n"
-	.string "Leine, bevor es knallt!$"
+	.string "Weitergehen! Du störst unsere Wache\n"
+	.string "an der Bucht!$"
 
 LilycoveCity_Text_ContestHallSign::
 	.string "WETTBEWERBS-HALLE\n"
-	.string "“Wo Leute ihre POKéMON unnötig stylen!”$"
+	.string "“Treffpunkt für Trainer und ihre\l"
+	.string "POKéMON.”$"
 
 LilycoveCity_Text_HarborSignUnderConstruction::
-	.string "HAFEN VON SEEGRASULB CITY\p"
-	.string "“Die Fähre S.S. TIDAL wird in GRAPHITPORT\n"
-	.string "zusammengezimmert. Nerv nicht!”$"
+	.string "HAFEN VON SEEGRASULB CITY\n"
+	.string "“Fährbetrieb startet bald.”$"
 
 LilycoveCity_Text_MoveDeletersHouseSign::
 	.string "HAUS DES ATTACKEN-VERLERNERS\p"
 	.string "“Ich lösche den Müll in deinem Kopf.”$"
 
 LilycoveCity_Text_CitySign::
-	.string "SEEGRASULB CITY\p"
-	.string "“Hier endet das Land und der ganze\n"
-	.string "Mist wird ins Meer gespült.”$"
+	.string "SEEGRASULB CITY\n"
+	.string "“Wo das Land endet und das weite Meer\l"
+	.string "beginnt.”$"
 
 LilycoveCity_Text_ChanceToDoBigThings::
-	.string "Ich bin nur ein RÜPEL, also hab ich keinen\n"
-	.string "Plan, was der BOSS eigentlich will…\p"
-	.string "Aber bei TEAM AQUA krieg ich wenigstens\n"
-	.string "die Chance, mal so richtig Randale zu\l"
-	.string "machen!\p"
-	.string "W-wer bist du?! Hast du mich belauscht?!\n"
-	.string "Zisch ab!$"
+	.string "Ich weiß nicht genau, was ADRIAN tief\n"
+	.string "unten im Meer sucht… aber seit diesem\l"
+	.string "Ruf steht die ganze Bucht unter Strom!\p"
+	.string "W-warte, hast du mich belauscht?!\n"
+	.string "Zieh ab!$"
 
 LilycoveCity_Text_IfWorldBecomesOurs::
-	.string "Wenn diese ganze verdammte Welt uns\n"
-	.string "gehört, wird's den POKéMON auch besser\l"
-	.string "gehen. Sagen die Bosse jedenfalls.$"
+	.string "ADRIAN sagt, wir müssen das Meer\n"
+	.string "schützen, bevor jemand anderes diese\l"
+	.string "uralte Kraft missbraucht…$"
 
 LilycoveCity_Text_WailmerLeapOutOfWater::
-	.string "Da! WAILMER!\n"
-	.string "Spring gefälligst aus dem Wasser!$"
+	.string "WAILMER! Haltet die Fahrrinne dicht!$"
 
 LilycoveCity_Text_ContestHallInTown::
 	.string "Hier in der Stadt gibt's 'ne WETTBEWERBS-\n"
@@ -4866,8 +4846,9 @@ LilycoveCity_Text_ContestHallInTown::
 	.string "lauter Aufregung!$"
 
 LilycoveCity_Text_StrangeCaveInCove::
-	.string "Hast du diese schräge Höhle in der Bucht\n"
-	.string "am Stadtrand gesehen? Da geht was vor!$"
+	.string "Hast du die Höhle in der Bucht\n"
+	.string "gesehen? Seit Tagen schleichen dort\l"
+	.string "Leute in blauen Uniformen herum…$"
 
 LilycoveCity_Text_GoingToMoveDeleterForHMs::
 	.string "Ich will meinen POKéMON neue Moves für\n"
@@ -4884,17 +4865,14 @@ LilycoveCity_Text_ImFromKanto::
 	.string "KANTO nicht mal geschenkt kriegt?$"
 
 LilycoveCity_Text_TeamAquaBeenTrainingWailmer::
-	.string "TEAM AQUA blockiert mit ihren WAILMER\n"
-	.string "die ganze Bucht.\p"
-	.string "Wir SEEMÄNNER kommen mit unseren Pötten\n"
-	.string "gar nicht mehr raus auf's Meer! Dreckspack!$"
+	.string "TEAM AQUA blockiert mit seinen WAILMER\n"
+	.string "die gesamte Bucht! Kein Schiff kommt\l"
+	.string "mehr hinaus aufs offene Meer…$"
 
 LilycoveCity_Text_SomeonePuntedTeamAquaOut::
-	.string "Ahoi, hast du's gehört?\p"
-	.string "Irgendwer hat TEAM AQUA ordentlich in\n"
-	.string "den Arsch getreten!\p"
-	.string "Die WAILMER sind weg und wir können\n"
-	.string "endlich wieder Segel setzen.$"
+	.string "Ahoi! TEAM AQUA hat die Bucht endlich\n"
+	.string "geräumt - die WAILMER sind fort und\l"
+	.string "das Meer liegt wieder frei!$"
 
 LilycoveCity_Text_SomeoneStoleMyPokemon::
 	.string "Ich hab gerade friedlich im Hotel am Meer\n"
@@ -4926,30 +4904,22 @@ LilycoveCity_Text_SixtyYearsAgoHusbandProposed::
 	.string "Mufufufu mufufufufufu……$"
 
 LilycoveCity_Text_TeamAquaRenovatedCavern::
-	.string "Hm, du weißt von der seltsamen Höhle?\p"
-	.string "Früher war das Natur pur, aber dann kam\n"
-	.string "das Pack von TEAM AQUA und hat alles\l"
-	.string "umgebaut.\p"
-	.string "Die nennen sich ernsthaft\n"
-	.string "“naturverbundenes TEAM AQUA”!\p"
-	.string "Aber was die labern und was sie tun,\n"
-	.string "passt zusammen wie Feuer und Wasser!$"
+	.string "Diese Höhle in der Bucht war einst\n"
+	.string "völlig unberührt, bis TEAM AQUA sie\l"
+	.string "zu seinem Stützpunkt ausgebaut hat…$"
 
 LilycoveCity_Text_TeamAquaLotGoneForGood::
-	.string "Diese Höhle in der Bucht……\p"
-	.string "Ich hab's erst gar nicht geschnallt,\n"
-	.string "aber jetzt ist sie komplett leer.\p"
-	.string "Dieses AQUA-Gesindel ist anscheinend\n"
-	.string "endlich für immer abgehauen.$"
+	.string "Die Höhle in der Bucht ist verlassen.\n"
+	.string "TEAM AQUA scheint endgültig abgezogen\l"
+	.string "zu sein.$"
 
 LilycoveCity_Text_MotelSign::
-	.string "COVE LILY MOTEL\p"
-	.string "“Schlaf hier oder bleib weg. Uns egal.”$"
+	.string "COVE LILY MOTEL\n"
+	.string "“Ruhe mit Blick aufs Meer.”$"
 
 LilycoveCity_Text_MuseumSign::
-	.string "SEEGRASULB MUSEUM\p"
-	.string "“Krasse POKéMON-Bilder für Leute,\n"
-	.string "die keine Hobbys haben!”$"
+	.string "SEEGRASULB MUSEUM\n"
+	.string "“Kunst und Geschichte aus ganz HOENN.”$"
 
 LilycoveCity_Text_MuseumSignPlayersExhibit::
 	.string "SEEGRASULB MUSEUM\p"
@@ -4957,9 +4927,8 @@ LilycoveCity_Text_MuseumSignPlayersExhibit::
 	.string "Glotzen verboten!”$"
 
 LilycoveCity_Text_HarborSign::
-	.string "HAFEN VON SEEGRASULB CITY\p"
-	.string "“Verschwende dein Geld auf der\n"
-	.string "Fähre S.S. TIDAL.”$"
+	.string "HAFEN VON SEEGRASULB CITY\n"
+	.string "“Anlegestelle der Fähre S.S. TIDAL.”$"
 
 LilycoveCity_Text_TrainerFanClubSign::
 	.string "POKéMON TRAINER FAN CLUB\p"
@@ -4967,9 +4936,8 @@ LilycoveCity_Text_TrainerFanClubSign::
 	.string "von Leuten, die sich wichtig fühlen……$"
 
 LilycoveCity_Text_DepartmentStoreSign::
-	.string "EINKAUFSZENTRUM VON SEEGRASULB\p"
-	.string "“Wir haben alles, was du nicht brauchst,\n"
-	.string "zu Preisen, die dich arm machen!”$"
+	.string "EINKAUFSZENTRUM VON SEEGRASULB\n"
+	.string "“Alles für Trainer unter einem Dach.”$"
 
 LilycoveCity_Text_DoYouKnowAboutBerryBlender::
 	.string "Kennst du dieses Beeren-Mix-Teil?$"
@@ -5009,32 +4977,35 @@ LilycoveCity_Text_HoneymoonVowToSeeRarePokemon::
 	.string "Wir sind so verdammt glücklich, ey!$"
 
 LilycoveCity_Text_BrendanWontBeBeaten:
-	.string "{COLOR RIVAL_CLR}{RIVAL}: Ich lass mich von dir doch nicht\n"
-	.string "ewig abziehen! Pass mal auf!$"
+	.string "{COLOR RIVAL_CLR}{RIVAL}: Diesmal schenke ich dir\n"
+	.string "nichts - auf geht's!{COLOR DARK_GRAY}$"
 
 LilycoveCity_Text_BrendanBattleMe:
-	.string "{COLOR RIVAL_CLR}{RIVAL}: Na, bereit für 'ne Abreibung?$"
+	.string "{COLOR RIVAL_CLR}{RIVAL}: Bereit für unseren Kampf,\n"
+	.string "{PLAYER}?{COLOR DARK_GRAY}$"
 
 LilycoveCity_Text_MayYouGoingToPokemonLeague:
-	.string "{COLOR RIVAL_CLR}{RIVAL}: Willst du echt zur LIGA?\n"
-	.string "Viel Erfolg, du wirst es brauchen...$"
+	.string "{COLOR RIVAL_CLR}{RIVAL}: Wenn du die POKéMON LIGA\n"
+	.string "herausforderst, drücke ich dir fest\l"
+	.string "die Daumen!{COLOR DARK_GRAY}$"
 
 LilycoveCity_Text_MayYouGoingToBattleFrontier:
-	.string "{COLOR RIVAL_CLR}{RIVAL}: Gehst du zur KAMPFZONE?\n"
-	.string "Da fressen sie dich lebendig!$"
+	.string "{COLOR RIVAL_CLR}{RIVAL}: Die KAMPFZONE? Da warten\n"
+	.string "echte Herausforderungen - viel Glück!{COLOR DARK_GRAY}$"
 
 LilycoveCity_Text_BrendanGoingBackToLittleroot:
-	.string "{COLOR RIVAL_CLR}{RIVAL}: Ich verpiss mich zurück nach\n"
-	.string "WURZELHEIM. Muss mehr trainieren...$"
+	.string "{COLOR RIVAL_CLR}{RIVAL}: Ich schaue erst mal wieder\n"
+	.string "in WURZELHEIM vorbei und berichte\l"
+	.string "meinem Vater von allem.{COLOR DARK_GRAY}$"
 
 LilycoveCity_Text_BrendanYouGoingToCollectBadges:
-	.string "{COLOR RIVAL_CLR}{RIVAL}: Sammelst du immer noch Orden?\n"
-	.string "Bisschen langsam, was?$"
+	.string "{COLOR RIVAL_CLR}{RIVAL}: Bleib vorsichtig da draußen,\n"
+	.string "{PLAYER} - wir sehen uns!{COLOR DARK_GRAY}$"
 
 LilycoveCity_Text_BrendanYouGoingToPokemonLeague:
-	.string "{COLOR RIVAL_CLR}{RIVAL}: Du willst zur POKéMON LIGA?\n"
-	.string "Träum weiter, Kleiner!$"
+	.string "{COLOR RIVAL_CLR}{RIVAL}: Du peilst die POKéMON LIGA\n"
+	.string "an? Zeig ihnen, was du draufhast!{COLOR DARK_GRAY}$"
 
 LilycoveCity_Text_BrendanYouGoingToBattleFrontier:
-	.string "{COLOR RIVAL_CLR}{RIVAL}: KAMPFZONE? Da wirst du doch\n"
-	.string "eh nur direkt rausgeworfen.$"
+	.string "{COLOR RIVAL_CLR}{RIVAL}: Auf dem Weg zur KAMPFZONE?\n"
+	.string "Viel Erfolg dort, {PLAYER}!{COLOR DARK_GRAY}$"

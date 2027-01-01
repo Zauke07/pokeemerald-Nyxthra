@@ -51,70 +51,46 @@ AquaHideout_1F_EventScript_Grunt1Defeated::
 	end
 
 AquaHideout_1F_Text_OurBossIsSnatchingSomething::
-	.string "Häh? Was? Was willst du hier bei\n"
-	.string "TEAM AQUA rumlungern?\p"
-	.string "Unser BOSS ist nicht da! Er zieht gerade\n"
-	.string "ein ganz dickes Ding durch!\p"
-	.string "…… ……\n"
-	.string "Wo er hin ist?\p"
-	.string "Wahaha! Glaubst du echt, ich bin so hohl\n"
-	.string "und erzähl dir Spion das einfach so?$"
+	.string "He! Was suchst du im Versteck von\n"
+	.string "TEAM AQUA?!\p"
+	.string "ADRIAN ist nicht hier - er holt sich\n"
+	.string "gerade das letzte Stück für unsere\l"
+	.string "Expedition! Mehr erfährst du nicht!$"
 
 AquaHideout_1F_Text_WhereMightMagmaHideoutBe::
-	.string "Was? Wie?\n"
-	.string "Bist du etwa so'ne TEAM MAGMA-Wurst?\p"
-	.string "Ich hab gehört, TEAM MAGMA will in\n"
-	.string "ihrem Loch irgendein krasses POKéMON\l"
-	.string "aus dem Schlaf prügeln.\p"
-	.string "Aber wo verstecken sich diese Penner\n"
-	.string "überhaupt?$"
+	.string "Bist du ein Spion von TEAM MAGMA?!\p"
+	.string "Wir wissen, dass MARC ein uraltes\n"
+	.string "POKéMON im Vulkan wecken will - aber\l"
+	.string "wo liegt ihr Versteck bloß?$"
 
 AquaHideout_1F_Text_BossWentToJackASubmarine::
-	.string "Häh? Was? Was glotzt du so?\n"
-	.string "Willst du Ärger mit TEAM AQUA?\p"
-	.string "Unser BOSS ist gerade beschäftigt!\n"
-	.string "Er zockt sich gerade ein U-Boot!\p"
-	.string "…… ……\n"
-	.string "Wohin er damit tuckert?\p"
-	.string "Wahaha! Als ob ich dir das verraten\n"
-	.string "würde, du Witzfigur!$"
+	.string "Stehen bleiben! ADRIAN ist gerade in\n"
+	.string "GRAPHITPORT, um ein Tauchboot für die\l"
+	.string "Tiefsee zu sichern…\p"
+	.string "Äh - vergiss, was ich gesagt habe!$"
 
 AquaHideout_1F_Text_BossIsOnRoute122::
-	.string "Was? Wie? Was willst du Vogel hier im\n"
-	.string "Versteck von TEAM AQUA?\p"
-	.string "Unser BOSS ist weg! Der ist gerade auf\n"
-	.string "dem Weg zum PYROBERG auf ROUTE 122!\p"
-	.string "…… ……\n"
-	.string "Warum er da ist?\p"
-	.string "Wahaha! Träum weiter! Ich erzähl dir\n"
-	.string "gar nix!$"
+	.string "Was willst du hier?! ADRIAN ist mit\n"
+	.string "einem Trupp zum PYROBERG aufgebrochen!\p"
+	.string "Und jetzt raus mit dir!$"
 
 AquaHideout_1F_Text_TeamMagmaAtMtChimney::
-	.string "Häh? Was?\n"
-	.string "Bist du einer von den MAGMA-Spacken?\p"
-	.string "Man sagt, TEAM MAGMA ist am SCHLOTBERG\n"
-	.string "hinter 'nem legendären Viech her.\p"
-	.string "Aber was ist das für 'ne hässliche\n"
-	.string "Kreatur?$"
+	.string "Gehörst du zu TEAM MAGMA?! Man sagt,\n"
+	.string "MARC sucht am SCHLOTBERG nach einer\l"
+	.string "uralten Kreatur…$"
 
 AquaHideout_1F_Text_BossIsInSlateportCity::
-	.string "Was? Wie? Was willst du hier im\n"
-	.string "Hauptquartier von TEAM AQUA?\p"
-	.string "Der BOSS ist ausgeflogen!\n"
-	.string "Er macht gerade GRAPHITPORT CITY unsicher!\p"
-	.string "…… ……\n"
-	.string "Was er da will?\p"
-	.string "Wahaha! Ich bin doch nicht bekloppt und\n"
-	.string "plapper hier unsere Geheimnisse aus!$"
+	.string "ADRIAN ist nicht im Versteck - er ist\n"
+	.string "in GRAPHITPORT CITY! Und mehr verrate\l"
+	.string "ich dir sicher nicht!$"
 
 AquaHideout_1F_Text_Grunt1Intro::
-	.string "Ayiyiyi!\n"
-	.string "Verdächtiges Subjekt gesichtet!$"
+	.string "Alarm! Ein Eindringling im Versteck\n"
+	.string "von TEAM AQUA!$"
 
 AquaHideout_1F_Text_Grunt1Defeat::
-	.string "Grrrrr……\n"
-	.string "Voll verkackt!$"
+	.string "Grrr… Ich konnte dich nicht stoppen!$"
 
 AquaHideout_1F_Text_Grunt1PostBattle::
-	.string "Ich hab zwar geloost, aber ich hab dich\n"
-	.string "wenigstens aufgehalten…… Job erledigt!$"
+	.string "Selbst wenn du mich schlägst - du\n"
+	.string "kommst für das Tauchboot zu spät!$"
