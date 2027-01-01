@@ -1767,6 +1767,29 @@ const u16 gTilesetPalettes_Condominiums[][16] =
     INCGFX_U16("data/tilesets/secondary/condominiums_frlg/palettes/15.pal", ".gbapal"),
 };
 
+
+const u32 gTilesetTiles_Wurzelheim[] = INCGFX_U32("data/tilesets/secondary/wurzelheim/tiles.png", ".4bpp.fastSmol", "-num_tiles 287 -Wnum_tiles");
+
+const u16 gTilesetPalettes_Wurzelheim[][16] =
+{
+    INCGFX_U16("data/tilesets/secondary/wurzelheim/palettes/00.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/wurzelheim/palettes/01.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/wurzelheim/palettes/02.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/wurzelheim/palettes/03.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/wurzelheim/palettes/04.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/wurzelheim/palettes/05.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/wurzelheim/palettes/06.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/wurzelheim/palettes/07.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/wurzelheim/palettes/08.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/wurzelheim/palettes/09.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/wurzelheim/palettes/10.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/wurzelheim/palettes/11.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/wurzelheim/palettes/12.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/wurzelheim/palettes/13.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/wurzelheim/palettes/14.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/wurzelheim/palettes/15.pal", ".gbapal"),
+};
+
 #else
 
 const u32 gTilesetTiles_Building_Frlg[] = INCGFX_U32("data/tilesets/primary/building_frlg/tiles.png", ".4bpp.smol");

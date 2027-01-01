@@ -232,6 +232,10 @@ const u16 gMetatiles_SilphCo[] = INCBIN_U16("data/tilesets/secondary/silph_co_fr
 const u16 gMetatileAttributes_SilphCo[] = INCBIN_U16("data/tilesets/secondary/silph_co_frlg/metatile_attributes.bin");
 
 
+
+const u16 gMetatiles_Wurzelheim[] = INCBIN_U16("data/tilesets/secondary/wurzelheim/metatiles.bin");
+const u16 gMetatileAttributes_Wurzelheim[] = INCBIN_U16("data/tilesets/secondary/wurzelheim/metatile_attributes.bin");
+
 #else
 
 const u16 gMetatiles_Building_Frlg[] = INCBIN_U16("data/tilesets/primary/building_frlg/metatiles.bin");

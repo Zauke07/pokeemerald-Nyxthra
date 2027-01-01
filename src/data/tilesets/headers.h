@@ -902,6 +902,18 @@ const struct Tileset gTileset_SilphCo =
     .callback = InitTilesetAnim_SilphCo,
 };
 
+
+const struct Tileset gTileset_Wurzelheim =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_Wurzelheim,
+    .palettes = gTilesetPalettes_Wurzelheim,
+    .metatiles = gMetatiles_Wurzelheim,
+    .metatileAttributes = gMetatileAttributes_Wurzelheim,
+    .callback = InitTilesetAnim_Petalburg,
+};
+
 #else
 
 // FRLG tilesets
