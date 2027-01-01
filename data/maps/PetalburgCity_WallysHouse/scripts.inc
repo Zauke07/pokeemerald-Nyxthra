@@ -83,32 +83,30 @@ PetalburgCity_WallysHouse_Text_WonderHowWallyIsDoing:
 	.string "Hoffentlich hat er endlich gegessen.$"
 
 PetalburgCity_WallysHouse_Text_PleaseExcuseUs:
-	.string "Hi, {PLAYER}{KUN}! Sorry, dass du nochmal\n"
-	.string "kommen musstest.\p"
-	.string "Heiko ist viel stabiler geworden, seit\n"
-	.string "er in Wiesenflur lebt.\p"
-	.string "Und das verdanken wir wohl dir!\p"
-	.string "Du warst dabei, als er sein erstes\n"
-	.string "Pokémon gefangen hat, oder?\p"
-	.string "Er war so glücklich - und ich auch.\n"
-	.string "Mein Herz hat richtig gepiept.\p"
-	.string "Das hier ist keine Bestechung!\n"
-	.string "…Okay, vielleicht ein kleines Dankeschön.$"
+	.string "Ah, {PLAYER}{KUN}! Gut, dass du nochmal\n"
+	.string "vorbeischaust.\p"
+	.string "Wir haben gehört, was am SCHLOTBERG\n"
+	.string "passiert ist - und wie viel Mut du\l"
+	.string "HEIKO damals gegeben hast.\p"
+	.string "Die Meere und Flüsse im Osten sind\n"
+	.string "zurzeit unruhig. Nimm diese VM als\l"
+	.string "Dank - sie wird dir auf deinem Weg\l"
+	.string "sehr helfen!$"
 
 PetalburgCity_WallysHouse_Text_SurfGoAllSortsOfPlaces:
-	.string "Wenn dein Pokémon Surfer kann,\n"
-	.string "öffnet sich dir gefühlt ganz Hoenn.$"
+	.string "Mit SURFER erreichst du die östlichen\n"
+	.string "Routen HOENNs. Pass gut auf dich auf,\l"
+	.string "{PLAYER}{KUN}!$"
 
 PetalburgCity_WallysHouse_Text_WallyIsComingHomeSoon:
-	.string "Heiko kommt bald nach Hause!\n"
-	.string "Ich putz schon seit drei Tagen nonstop.$"
+	.string "HEIKO meldet sich regelmäßig aus\n"
+	.string "WIESENFLUR. Er ist so viel stärker\l"
+	.string "geworden!$"
 
 PetalburgCity_WallysHouse_Text_YouMetWallyInEverGrandeCity:
-	.string "Was?! Du hast Heiko in Prachtpolis City\n"
-	.string "getroffen?\p"
-	.string "Haha, klar. Und ich bin Cynthia.\n"
-	.string "Er kommt doch nicht mal allein\n"
-	.string "bis zur Bushaltestelle.$"
+	.string "Du hast HEIKO in PRACHTPOLIS CITY\n"
+	.string "getroffen? Unglaublich, wie weit\l"
+	.string "unser Junge gekommen ist!$"
 
 PetalburgCity_WallysHouse_Text_WallyWasReallyHappy:
 	.string "Heiko war SO glücklich, als er sagte:\n"
@@ -117,10 +115,7 @@ PetalburgCity_WallysHouse_Text_WallyWasReallyHappy:
 	.string "Fast schon unheimlich.$"
 
 PetalburgCity_WallysHouse_Text_WallyLeftWithoutTelling:
-	.string "Psst… Mein Mann weiß es noch nicht.\p"
-	.string "Aber Heiko ist einfach abgehauen -\n"
-	.string "ganz ohne was zu sagen!\p"
-	.string "Er ist nicht kräftig, nein…\n"
-	.string "Aber er ist stur wie ein Mampfaxo.\p"
-	.string "Ich hoffe, er kommt heil zurück.\n"
-	.string "Und ohne noch mehr Allergien.$"
+	.string "Psst… HEIKO ist allein losgezogen,\n"
+	.string "weil er bei den Unruhen in HOENN\l"
+	.string "nicht nur zusehen wollte.\p"
+	.string "Ich hoffe, er passt gut auf sich auf…$"

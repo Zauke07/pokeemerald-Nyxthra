@@ -294,19 +294,17 @@ Route118_Text_TryCatchingMonWithGoodRod::
 	.string "nach zwei Sekunden umkippen.$"
 
 Route118_Text_CanCrossRiversWithSurf::
-	.string "Wenn kein Schiff da ist, musst du eben\n"
-	.string "eines deiner Viecher zwingen, dich\l"
-	.string "über das Wasser zu schleppen.\p"
-	.string "POKéMON sind Werkzeuge. Man muss sie\n"
-	.string "nur richtig benutzen!$"
+	.string "Mit SURFER überquerst du selbst breite\n"
+	.string "Flüsse - aber bleib wachsam, die\l"
+	.string "Strömung im Osten hat zugenommen.$"
 
 Route118_Text_RouteSignMauville::
 	.string "ROUTE 118\n"
-	.string "{LEFT_ARROW} MALVENFROH CITY (Zockertreff für Arme)$"
+	.string "{LEFT_ARROW} MALVENFROH CITY$"
 
 Route118_Text_RouteSign119::
 	.string "ROUTE 118\n"
-	.string "{UP_ARROW} ROUTE 119 (Viel Spaß im Regen, Loser)$"
+	.string "{UP_ARROW} ROUTE 119$"
 
 Route118_EventScript_Ottaro::
 	specialvar VAR_RESULT, IsWildRandomizerEnabled
@@ -335,8 +333,16 @@ Route118_Text_OttaroRandomizer:
 	.string "Seed neu gemappt!$"
 
 Route118_Text_StevenQuestions::
-	.string "TROY: Oh, hi. Ich beobachte dich schon\n"
-	.string "eine Weile. Du wirkst nicht ganz so\l"
-	.string "nutzlos wie der Rest hier.\p"
-	.string "Sag mal, was hältst du eigentlich von\n"
-	.string "richtig harten Steinen?$"
+	.string "TROY: {PLAYER}{KUN}! Gut, dich auf der\n"
+	.string "Ostseite wiederzusehen.\p"
+	.string "Ich habe gehört, was auf dem\n"
+	.string "SCHLOTBERG geschehen ist. MARC wollte\l"
+	.string "den Ruf mit Vulkanenergie ersticken -\l"
+	.string "und seitdem kippt das Wetter im Osten.\p"
+	.string "Vom KLIMA-INSTITUT auf ROUTE 119\n"
+	.string "kommen beunruhigende Meldungen. Und\l"
+	.string "letzte Nacht wurde auf dieser Straße\l"
+	.string "ein dunkler Lastwagen ohne Kennung\l"
+	.string "gesehen…\p"
+	.string "Behalte die Augen offen, {PLAYER}{KUN}.\n"
+	.string "Wir sehen uns bald wieder.$"

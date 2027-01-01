@@ -99,35 +99,35 @@ Route119_WeatherInstitute_1F_Text_Grunt4PostBattle::
 	.string "heul 'ne Runde.$"
 
 Route119_WeatherInstitute_1F_Text_EveryoneWentUpstairs::
-	.string "Während ich hier gepennt hab, sind die\n"
-	.string "anderen nach oben abgezischt!$"
+	.string "Als die fremden Leute hereinstürmten,\n"
+	.string "haben sich alle nach oben gerettet!$"
 
 Route119_WeatherInstitute_1F_Text_WowYoureStrong::
-	.string "Boah! Du hast die ja voll plattgemacht!\p"
-	.string "Ich wünschte, ich wär auch so'n krasser\n"
-	.string "TRAINER und kein Schreibtischtäter!$"
+	.string "Du hast TEAM AQUA im Alleingang\n"
+	.string "vertrieben?! Beeindruckend!$"
 
 Route119_WeatherInstitute_1F_Text_ProfStudyingRain::
-	.string "Der PROFESSOR ist total besessen vom\n"
-	.string "Regen. Der Typ ist echt schräg.\p"
-	.string "Aber wenn es weiter so schifft, saufen\n"
-	.string "wir hier alle ab. Das ist die Kacke dabei.\p"
-	.string "Deswegen versucht er rauszufinden, ob\n"
-	.string "der Regen für irgendwas gut ist.$"
+	.string "Der PROFESSOR erforscht, warum die\n"
+	.string "Regenfronten plötzlich so extrem sind.\p"
+	.string "Seit diesem tiefen Summen über dem\n"
+	.string "Meer stimmen keine Wettermodelle mehr!$"
 
 Route119_WeatherInstitute_1F_Text_NoticingAbnormalWeather::
-	.string "Hier im ersten Stock glotzen wir auf\n"
-	.string "die Klimawerte von ganz HOENN.\p"
-	.string "Momentan gibt's entweder extreme\n"
-	.string "Dürre oder totale Sintfluten. Echt übel!$"
+	.string "Im Obergeschoss messen wir das Klima\n"
+	.string "von ganz HOENN.\p"
+	.string "Erst plötzliche Dürren, dann sintflut-\n"
+	.string "artiger Regen… als würden zwei Kräfte\l"
+	.string "gegeneinander ankämpfen.$"
 
 Route119_WeatherInstitute_1F_Text_WhatWereAquasUpTo::
-	.string "Tagchen! Danke, dass du die Spinner\n"
-	.string "hier rausgeprügelt hast!\p"
-	.string "Keine Ahnung, was Team AQUA von uns\n"
-	.string "wollte…… wir haben doch nur Daten!$"
+	.string "Danke für deine Hilfe! TEAM AQUA\n"
+	.string "wollte unsere Daten zu den Stürmen\l"
+	.string "und dem Meeres-Signal erzwingen.\p"
+	.string "Seltsam… schon vor ihnen stand nachts\n"
+	.string "ein dunkler Laster vor dem Tor. Wer\l"
+	.string "interessiert sich noch für uns?$"
 
 Route119_WeatherInstitute_1F_Text_TakeRestInBed::
-	.string "Da steht 'ne Gammel-Pritsche……\n"
-	.string "Bock auf 'ne Runde pennen?$"
+	.string "Hier steht ein freies Bett - möchtest\n"
+	.string "du dich und dein Team kurz ausruhen?$"
 

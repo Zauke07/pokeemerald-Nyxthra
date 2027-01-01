@@ -204,114 +204,106 @@ Route119_WeatherInstitute_2F_EventScript_WeatherScientist::
 	end
 
 Route119_WeatherInstitute_2F_Text_Grunt2Intro::
-	.string "Diese Eierköpfe haben ein POKéMON\n"
-	.string "gezüchtet, das am Wetter rumfummelt.\l"
-	.string "Das gehört jetzt uns, verstanden?!$"
+	.string "Das KLIMA-INSTITUT hat Daten über die\n"
+	.string "Stürme und den Ruf aus der Tiefe!\l"
+	.string "Die gehören jetzt TEAM AQUA!$"
 
 Route119_WeatherInstitute_2F_Text_Grunt2Defeat::
-	.string "Willst du mich rollen? Ein Kind macht\n"
-	.string "hier den dicken Max?!$"
+	.string "Unmöglich… Schon wieder dieses Kind!$"
 
 Route119_WeatherInstitute_2F_Text_Grunt2PostBattle::
-	.string "Wenn dieses Wetter-Vieh echt existiert,\n"
-	.string "wird TEAM AQUA damit die Welt fluten!\l"
-	.string "Und du kannst nix dagegen tun!$"
+	.string "Wenn wir die Stürme erst zu ihrer\n"
+	.string "Quelle zurückverfolgen, kann uns\l"
+	.string "niemand mehr aufhalten!$"
 
 Route119_WeatherInstitute_2F_Text_Grunt3Intro::
-	.string "Wir sind TEAM AQUA!\n"
-	.string "Wir krallen uns alles, was selten ist!\l"
-	.string "Und jetzt kriegst du erst mal eins aufs Maul!$"
+	.string "Halt! Niemand stört KORDULA bei der\n"
+	.string "Auswertung der Wetterdaten!$"
 
 Route119_WeatherInstitute_2F_Text_Grunt3Defeat::
-	.string "Toll…… das war's wohl.$"
+	.string "Urgh… Ich konnte dich nicht stoppen…$"
 
 Route119_WeatherInstitute_2F_Text_Grunt3PostBattle::
-	.string "Du hast doch keinen Plan, was wir hier\n"
-	.string "vorbereiten! Zisch ab und spiel im\l"
-	.string "hohen Gras Verstecken!$"
+	.string "Du verstehst nicht, wie nah wir der\n"
+	.string "Wahrheit hinter dem Ruf schon sind!$"
 
 Route119_WeatherInstitute_2F_Text_Grunt5Intro::
-	.string "Sag nicht, du willst das Wetter-Vieh\n"
-	.string "auch klauen? Schwing deinen Arsch\l"
-	.string "wieder raus, wir waren zuerst hier!$"
+	.string "Stehen bleiben! Das hier ist eine\n"
+	.string "Operation von TEAM AQUA!$"
 
 Route119_WeatherInstitute_2F_Text_Grunt5Defeat::
-	.string "Na toll, schau dir meine POKéMON an……\n"
-	.string "Alles Trümmerhaufen.$"
+	.string "Mist… meine POKéMON sind am Ende…$"
 
 Route119_WeatherInstitute_2F_Text_Grunt5PostBattle::
-	.string "Hmpf…… Scheiß drauf!\n"
-	.string "Das, was wir eigentlich suchen……\p"
-	.string "ist hier sowieso nicht zu finden……\n"
-	.string "Hihihihihihihiiiii……$"
+	.string "Hmpf… Egal. Das Wichtigste ist hier\n"
+	.string "sowieso nicht zu finden…$"
 
 Route119_WeatherInstitute_2F_Text_ShellyIntro::
-	.string "Ahahahahaha!!!\p"
-	.string "Du willst dich echt mit TEAM AQUA\n"
-	.string "anlegen? Mutig oder einfach nur hohl?\p"
-	.string "Du bist ja so niedlich…… zum Kotzen!\n"
-	.string "Ich polier dir jetzt die Fresse, Baby!$"
+	.string "KORDULA: Du also… Das Kind aus\n"
+	.string "GRAPHITPORT und vom SCHLOTBERG!\p"
+	.string "Unsere Sensoren zeigen, dass der Ruf\n"
+	.string "das ganze Klima HOENNs aus dem Takt\l"
+	.string "bringt - und genau diese Daten holen\l"
+	.string "wir uns jetzt!\p"
+	.string "Stell dich mir in den Weg, und du\n"
+	.string "spürst die ganze Härte von TEAM AQUA!$"
 
 Route119_WeatherInstitute_2F_Text_ShellyDefeat::
-	.string "Ahahahahaha!!!!!\n"
-	.string "Du bist widerlich…… widerlich stark!$"
+	.string "KORDULA: Was?! Selbst gegen meine\n"
+	.string "POKéMON hältst du stand…!$"
 
 Route119_WeatherInstitute_2F_Text_ShellyPostBattle::
-	.string "Als ob der Stress mit TEAM MAGMA nicht\n"
-	.string "schon reichen würde, jetzt kommst du\l"
-	.string "auch noch aus deinem Loch gekrochen!\p"
-	.string "Warum steckst du deine Nase in Dinge,\n"
-	.string "die dich einen feuchten Dreck angehen?$"
+	.string "KORDULA: Erst TEAM MAGMA am SCHLOTBERG\n"
+	.string "und jetzt schon wieder du…\p"
+	.string "Warum mischst du dich ständig in\n"
+	.string "Kräfte ein, die größer sind als wir\l"
+	.string "alle?!$"
 
 Route119_WeatherInstitute_2F_Text_TeamMagmaJustPassedBy::
-	.string "Leute, wir haben hier 'nen Notfall!\p"
-	.string "Ein Trupp von TEAM MAGMA ist gerade am\n"
-	.string "INSTITUT vorbeigerannt!\p"
-	.string "Die ziehen voll Richtung PYROBERG durch!$"
+	.string "KORDULA! Notfall!\p"
+	.string "Ein Trupp von TEAM MAGMA ist gerade\n"
+	.string "an der Straße vorbeigezogen - direkt\l"
+	.string "Richtung PYROBERG!$"
 
 Route119_WeatherInstitute_2F_Text_WeHaveToHurryToMtPyre::
-	.string "Was?!?\n"
-	.string "Dann lassen wir den Schrott hier liegen!\p"
-	.string "Abflug! Wir müssen zum PYROBERG, bevor\n"
-	.string "die MAGMA-Spacken alles einsacken!\p"
-	.string "Ahahahahahaha!\n"
-	.string "TEAM MAGMA, zieht euch warm an!$"
+	.string "KORDULA: Der PYROBERG?!\p"
+	.string "Sofortiger Abbruch! Wenn MARC dort\n"
+	.string "oben die KUGEL zuerst in die Finger\l"
+	.string "bekommt, ist alles verloren!\p"
+	.string "Alle Mann zum PYROBERG - schnell!$"
 
 Route119_WeatherInstitute_2F_Text_ThanksPleaseTakePokemon::
-	.string "Danke!\n"
-	.string "Echt jetzt, danke! Wir sind gerettet!\p"
-	.string "Nimm das Vieh hier als Belohnung.\n"
-	.string "Wir haben davon eh zu viele rumliegen!$"
+	.string "Vielen Dank! Ohne dich hätte TEAM AQUA\n"
+	.string "unsere gesamte Forschung geplündert.\p"
+	.string "Dieses POKéMON reagiert direkt auf die\n"
+	.string "seltsamen Wetterumschwünge in HOENN.\l"
+	.string "Bitte nimm es mit - bei dir ist es\l"
+	.string "in guten Händen!$"
 
 Route119_WeatherInstitute_2F_Text_PlayerReceivedCastform::
-	.string "{PLAYER} erhält FORMEO (den Wetter-Fritzen)!$"
+	.string "{PLAYER} erhält FORMEO!$"
 
 Route119_WeatherInstitute_2F_Text_PokemonChangesWithWeather::
-	.string "Das Teil ändert seine Form, je nachdem\n"
-	.string "wie das Wetter gerade drauf ist.\p"
-	.string "Nimm es ruhig mit, wir haben hier im\n"
-	.string "Lager noch genug davon rumstehen.$"
+	.string "FORMEO verändert seine Gestalt je nach\n"
+	.string "Wetterlage. Vielleicht hilft es dir,\l"
+	.string "wenn die Stürme schlimmer werden.$"
 
 Route119_WeatherInstitute_2F_Text_ChangingWeatherRidiculous::
-	.string "Ich glotz seit Jahren auf den Regen.\n"
-	.string "Zu glauben, dass Menschen das Wetter\l"
-	.string "kontrollieren können, ist totaler Bullshit.$"
+	.string "Ich beobachte das Wetter seit Jahren.\n"
+	.string "Wenn das Klima so plötzlich kippt,\l"
+	.string "steckt eine uralte Kraft dahinter…$"
 
 Route119_WeatherInstitute_2F_Text_GroudonWeather::
-	.string "Ich protokollier hier das Chaos in HOENN.\p"
-	.string "Momentan brennt die Luft auf\n"
-	.string "der {STR_VAR_1} richtig weg!\p"
-	.string "Das heißt wohl, dass dort……$"
+	.string "Unsere Messgeräte schlagen aus!\p"
+	.string "Auf der {STR_VAR_1} herrscht eine\n"
+	.string "unnatürliche, extreme Dürre!$"
 
 Route119_WeatherInstitute_2F_Text_KyogreWeather::
-	.string "Ich schau mir die Katastrophen an.\p"
-	.string "Im Moment säuft die {STR_VAR_1}\n"
-	.string "regelrecht ab!\p"
-	.string "Ob das bedeutet, dass auf der {STR_VAR_1}……$"
+	.string "Unsere Messgeräte schlagen aus!\p"
+	.string "Über der {STR_VAR_1} tobt ein\n"
+	.string "unnatürlicher, schwerer Wolkenbruch!$"
 
 Route119_WeatherInstitute_2F_Text_NoAbnormalWeather::
-	.string "Alles wieder ruhig. Keine Weltuntergänge\n"
-	.string "in Sicht.\p"
-	.string "Ein bisschen Regen ab und zu ist okay,\n"
-	.string "dann muss ich meinen Garten nicht gießen.$"
+	.string "Aktuell zeigen unsere Instrumente\n"
+	.string "keine ungewöhnlichen Wetterwerte an.$"
 
