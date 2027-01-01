@@ -47,7 +47,10 @@ NewMauville_Entrance_EventScript_DontOpenDoor::
 	end
 
 NewMauville_Entrance_Text_DoorIsLocked:
-    .string "Die Tür ist verschlossen.$"
+	.string "Die Stahltür ist verschlossen.\p"
+	.string "Um das Schloss herum sind frische\n"
+	.string "Kratzspuren - jemand hat hier erst\l"
+	.string "vor Kurzem herumhantiert…$"
 
 NewMauville_Entrance_Text_UseBasementKey:
     .string "Den KELLERSCHLÜSSEL benutzen?$"

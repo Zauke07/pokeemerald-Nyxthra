@@ -252,20 +252,23 @@ NewMauville_Inside_EventScript_DefeatedVoltorb3::
 	end
 
 NewMauville_Inside_Text_GeneratorRadiatingHeat:
-	.string "Der Generator strahlt Hitze aus, die\n"
-	.string "sogar aus der Entfernung spürbar ist.\p"
-	.string "Es sieht so aus, als sollte er so schnell\n"
-	.string "wie möglich ausgeschaltet werden.$"
+	.string "Der GENERATOR strahlt enorme Hitze ab\n"
+	.string "und vibriert im selben Takt wie der\l"
+	.string "seltsame Ruf!\p"
+	.string "Mehrere Reglerteile fehlen einfach -\n"
+	.string "er muss sofort abgeschaltet werden!$"
 
 NewMauville_Inside_Text_GeneratorQuietedDown:
-	.string "Der Generator ist leiser geworden.$"
+	.string "Der GENERATOR steht still. Das tiefe\n"
+	.string "Brummen in den Wänden ist verstummt.$"
 
 NewMauville_Inside_Text_SteppedOnSwitchGeneratorStopped:
-	.string "{PLAYER} hat auf den Schalter getreten.\p"
+	.string "{PLAYER} betätigt den Notschalter.\p"
 	.string "Klick…\p"
 	.string "… … … … … … … …\n"
 	.string "… … … … … … … …\p"
-	.string "Der Generator scheint angehalten zu sein…$"
+	.string "Das unheimliche Vibrieren ebbt ab.\n"
+	.string "Der GENERATOR ist abgeschaltet!$"
 
 NewMauville_Inside_EventScript_Zapdos::
 	lock
