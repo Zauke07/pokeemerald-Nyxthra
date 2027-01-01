@@ -360,68 +360,61 @@ Route120_EventScript_Callie::
 	end
 
 Route120_Text_StevenGreeting::
-	.string "TROY: Hm? {PLAYER}{KUN}, du schon wieder.\n"
-	.string "Ist ja ewig her……\p"
-	.string "Hier ist irgendwas im Weg, das du mit\n"
-	.string "deinen einfachen Augen nicht siehst, was?\p"
-	.string "Pass auf, wenn ich dieses High-Tech-Teil\n"
-	.string "jetzt benutzen würde……\p"
-	.string "Ach was, ich laber nicht lange.\n"
-	.string "Ich zeig dir lieber, wie krass das ist.\l"
-	.string "Das macht mehr Fun.\p"
-	.string "{PLAYER}{KUN}, sind deine POKéMON überhaupt\n"
-	.string "bereit für 'nen echten Kampf?$"
+	.string "TROY: {PLAYER}{KUN}, da bist du ja.\p"
+	.string "Auch hier auf der Brücke blockiert\n"
+	.string "etwas Unsichtbares den Weg - genau\l"
+	.string "wie vor der ARENA von BAUMHAUSEN.\p"
+	.string "Die Unruhe im Wetter und der Ruf aus\n"
+	.string "der Ferne treiben selbst scheue\l"
+	.string "POKéMON in die Enge.\p"
+	.string "Mit diesem DEVON-SCOPE mache ich es\n"
+	.string "sichtbar. Bist du bereit für einen\l"
+	.string "Kampf, {PLAYER}{KUN}?$"
 
 Route120_Text_StevenIllWaitHere::
-	.string "TROY: Was? Nein?\p"
-	.string "Typisch…… Ich warte hier, bis du deine\n"
-	.string "Hausaufgaben gemacht hast.$"
+	.string "TROY: Kein Problem. Bereite dein Team\n"
+	.string "in Ruhe vor - ich warte hier auf dich.$"
 
 Route120_Text_StevenReadyForBattle::
-	.string "TROY: {PLAYER}{KUN}, bist du jetzt endlich\n"
-	.string "bereit für 'nen Kampf?$"
+	.string "TROY: {PLAYER}{KUN}, bist du jetzt\n"
+	.string "bereit für den Kampf?$"
 
 Route120_Text_StevenShowMeYourPower::
-	.string "TROY: {PLAYER}{KUN}, jetzt zeig mir mal,\n"
-	.string "ob du mehr kannst als nur dumm gucken!$"
+	.string "TROY: Gut! Dann zeig mir, wie weit du\n"
+	.string "und deine POKéMON gekommen sind!$"
 
 Route120_Text_StevenUsedDevonScope::
-	.string "TROY benutzt das DEVON-SCOPE.\p"
-	.string "Ein unsichtbares POKéMON wird aus seinem\n"
-	.string "Versteck gezerrt!\p"
-	.string "Das völlig panische POKéMON greift an!$"
+	.string "TROY setzt das DEVON-SCOPE ein.\p"
+	.string "Ein verstecktes POKéMON erscheint!\p"
+	.string "Das aufgeschreckte POKéMON greift an!$"
 
 Route120_Text_StevenGiveDevonScope::
-	.string "TROY: Nicht schlecht…… Dein Kampfstil\n"
-	.string "ist ja fast schon brauchbar.\p"
-	.string "Deine Viecher sind wohl gewachsen,\n"
-	.string "seit wir uns in FAUSTAUHAVEN getroffen\l"
-	.string "haben. Hätte ich dir gar nicht zugetraut.\p"
-	.string "Hier, nimm das DEVON-SCOPE.\p"
-	.string "Wer weiß, wie viele von diesen feigen\n"
-	.string "Viechern sich hier noch verstecken.$"
+	.string "TROY: Sehr gut gekämpft, {PLAYER}{KUN}.\p"
+	.string "Seit FAUSTAUHAVEN seid du und deine\n"
+	.string "POKéMON unglaublich gewachsen.\p"
+	.string "Nimm das DEVON-SCOPE mit - damit\n"
+	.string "bekommst du auch den Weg zur ARENA\l"
+	.string "von BAUMHAUSEN CITY frei.$"
 
 Route120_Text_StevenGoodbye::
-	.string "TROY: {PLAYER}{KUN}.\p"
-	.string "Ich finde es ja irgendwie süß, wie fest\n"
-	.string "du und deine POKéMON zusammenhaltet.\p"
-	.string "Schon fast rührend. Mach weiter so.\p"
-	.string "Na ja, mach's gut. Man sieht sich!$"
+	.string "TROY: Noch etwas, {PLAYER}{KUN}…\p"
+	.string "TEAM MAGMA und TEAM AQUA ziehen beide\n"
+	.string "Richtung PYROBERG. Wenn dort oben die\l"
+	.string "uralten KUGELN berührt werden, bricht\l"
+	.string "das Gleichgewicht endgültig.\p"
+	.string "Bleib wachsam. Wir sehen uns bald.$"
 
 Kecleon_Text_SomethingUnseeable::
-	.string "Irgendwas Unsichtbares versperrt den Weg.\n"
-	.string "Ziemlich nervig.$"
+	.string "Etwas Unsichtbares versperrt den Weg.$"
 
 Kecleon_Text_WantToUseDevonScope::
-	.string "Irgendein unsichtbarer Mist blockiert\n"
-	.string "den Weg.\p"
-	.string "Willst du das DEVON-SCOPE einsetzen?$"
+	.string "Etwas Unsichtbares versperrt den Weg.\n"
+	.string "Möchtest du das DEVON-SCOPE einsetzen?$"
 
 Kecleon_Text_UseDevonScopeMonAttacked::
 	.string "{PLAYER} setzt das DEVON-SCOPE ein.\p"
-	.string "Ein unsichtbares POKéMON wird\n"
-	.string "entlarvt!\p"
-	.string "Das erschreckte POKéMON greift an!$"
+	.string "Ein verstecktes POKéMON erscheint!\p"
+	.string "Das aufgeschreckte POKéMON greift an!$"
 
 Route120_Text_RouteSignFortree::
 	.string "ROUTE 120\n"

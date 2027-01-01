@@ -90,41 +90,35 @@ FortreeCity_Movement_KecleonFlee:
 	step_end
 
 FortreeCity_Text_SawGiganticPokemonInSky::
-	.string "Kein Schwein glaubt mir. Aber ich hab\n"
-	.string "ein gigantisches POKéMON am Himmel\l"
-	.string "gesehen, ohne Witz!\p"
-	.string "Das Teil ist Richtung ROUTE 131\n"
-	.string "geeiert und hat sich voll gewunden.\p"
-	.string "Schnüffel……\n"
-	.string "Sag mal…… Du riechst nach Grillfest.\p"
-	.string "Warst du in 'nem Vulkan oder hast du\n"
-	.string "beim Kochen versagt?$"
+	.string "Keiner glaubt mir… aber als dieses\n"
+	.string "tiefe Summen durch die Wolken zog,\l"
+	.string "sah ich ein riesiges grünes POKéMON\l"
+	.string "am Himmel!\p"
+	.string "Es glitt hoch über den Baumkronen\n"
+	.string "Richtung ROUTE 131 davon…$"
 
 FortreeCity_Text_SomethingBlockingGym::
 	.string "Ich wollte gerade zur ARENA, aber\n"
-	.string "da ist irgendwas Unsichtbares im Weg.\p"
-	.string "Echt jetzt? Da trainier ich wie ein\n"
-	.string "Ochse auf ROUTE 120 und dann das……$"
+	.string "etwas Unsichtbares versperrt den Weg!\p"
+	.string "Seit das Wetter auf ROUTE 119 verrückt\n"
+	.string "spielt, sind selbst die POKéMON hier\l"
+	.string "total unruhig…$"
 
 FortreeCity_Text_ThisTimeIllBeatWinona::
-	.string "Dieses POKéMON hier ist mein ganzer\n"
-	.string "Stolz! Damit mach ich WIBKE platt!\l"
-	.string "Die wird gar nicht wissen, wie ihr\l"
-	.string "geschieht!$"
+	.string "Endlich ist der Weg zur ARENA frei!\n"
+	.string "Diesmal fordere ich WIBKE heraus!$"
 
 FortreeCity_Text_TreesGrowByDrinkingRainwater::
-	.string "Der Boden säuft den Regen und die\n"
-	.string "Bäume saufen den Boden leer……\p"
-	.string "BAUMHAUSEN CITY existiert nur, weil\n"
-	.string "wir hier genug Matsch und Wasser haben.$"
+	.string "Der Wald trinkt den vielen Regen und\n"
+	.string "trägt unsere Häuser in den Kronen.\p"
+	.string "Hoffentlich beruhigen sich die Stürme\n"
+	.string "bald wieder…$"
 
 FortreeCity_Text_EveryoneHealthyAndLively::
-	.string "Wir hocken hier oben auf den Bäumen\n"
-	.string "wie die Affen.\p"
-	.string "Anscheinend macht das gesund und\n"
-	.string "munter, oder so'n Quatsch.\p"
-	.string "Ich fühl mich jedenfalls, als wär ich\n"
-	.string "30 Jahre jünger. Fast schon gruselig.$"
+	.string "Hier oben zwischen den Wipfeln spürt\n"
+	.string "man jeden Windwechsel sofort.\p"
+	.string "Heute liegt etwas Schweres in der\n"
+	.string "Luft - fast wie vor einem Gewitter.$"
 
 FortreeCity_Text_BugPokemonComeThroughWindow::
 	.string "Klar, Baumhaus ist cool.\p"
@@ -138,25 +132,24 @@ FortreeCity_Text_PokemonThatEvolveWhenTraded::
 	.string "sich so einen Mist einfallen?$"
 
 FortreeCity_Text_SomethingUnseeable::
-	.string "Irgendwas Unsichtbares nervt hier rum\n"
-	.string "und blockiert den Weg.$"
+	.string "Etwas Unsichtbares versperrt den Weg.$"
 
 FortreeCity_Text_UnseeableUseDevonScope::
-	.string "Da ist wieder dieser unsichtbare Mist im\n"
-	.string "Weg. Willst du das DEVON-SCOPE nutzen?$"
+	.string "Etwas Unsichtbares versperrt den Weg.\n"
+	.string "Möchtest du das DEVON-SCOPE einsetzen?$"
 
 FortreeCity_Text_UsedDevonScopePokemonFled::
 	.string "{PLAYER} setzt das DEVON-SCOPE ein.\p"
-	.string "Das POKéMON wird sichtbar gemacht!\p"
-	.string "Das kleine feige Ding haut sofort ab!$"
+	.string "Das unsichtbare POKéMON wird sichtbar!\p"
+	.string "Das aufgeschreckte POKéMON flieht!$"
 
 FortreeCity_Text_CitySign::
 	.string "BAUMHAUSEN CITY\n"
-	.string "“Wir hocken auf Bäumen und halten\l"
-	.string "uns für was Besseres.”$"
+	.string "“Die Stadt hoch in den Baumkronen.”$"
 
 FortreeCity_Text_GymSign::
 	.string "POKéMON ARENA von BAUMHAUSEN CITY\n"
 	.string "LEITERIN: WIBKE\p"
-	.string "“Die Vögel-Tante macht den Abflug!”$"
+	.string "“Die Herrin der Lüfte, eins mit dem\n"
+	.string "Wind.”$"
 

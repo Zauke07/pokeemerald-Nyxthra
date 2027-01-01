@@ -236,84 +236,74 @@ FortreeCity_Gym_Text_DariusPostBattle::
 	.string "Stein vom Himmel fallen!$"
 
 FortreeCity_Gym_Text_WinonaIntro::
-	.string "Ich bin WIBKE. Ich leite diesen Laden hier\n"
-	.string "in BAUMHAUSEN CITY.\p"
-	.string "Zusammen mit meinen Vögeln habe ich\n"
-	.string "Dinge gesehen, von denen du nur träumst.\p"
-	.string "Egal wie dreckig der Kampf war, wir\n"
-	.string "haben immer mit Stil gewonnen……\p"
-	.string "Bewundere jetzt, wie meine POKéMON dich\n"
-	.string "mit eleganter Grazie zerfetzen!$"
+	.string "Ich bin WIBKE, die ARENALEITERIN von\n"
+	.string "BAUMHAUSEN CITY.\p"
+	.string "Hoch über den Wolken spüren meine\n"
+	.string "VOGEL-POKéMON jede Strömung - und\l"
+	.string "seit Tagen liegt ein tiefer, fremder\l"
+	.string "Klang im Wind über HOENN.\p"
+	.string "Wer sich dem stellen will, was am\n"
+	.string "Horizont aufzieht, muss selbst im\l"
+	.string "Sturm ruhig bleiben.\p"
+	.string "Zeig mir, wie hoch du fliegen kannst!$"
 
 FortreeCity_Gym_Text_WinonaDefeat::
-	.string "Ich hätte nie gedacht, dass jemand\n"
-	.string "noch mehr eingebildete Grazie besitzt\l"
-	.string "als ich selbst……\p"
-	.string "Weil du mich so krass genervt hast,\n"
-	.string "kriegst du halt diesen Orden.$"
+	.string "Beeindruckend… Dein Kampfgeist trägt\n"
+	.string "dich selbst durch den stärksten Wind.\p"
+	.string "Du hast dir den FEDERORDEN redlich\n"
+	.string "verdient.$"
 
 FortreeCity_Gym_Text_ReceivedFeatherBadge::
 	.string "{PLAYER} erhält den FEDERORDEN von\n"
-	.string "WIBKE.$"
+	.string "WIBKE!$"
 
 FortreeCity_Gym_Text_ExplainFeatherBadgeTakeThis::
-	.string "Mit dem FEDERORDEN kuschen alle POKéMON\n"
-	.string "bis Lv. 70 vor dir, sogar die getauschten.\p"
-	.string "Außerdem kannst du jetzt endlich mit\n"
-	.string "FLIEGEN durch die Gegend eiern.\p"
-	.string "Und nimm das hier auch noch……\n"
-	.string "bevor ich es mir anders überlege.$"
+	.string "Mit dem FEDERORDEN gehorchen dir alle\n"
+	.string "POKéMON bis Lv. 70 - auch getauschte.\p"
+	.string "Außerdem kannst du nun außerhalb von\n"
+	.string "Kämpfen die VM FLIEGEN einsetzen.\p"
+	.string "Nimm auch diese TM als Zeichen meines\n"
+	.string "Respekts.$"
 
 FortreeCity_Gym_Text_ExplainAerialAce::
-	.string "In TM40 steckt AERO-ASS.\p"
-	.string "Das ist so verdammt schnell……\n"
-	.string "Da kommt kein POKéMON mehr mit.\p"
-	.string "…… …… …… ……$"
+	.string "TM40 enthält AERO-ASS - ein Angriff\n"
+	.string "so präzise und schnell, dass ihm kein\l"
+	.string "Gegner ausweichen kann.$"
 
 FortreeCity_Gym_Text_RegisteredWinona::
-	.string "Die Vögel-Tante WIBKE wurde im POKéNAV\n"
-	.string "unter 'Potenzielle Opfer' eingetragen.$"
+	.string "ARENALEITERIN WIBKE wurde im POKéNAV\n"
+	.string "eingetragen.$"
 
 FortreeCity_Gym_Text_WinonaPostBattle::
-	.string "Auch wenn ich gegen dich geloost habe,\n"
-	.string "meine Vögel sind trotzdem cooler.$"
+	.string "Selbst wenn ich dir heute unterlegen\n"
+	.string "bin - meine POKéMON und ich wachen\l"
+	.string "weiter über den Himmel von HOENN.\p"
+	.string "Pass auf dich auf, wenn dich dein Weg\n"
+	.string "weiter Richtung PYROBERG führt.$"
 
 FortreeCity_Gym_Text_GymStatue::
 	.string "POKéMON ARENA von BAUMHAUSEN CITY$"
 
 FortreeCity_Gym_Text_GymStatueCertified::
 	.string "POKéMON ARENA von BAUMHAUSEN CITY\p"
-	.string "WIBKES LISTE DER LEUTE, DIE NERVEN:\n"
+	.string "WIBKES ANERKANNTE TRAINER:\n"
 	.string "{PLAYER}$"
 
 FortreeCity_Gym_Text_WinonaPreRematch::
-	.string "WIBKE: Wir Menschen sind eigentlich\n"
-	.string "nur Fleischklumpen am Boden.\p"
-	.string "Aber weil ich so perfekt bin, kann ich\n"
-	.string "trotzdem über alles und jeden lachen!\p"
-	.string "Du hältst dich jetzt für den CHAMP.\n"
-	.string "Ganz toll gemacht.\p"
-	.string "Komm schon, zeig mir, wie du abhebst!\n"
-	.string "Oder fällst du gleich wieder hin?$"
+	.string "WIBKE: Der Wind über BAUMHAUSEN CITY\n"
+	.string "weht heute besonders klar.\p"
+	.string "Lass uns erneut im Himmel messen,\n"
+	.string "CHAMP {PLAYER}!$"
 
 FortreeCity_Gym_Text_WinonaRematchDefeat::
-	.string "Du fliegst mir definitiv zu hoch……$"
+	.string "Du steigst wirklich immer noch höher…$"
 
 FortreeCity_Gym_Text_WinonaPostRematch::
-	.string "WIBKE: Auch wenn ich wieder geloost hab,\n"
-	.string "mein Ego bleibt im Himmel.\p"
-	.string "Ich werde immer wieder aufsteigen und\n"
-	.string "alle von oben herab anschauen!\p"
-	.string "Glaub mir ruhig!$"
+	.string "WIBKE: Ein wunderbarer Kampf! Meine\n"
+	.string "POKéMON und ich werden weiter den\l"
+	.string "Winden folgen - bis zum nächsten Mal!$"
 
 FortreeCity_Gym_Text_WinonaRematchNeedTwoMons::
-	.string "WIBKE: Wir Menschen sind eigentlich\n"
-	.string "nur Fleischklumpen am Boden.\p"
-	.string "Aber weil ich so perfekt bin, kann ich\n"
-	.string "trotzdem über alles lachen!\p"
-	.string "Du bist also CHAMP? Super.\p"
-	.string "Zeig mir, was du kannst!\p"
-	.string "Huch…… Du hast ja nur ein einziges\n"
-	.string "POKéMON dabei? Wie armselig.\p"
-	.string "Zisch ab und komm mit mindestens zwei\n"
-	.string "Viechern wieder, sonst lohnt das nicht.$"
+	.string "WIBKE: Für unseren Rückkampf im\n"
+	.string "Himmel brauchst du mindestens zwei\l"
+	.string "kampffähige POKéMON, {PLAYER}.$"
