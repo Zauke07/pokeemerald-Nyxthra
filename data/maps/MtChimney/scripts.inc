@@ -542,203 +542,187 @@ MtChimney_EventScript_SawyerRematch::
 	end
 
 MtChimney_Text_MeteoriteWillActivateVolcano::
-	.string "Die Power in diesem METEORITEN…\p"
-	.string "Wenn diese Maschine den Saft erst mal\n"
-	.string "hochpumpt, wird der Schlotberg sofort\l"
-	.string "explodieren…\p"
-	.string "Die Hitze wird alles Leben im Krater\n"
-	.string "einfach wegschmelzen und…\l"
-	.string "Fufufu… Alles wird zu Land!$"
+	.string "Die Resonanz dieses METEORITEN…\p"
+	.string "Sobald die Maschine die Energie in den\n"
+	.string "Krater bündelt, erwacht der SCHLOTBERG\l"
+	.string "mit voller Wucht!\p"
+	.string "Kein Ruf aus dem Abgrund wird dem\n"
+	.string "Feuer der Erde standhalten…$"
 
 MtChimney_Text_MaxieIntro::
-	.string "MARC: Hm?\n"
-	.string "Welcher Wurm wagt es, mich zu stören?\p"
+	.string "MARC: Hm? Wer wagt es, diesen Moment\n"
+	.string "zu stören?\p"
 	.string "… … … … … …\p"
-	.string "Ach, jetzt erkenne ich dich.\n"
-	.string "ADRIAN hat sich schon über ein Balg\l"
-	.string "ausgeheult, das TEAM AQUA ständig\l"
-	.string "auf den Sack geht.\p"
-	.string "Du musst dieser nervige Winzling sein.\p"
-	.string "Glaubst du echt, du kannst dich mit\n"
-	.string "TEAM MAGMA anlegen?\p"
-	.string "Hör mal zu: Land ist alles!\n"
-	.string "Wasser ist nur Platzverschwendung!\p"
-	.string "Wir werden Hoenn endlich zu einem\n"
-	.string "ordentlichen Kontinent machen.\p"
-	.string "Mehr Platz für Menschen, mehr Platz\n"
-	.string "für POKéMON! Wer braucht schon Fische?\p"
-	.string "Und die Kraft dazu schläft hier drin…\p"
-	.string "Eigentlich bist du viel zu unwichtig,\n"
-	.string "um das alles zu wissen.\p"
-	.string "Egal! Ich zeig dir jetzt mal,\n"
-	.string "was passiert, wenn man sich mit\l"
-	.string "meinem Masterplan anlegt! Stirb!$"
+	.string "Ah. Du bist also der junge TRAINER,\n"
+	.string "der TEAM AQUA in GRAPHITPORT die\l"
+	.string "Stirn geboten hat.\p"
+	.string "Dann hör mir genau zu.\n"
+	.string "Seit dieser Ruf aus dem Meeresgrund\l"
+	.string "dringt, verändert sich das Meer.\l"
+	.string "ADRIAN will diese Macht wecken - und\l"
+	.string "damit ganz HOENN ins Chaos stürzen.\p"
+	.string "TEAM MAGMA wird nicht zusehen, wie\n"
+	.string "das Land verschlungen wird! Mit dem\l"
+	.string "METEORITEN wecken wir die Urkraft des\l"
+	.string "Vulkans als Gegengewicht!\p"
+	.string "Selbst wenn der Gipfel dafür bebt -\n"
+	.string "ich lasse nicht zu, dass du diesen\l"
+	.string "Plan aufhältst!$"
 
 MtChimney_Text_MaxieDefeat::
-	.string "Was zur Hölle?!\p"
-	.string "Ich, MARC, wurde von so einem\n"
-	.string "Zwerg vorgeführt?!$"
+	.string "Unmöglich…!\p"
+	.string "Ein einziges Kind durchkreuzt meine\n"
+	.string "Berechnungen am SCHLOTBERG?!$"
 
 MtChimney_Text_MaxieYouHaventSeenLastOfMagma::
-	.string "MARC: Genug jetzt.\n"
-	.string "Ich zieh mich erst mal zurück.\p"
-	.string "Aber bild dir bloß nichts ein.\n"
-	.string "Das war erst der Anfang von TEAM MAGMA.\p"
-	.string "Fufufu…\p"
-	.string "Selbst ohne METEORIT… wenn wir erst\n"
-	.string "diese ROTE KUGEL haben… Fufufu…$"
+	.string "MARC: …Genug. Die Maschine ist\n"
+	.string "instabil - wir ziehen uns zurück.\p"
+	.string "Aber mach dir nichts vor, Kind.\n"
+	.string "Der Ruf aus der Tiefe schweigt nicht,\l"
+	.string "nur weil du mich aufgehalten hast.\p"
+	.string "Selbst ohne den METEORITEN… sobald\n"
+	.string "TEAM MAGMA die ROTE KUGEL in Händen\l"
+	.string "hält, entscheiden wir über HOENNs\l"
+	.string "Zukunft!$"
 
 MtChimney_Text_TabithaIntro::
-	.string "Hehehe!\p"
-	.string "Bist du den ganzen Weg hochgerannt?\p"
-	.string "Pech gehabt! Du bist zu spät!\n"
-	.string "Der Boss hat den METEORITEN schon.\l"
-	.string "Hoenn wird bald brennen!$"
+	.string "Hehehe! Den ganzen Weg bis zum Gipfel\n"
+	.string "geschafft?\p"
+	.string "Zu spät! MARC hat den METEORITEN\n"
+	.string "bereits eingesetzt - gleich übertönt\l"
+	.string "der SCHLOTBERG alles!$"
 
 MtChimney_Text_TabithaDefeat::
-	.string "Hehehe…\p"
-	.string "Ich hab zwar verloren, aber wenn\n"
-	.string "unser Boss erst mal Groudon weckt…$"
+	.string "Urgh… Verdammt!\n"
+	.string "Du bist stärker als gedacht!$"
 
 MtChimney_Text_TabithaPostBattle::
-	.string "BOSS, mach schnell!\n"
-	.string "Gib der Maschine den Rest!\p"
-	.string "Hehehe… Mach alles platt!$"
+	.string "BOSS, beeil dich! Lass dir diesen\n"
+	.string "Augenblick nicht nehmen!$"
 
 MtChimney_Text_Grunt2Intro::
-	.string "Wir von TEAM MAGMA tun das alles\n"
-	.string "nur für euer Wohl.\p"
-	.string "Mehr Land heißt mehr fette Häuser!\n"
-	.string "Dann müssen die Leute nicht mehr\l"
-	.string "auf dem Wasser rumgammeln!$"
+	.string "TEAM AQUA will dem Meer alles\n"
+	.string "überlassen - wir von TEAM MAGMA\l"
+	.string "schützen das Land!$"
 
 MtChimney_Text_Grunt2Defeat::
-	.string "Häh?\n"
-	.string "Wieso liege ich im Dreck?$"
+	.string "Was?! So schnell geschlagen?!$"
 
 MtChimney_Text_Grunt2PostBattle::
-	.string "Der Boss sagt immer: “Alle werden\n"
-	.string "glücklich sein.”\p"
-	.string "Warum wollen uns dann alle ständig\n"
-	.string "aufs Maul geben?$"
+	.string "MARC sagt, der Vulkan ist unsere\n"
+	.string "einzige Antwort auf diesen Ruf…$"
 
 MtChimney_Text_Grunt1Intro::
-	.string "Wenn hier erst mal alles voller Land\n"
-	.string "ist, bau ich mir ’ne riesige Villa!\p"
-	.string "Mitten auf die erkaltete Lava! Geil!$"
+	.string "Niemand stört MARC am Krater!\n"
+	.string "Hier oben gehört alles TEAM MAGMA!$"
 
 MtChimney_Text_Grunt1Defeat::
-	.string "Mein Traumhaus… weg…$"
+	.string "Mist… Ich konnte dich nicht stoppen…$"
 
 MtChimney_Text_Grunt1PostBattle::
-	.string "Ein Blag wie du sollte lieber am\n"
-	.string "Strand Sandburgen bauen gehen!$"
+	.string "Wenn du wüsstest, was da unten im\n"
+	.string "Meer erwacht, würdest du uns helfen!$"
 
 MtChimney_Text_TeamAquaAlwaysMessingWithPlans::
-	.string "Dieses nervige TEAM AQUA…\n"
-	.string "Diese Fischköpfe versauen uns alles!$"
+	.string "Immer dieses TEAM AQUA… Sie begreifen\n"
+	.string "nicht, welche Gefahr aus der Tiefe\l"
+	.string "droht!$"
 
 MtChimney_Text_MeteoritesPackAmazingPower::
-	.string "Diese Steine aus dem All haben echt\n"
-	.string "kranke Power!$"
+	.string "Dieser METEORIT pulsiert im selben\n"
+	.string "Takt wie die Beben im Berg!$"
 
 MtChimney_Text_YouBetterNotMessWithUs::
-	.string "Verpiss dich, Kleiner!\p"
-	.string "Wir wecken hier gerade ein Gott-\n"
-	.string "Monster auf, für’s Gemeinwohl!$"
+	.string "Bleib zurück! Hier oben entscheidet\n"
+	.string "sich das Schicksal des Landes!$"
 
 MtChimney_Text_AquasNameSimilar::
-	.string "Wir sind TEAM MAGMA!\p"
-	.string "Die sind TEAM AQUA!\p"
-	.string "Echt asozial, dass die sich fast\n"
-	.string "so nennen wie wir!$"
+	.string "TEAM MAGMA gegen TEAM AQUA - nur eine\n"
+	.string "Seite kann HOENN retten!$"
 
 MtChimney_Text_DouseThemInFire::
-	.string "Yeah!\n"
-	.string "Fackelt die Fischköpfe ab!$"
+	.string "Haltet TEAM AQUA vom Krater fern!$"
 
 MtChimney_Text_KeepMakingMoreLand::
-	.string "Wir walzen alles nieder! Land für alle!$"
+	.string "Für das Land! Für TEAM MAGMA!$"
 
 MtChimney_Text_ArchieGoStopTeamMagma::
-	.string "ADRIAN: Grr, {PLAYER}!\n"
-	.string "Dass du hier auftauchst, war klar!\p"
-	.string "Guck dir diese Irren von TEAM MAGMA\n"
-	.string "an! Völlig geisteskrank!\p"
-	.string "Die wollen den METEORITEN in den\n"
-	.string "Vulkan jagen! Der Berg wird uns\l"
-	.string "alle lebendig begraben!$"
+	.string "ADRIAN: {PLAYER}! Endlich!\p"
+	.string "MARC hat den Verstand verloren! Er\n"
+	.string "jagt die Energie des METEORITEN direkt\l"
+	.string "in den SCHLOTBERG, um dem Ruf etwas\l"
+	.string "entgegenzusetzen!\p"
+	.string "Wenn der Vulkan ausbricht, überlebt\n"
+	.string "BAD LAVASTADT das nicht! Stopp ihn!$"
 
 MtChimney_Text_ArchieIHaveMyHandsFull::
-	.string "ADRIAN: Grrr…\p"
-	.string "Ich würde MARC ja gerne selbst\n"
-	.string "eine verpassen, aber ich kann nicht!\p"
-	.string "Diese feigen Penner greifen mich zu\n"
-	.string "dritt an! Hilf mir gefälligst!$"
+	.string "ADRIAN: Ich halte diese Rüpel hier\n"
+	.string "in Schach - lauf vor zum Krater und\l"
+	.string "halte MARC auf!$"
 
 MtChimney_Text_ArchieThankYou::
-	.string "ADRIAN: {PLAYER}!\n"
-	.string "Gute Arbeit!\p"
-	.string "Zusammen haben wir diesen kranken\n"
-	.string "Plan von TEAM MAGMA gestoppt!\p"
-	.string "Aber… sag mal…\n"
-	.string "Auf welcher Seite stehst du eigentlich?\p"
-	.string "Ach, egal.\p"
-	.string "Wir werden diese MAGMA-Lappen weiter\n"
-	.string "jagen, bis sie im Erdboden versinken.\p"
-	.string "{PLAYER}, wir sehen uns! Und dann\n"
-	.string "hoffentlich nicht als Feinde.$"
+	.string "ADRIAN: {PLAYER}! Du hast MARC\n"
+	.string "tatsächlich gestoppt…\p"
+	.string "Der Vulkan beruhigt sich wieder.\n"
+	.string "Ohne dich hätte TEAM MAGMA hier oben\l"
+	.string "eine Katastrophe ausgelöst.\p"
+	.string "Sag mal… auf wessen Seite stehst du\n"
+	.string "eigentlich wirklich?\p"
+	.string "Vergiss nicht: Der Ruf aus der Tiefe\n"
+	.string "ist noch immer da - und TEAM AQUA\l"
+	.string "wird seine Quelle finden.\p"
+	.string "Bis zum nächsten Mal, {PLAYER}. Dann\n"
+	.string "sind wir wohl wieder Gegner.$"
 
 MtChimney_Text_MagmaOutnumbersUs::
-	.string "Mist… TEAM MAGMA sind viel zu viele!\n"
-	.string "Wir saufen hier fast ab!$"
+	.string "Verdammt, TEAM MAGMA sind zu viele!\n"
+	.string "Wir kommen kaum zum Krater durch!$"
 
 MtChimney_Text_LessHabitatForWaterPokemon::
-	.string "Wenn die noch mehr Land machen, haben\n"
-	.string "die Wasser-POKéMON bald keinen Platz\l"
-	.string "mehr zum Kacken!$"
+	.string "Wenn MARC den Vulkan auslöst, gerät\n"
+	.string "das ganze Gleichgewicht aus den Fugen!$"
 
 MtChimney_Text_MagmasNameSimilar::
-	.string "Wir sind TEAM AQUA!\p"
-	.string "Die sind TEAM MAGMA!\p"
-	.string "Echt zum Kotzen, dass die so einen\n"
-	.string "ähnlichen Namen haben!$"
+	.string "TEAM MAGMA und TEAM AQUA - wir wollen\n"
+	.string "beide Antworten, aber ihre Methoden\l"
+	.string "sind Wahnsinn!$"
 
 MtChimney_Text_LavaCookiesJust200::
-	.string "LAVA-KEKSE sind das einzige Gute hier.\p"
-	.string "Nimm einen, kostet nur ¥200.\n"
-	.string "Günstiger wird's nicht.$"
+	.string "Frische LAVA-KEKSE vom SCHLOTBERG!\n"
+	.string "Nur ¥200 - perfekt nach so viel\l"
+	.string "Aufregung. Möchtest du einen?$"
 
 MtChimney_Text_ThankYouDear::
-	.string "Danke, Schätzchen!$"
+	.string "Bitte schön! Lass ihn dir schmecken!$"
 
 MtChimney_Text_YouveNotGotTheMoney::
-	.string "Ey, ohne Moos nix los.\n"
-	.string "Verpiss dich, wenn du pleite bist.$"
+	.string "Oh, dein Geld reicht leider nicht.\n"
+	.string "Komm einfach später wieder vorbei!$"
 
 MtChimney_Text_OhFineThen::
-	.string "Dann eben nicht. Pech.$"
+	.string "Kein Problem - vielleicht ein\n"
+	.string "andermal!$"
 
 MtChimney_Text_MeteoriteFittedOnMachine::
-	.string "Ein METEORIT steckt in dieser\n"
-	.string "seltsamen Maschine…\p"
-	.string "Das Teil saugt den Stein förmlich leer.$"
+	.string "Der METEORIT steckt in der Maschine\n"
+	.string "und brummt im selben Rhythmus wie der\l"
+	.string "Ruf…$"
 
 MtChimney_Text_RemoveTheMeteorite::
-	.string "Da steckt ein METEORIT drin…\n"
-	.string "Willst du das Teil einfach klauen?$"
+	.string "Der METEORIT vibriert noch schwach in\n"
+	.string "der Halterung. Ihn herausnehmen?$"
 
 MtChimney_Text_PlayerRemovedMeteorite::
-	.string "{PLAYER} hat den METEORITEN einfach\n"
-	.string "aus der Maschine gerissen. Zack!$"
+	.string "{PLAYER} nimmt den METEORITEN sicher\n"
+	.string "aus der Maschine. Das Summen stoppt!$"
 
 MtChimney_Text_PlayerLeftMeteorite::
-	.string "{PLAYER} lässt den Stein stecken.\n"
-	.string "Soll Hoenn halt brennen.$"
+	.string "{PLAYER} lässt den METEORITEN vorerst\n"
+	.string "in der Maschine zurück.$"
 
 MtChimney_Text_MachineMakesNoResponse::
-	.string "Das Ding ist tot.\n"
-	.string "Kein Saft mehr drauf.$"
+	.string "Die Maschine ist verstummt. Vom\n"
+	.string "Krater steigt nur noch ruhiger Dampf.$"
 
 MtChimney_Text_ShelbyIntro::
 	.string "Ich war gerade in den heißen Quellen\n"
