@@ -994,14 +994,13 @@ SlateportCity_Text_BushedHikingFromMauville:
 	.string "RAD gekommen.$"
 
 SlateportCity_Text_EveryoneCallsHimCaptStern:
-	.string "Der Typ, der das MUSEUM gebaut\n"
-	.string "hat, ist auch der Leiter eines Teams zur\l"
-	.string "Erforschung der Tiefsee.\p"
-	.string "Daher nennt ihn jeder KAPT. BRIGG.$"
+	.string "KAPT. BRIGG leitet die Werft und das\n"
+	.string "OZEANMUSEUM. Niemand kennt die\l"
+	.string "Tiefseegräben vor HOENN besser als er.$"
 
 SlateportCity_Text_WhatsLongLineOverThere:
-	.string "Was ist das dort drüben?\n"
-	.string "Diese Menschenansammlung…$"
+	.string "Nanu? Warum stehen so viele Leute in\n"
+	.string "blauen Uniformen vor dem MUSEUM?$"
 
 SlateportCity_Text_VisitedMuseumOften:
 	.string "Als ich noch ein Kind war, war ich oft in\n"
@@ -1010,32 +1009,31 @@ SlateportCity_Text_VisitedMuseumOften:
 	.string "Mysterien des Meeres geträumt.$"
 
 SlateportCity_Text_QuitPushing:
-	.string "Hey, du da! Hör auf zu drängeln!\n"
-	.string "Wir stehen hier ordentlich an!$"
+	.string "Hey, nicht drängeln! Wir haben Befehl,\n"
+	.string "unauffällig hineinzugehen!$"
 
 SlateportCity_Text_AquaHasPolicy:
-	.string "TEAM AQUA verfolgt die Strategie des\n"
-	.string "Versammelns und Verteilens.$"
+	.string "TEAM AQUA sammelt sich vor dem MUSEUM,\n"
+	.string "bevor KAPT. BRIGG die Tiefe erreicht!$"
 
 SlateportCity_Text_BossIsBrilliant:
-	.string "Unser BOSS ist brillant.\p"
-	.string "Wozu er jetzt wohl Interesse am\n"
-	.string "MUSEUM zeigt?$"
+	.string "ADRIAN hat die Signale zuerst erkannt.\n"
+	.string "Diesmal lassen wir DEVON und MAGMA\l"
+	.string "nicht den Vortritt!$"
 
 SlateportCity_Text_WhatsNewSchemeIWonder:
-	.string "Was hat diese neue Masche zu bedeuten?\p"
-	.string "Unser BOSS ist richtig Furcht ein-\n"
-	.string "flößend, wenn er so abgedreht ist. Ich\l"
-	.string "halte lieber Abstand und frage nicht…$"
+	.string "Seit diesem seltsamen Ruf im Meer ist\n"
+	.string "unser BOSS kaum wiederzuerkennen…\l"
+	.string "Ich stelle lieber keine Fragen.$"
 
 SlateportCity_Text_ShouldTakeItAll:
-	.string "Wenn es im MUSEUM etwas Brauchbares\n"
-	.string "gibt, dann müssen wir das an uns\l"
-	.string "nehmen!$"
+	.string "Wenn KAPT. BRIGG im MUSEUM die Karten\n"
+	.string "zum Meeresgraben hat, holen wir sie\l"
+	.string "uns!$"
 
 SlateportCity_Text_DontButtIn:
-	.string "Hey, du! Du willst dich doch wohl\n"
-	.string "nicht vordrängeln!?!$"
+	.string "Hey! Kein Vordrängeln - wir sind hier\n"
+	.string "im Einsatz für TEAM AQUA!$"
 
 SlateportCity_Text_RemindsMeOfLongLineForGames:
 	.string "Eine lange Schlange, was?\p"
@@ -1044,9 +1042,9 @@ SlateportCity_Text_RemindsMeOfLongLineForGames:
 	.string "brandheißen Spiele zu kaufen…$"
 
 SlateportCity_Text_WhyAreWeLiningUp:
-	.string "Warum stehen wir hier eigentlich an und\n"
-	.string "bezahlen? Wir sollten einfach\l"
-	.string "hineingehen.$"
+	.string "Ehrlich, warum bezahlen wir Eintritt,\n"
+	.string "wenn wir sowieso das ganze MUSEUM\l"
+	.string "übernehmen?$"
 
 SlateportCity_Text_WhatDoYouWant:
 	.string "Was? Wie?\n"
@@ -1071,11 +1069,9 @@ SlateportCity_Text_ShouldveBroughtMyGameBoy:
 	.string "Das dauert… Grummel…$"
 
 SlateportCity_Text_HotSpringsAfterOperation:
-	.string "Wenn diese Operation beendet ist,\n"
-	.string "nehme ich dich mit zu den Heißen\l"
-	.string "Quellen!\p"
-	.string "Das hat unser Boss zu mir gesagt!\n"
-	.string "Ich kann es kaum erwarten!$"
+	.string "ADRIAN meinte, nach dem Einsatz hier\n"
+	.string "suchen wir weiter im Norden nach der\l"
+	.string "zweiten Spur des Rufs…$"
 
 SlateportCity_Text_SeaIsSoWet:
 	.string "Das Meer ist wirklich überwältigend…\p"
@@ -1126,10 +1122,9 @@ SlateportCity_Text_InterviewerSoCool:
 	.string "weltberühmter Journalist.$"
 
 SlateportCity_Text_SternSaysDiscoveredSomething:
-	.string "KAPT. BRIGG sagt, sie hätten etwas auf\n"
-	.string "dem Meeresgrund entdeckt.\p"
-	.string "Ich frage mich, was das wohl ist.\n"
-	.string "Was könnte das sein???$"
+	.string "KAPT. BRIGG sagt, sie haben am Grund\n"
+	.string "des Meeres endlich den Ursprung\l"
+	.string "dieser Schwingungen gefunden!$"
 
 SlateportCity_Text_CaptainComeBackWithBigFish:
 	.string "Was ist denn hier los?\p"
@@ -1154,8 +1149,9 @@ SlateportCity_Text_MostInvaluableExperience:
 	.string "gemacht…$"
 
 SlateportCity_Text_SternMoveAheadWithExploration:
-	.string "KAPT. BRIGG: Ja, genau. Wir haben vor,\n"
-	.string "unsere Expedition weiter fortzuführen.$"
+	.string "KAPT. BRIGG: Ja, genau. Wir müssen\n"
+	.string "diese Tiefseehöhle weiter erforschen,\l"
+	.string "bevor falsche Hände sie erreichen.$"
 
 SlateportCity_Text_GabbyWonderfulThanksForInterview:
 	.string "PIA: Das ist wunderbar, KAPT. BRIGG!\n"
@@ -1173,38 +1169,28 @@ SlateportCity_Text_SternWhewFirstInterview:
 	.string "war vielleicht nervööös!$"
 
 SlateportCity_Text_OhPlayerWeMadeDiscovery:
-	.string "Oh! {PLAYER}{KUN}!\n"
-	.string "Gut siehst du aus!\p"
-	.string "Wir haben bei unserer letzten Tiefsee-\n"
-	.string "Expedition eine großartige Entdeckung\l"
-	.string "gemacht.\p"
-	.string "Wir haben auf der ROUTE 128 eine Unter-\n"
-	.string "wasserhöhle entdeckt.\p"
-	.string "Wir glauben, es ist die Höhle eines\n"
-	.string "POKéMON, das schon lange ausge-\l"
-	.string "storben ist.$"
+	.string "Oh, {PLAYER}{KUN}! Gut, dich zu sehen!\p"
+	.string "Unsere Tiefsee-Expedition war ein\n"
+	.string "Durchbruch. Auf ROUTE 128 haben wir\l"
+	.string "eine verborgene Unterwasserhöhle\l"
+	.string "entdeckt.\p"
+	.string "Genau von dort scheint dieser\n"
+	.string "unheimliche Ruf auszugehen…$"
 
 SlateportCity_Text_AquaWillAssumeControlOfSubmarine:
-	.string "Hähähä…\n"
-	.string "KAPT. BRIGG, nehme ich an.\p"
-	.string "Wir von TEAM AQUA werden das U-Boot\n"
-	.string "in unsere Gewalt nehmen!\p"
-	.string "Eure Einwände sind bedeutungslos!\n"
-	.string "Wir erwarten absolute Kooperation!\p"
-	.string "Hähähä…\n"
-	.string "Mal sehen, was ihr zu den Plänen von\l"
-	.string "TEAM AQUA sagt!$"
+	.string "Hähähä… KAPT. BRIGG, nehme ich an.\p"
+	.string "TEAM AQUA übernimmt ab hier dein\n"
+	.string "U-Boot! Wir holen uns die Quelle des\l"
+	.string "Rufs, bevor DEVON alles verdirbt!\p"
+	.string "Jeder Widerstand ist zwecklos!$"
 
 SlateportCity_Text_SternWhatWasAllThat:
-	.string "KAPT. BRIGG: Was soll das Ganze?\p"
-	.string "Sieht aus, als benutze jemand ein\n"
-	.string "Megaphon…\p"
-	.string "Wo kommt das her?$"
+	.string "KAPT. BRIGG: Diese Stimme… ADRIAN!\n"
+	.string "Woher kommt diese Durchsage?!$"
 
 SlateportCity_Text_FromHarborTryingToTakeSub:
-	.string "Das kommt von der Anlegestelle!\p"
-	.string "Das U-Boot!\n"
-	.string "Jemand versucht, es zu stehlen!$"
+	.string "Vom HAFEN! TEAM AQUA versucht,\n"
+	.string "unser Tiefsee-U-Boot zu stehlen!$"
 
 SlateportCity_Text_PleaseComeWithMe:
 	.string "{PLAYER}{KUN}!\n"
@@ -1332,25 +1318,25 @@ SlateportCity_Text_ComeBackToTradeBerryPowder:
 	.string "Wusstest du das?$"
 
 SlateportCity_Text_YouDroveTeamAquaAway:
-	.string "SCOTT: Wie?\n"
-	.string "Ich bin mir sicher, dich irgendwo schon\l"
-	.string "mal gesehen zu haben.\p"
-	.string "Habe ich mich eigentlich schon\n"
-	.string "vorgestellt? Ich bin SCOTT.\p"
-	.string "Eben ist TEAM AQUA von hier geflohen,\n"
-	.string "als sei eine Horde Hornissen hinter\l"
-	.string "ihnen her.\p"
-	.string "Lass mich raten - du hast sie verjagt?$"
+	.string "SCOTT: Moment mal… Dich kenne ich\n"
+	.string "doch! Ich bin SCOTT.\p"
+	.string "Gerade eben ist ganz TEAM AQUA aus\n"
+	.string "dem OZEANMUSEUM abgezogen - und sogar\l"
+	.string "ADRIAN sah ziemlich gereizt aus.\p"
+	.string "Lass mich raten: Du bist der Grund\n"
+	.string "dafür, stimmt's?$"
 
 SlateportCity_Text_MaybeThisTrainer:
-	.string "SCOTT: Hmm…\n"
-	.string "Vielleicht, vielleicht dieser TRAINER…$"
+	.string "SCOTT: Hmm… TEAM AQUA, TEAM MAGMA,\n"
+	.string "DEVON - alle jagen plötzlich diesem\l"
+	.string "Ruf hinterher.\p"
+	.string "Und mittendrin stehst du…$"
 
 SlateportCity_Text_LetsRegisterEachOther:
-	.string "SCOTT: Sehr gut! Ich denke, wir werden\n"
-	.string "gute Freunde werden.\p"
-	.string "Wir sollten uns in unseren POKéNAVs\n"
-	.string "eintragen.\p"
+	.string "SCOTT: Interessant. Sehr interessant.\n"
+	.string "Ich habe das Gefühl, unsere Wege\l"
+	.string "kreuzen sich noch oft.\p"
+	.string "Lass uns unsere POKéNAVs abgleichen.\p"
 	.string "… … … … …\n"
 	.string "…$"
 
@@ -1359,12 +1345,11 @@ SlateportCity_Text_RegisteredScott:
 	.string "Verzeichnis eingetragen.$"
 
 SlateportCity_Text_KeepEyeOnTrainersBeSeeingYou:
-	.string "SCOTT: Ich würde dich gerne auf deinem\n"
-	.string "Weg begleiten, aber natürlich möchte\l"
-	.string "ich auch andere Talente im Auge\p"
-	.string "behalten. Daher werde ich jetzt andere\n"
-	.string "Orte besuchen.\p"
-	.string "Wir sehen uns, {PLAYER}{KUN}!$"
+	.string "SCOTT: Wenn du weiter nach Norden\n"
+	.string "ziehst, halt Augen und Ohren offen.\l"
+	.string "TEAM AQUA war erst der Anfang.\p"
+	.string "Ich bleibe an den anderen Spuren\n"
+	.string "dran. Wir sehen uns, {PLAYER}{KUN}!$"
 
 SlateportCity_Text_TakingBattleTentChallenge:
 	.string "SCOTT: Oh, hey!\n"

@@ -477,41 +477,46 @@ Route109_EventScript_Elijah::
 	end
 
 DewfordTown_Text_BrineyLandedInSlateportDeliverGoods:
-	.string "MR. BRACK: Ahoi! Wir haben in\n"
-	.string "GRAPHITPORT CITY angelegt.\p"
-	.string "Ich vermute, du gehst jetzt zu KAPT.\n"
-	.string "BRIGG und bringst ihm die DEVON-\l"
-	.string "WAREN?$"
+	.string "MR. BRACK: Wir haben den Strand von\n"
+	.string "GRAPHITPORT CITY erreicht.\p"
+	.string "Draußen auf See war das Wasser\n"
+	.string "unheimlich unruhig - selbst PECKO\l"
+	.string "wollte nicht tief über die Wellen.\p"
+	.string "Und am Hafen habe ich Gestalten in\n"
+	.string "blauen Uniformen gesehen. Bring die\l"
+	.string "DEVON-Teile schnell zu KAPT. BRIGG!$"
 
 Route109_Text_BrineySailToDewfordQuestion:
-	.string "MR. BRACK: Überbringst du nicht die\n"
-	.string "DEVON-WAREN?\p"
-	.string "Heißt das, du willst nach FAUSTAUHAVEN\n"
-	.string "zurücksegeln?$"
+	.string "MR. BRACK: Du hast die DEVON-Teile\n"
+	.string "noch nicht bei KAPT. BRIGG abgegeben.\p"
+	.string "Willst du trotzdem erst zurück nach\n"
+	.string "FAUSTAUHAVEN segeln?$"
 
 Route109_Text_BrineyDewfordItIs:
-	.string "MR. BRACK: Also, auf nach FAUSTAUHAVEN!\p"
-	.string "Anker gelichtet!\n"
-	.string "PECKO, wir setzen Segel, mein Liebling!$"
+	.string "MR. BRACK: Verstanden - zurück nach\n"
+	.string "FAUSTAUHAVEN!\p"
+	.string "Anker lichten! PECKO, wir nehmen\n"
+	.string "Kurs auf die Insel!$"
 
 Route109_Text_BrineyDeliverDevonGoods:
-	.string "MR. BRACK: Dann geh und überbringe die\n"
-	.string "DEVON-WAREN. Ich warte hier.$"
+	.string "MR. BRACK: Gut so. Die BRIGGWERFT\n"
+	.string "liegt gleich nördlich vom Strand.\l"
+	.string "Ich halte hier am Ufer Wache.$"
 
 DewfordTown_Text_BrineyLandedInSlateport:
-	.string "MR. BRACK: Ahoi! Wir haben in\n"
-	.string "GRAPHITPORT CITY angelegt!\p"
-	.string "Wann immer du magst, können wir wieder\n"
-	.string "die Segel setzen.$"
+	.string "MR. BRACK: Sicher in GRAPHITPORT\n"
+	.string "angelegt!\p"
+	.string "Meld dich einfach, sobald wir wieder\n"
+	.string "ablegen sollen.$"
 
 Route109_Text_BrineyWhereAreWeBound:
-	.string "MR. BRACK: Ahoi! Für dich fahre ich\n"
-	.string "jederzeit wieder raus!\p"
-	.string "Nun, wo soll es hingehen?$"
+	.string "MR. BRACK: Mein Boot liegt startklar\n"
+	.string "am Ufer. Wohin soll unsere Fahrt\l"
+	.string "diesmal gehen?$"
 
 Route109_Text_BrineyTellMeWhenYouNeedToSail:
-	.string "MR. BRACK: Sag mir einfach Bescheid,\n"
-	.string "wenn wir wieder Segel setzen sollen.$"
+	.string "MR. BRACK: Alles klar. PECKO und ich\n"
+	.string "beobachten solange die Küste.$"
 
 Route109_Text_ChillAtMyPapasSpot:
 	.string "Yo, TRAINER!\n"
@@ -541,14 +546,12 @@ Route109_Text_WereGoingToMakeBigCastle:
 	.string "Und du darfst unser Diener sein.$"
 
 Route109_Text_ZigzagoonPicksUpLitter:
-	.string "Das Wasser in diesen Breiten ist sauber.\p"
-	.string "Aber ich sammle zusammen mit meinem\n"
-	.string "ZIGZACHS den Müll am Ufer auf.\p"
-	.string "Verschmutztes Wasser wird zu Regen und\n"
-	.string "gelangt in die Flüsse, aus denen wir\l"
-	.string "unser Trinkwasser gewinnen…\p"
-	.string "Verschmutzen wir das Meer, bekommen\n"
-	.string "wir den Schmutz wieder zurück.$"
+	.string "Früher war das Meer hier klar und\n"
+	.string "ruhig. Doch seit diesem tiefen Summen\l"
+	.string "spült die Flut seltsame Trümmer aus\l"
+	.string "der Tiefe an den Strand.\p"
+	.string "Mein ZIGZACHS und ich sammeln alles\n"
+	.string "auf, damit der Strand sauber bleibt.$"
 
 Route109_Text_ZigzagoonCry:
 	.string "ZIGZACHS: Guguu?$"

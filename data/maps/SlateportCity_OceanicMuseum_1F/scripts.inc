@@ -235,38 +235,43 @@ SlateportCity_OceanicMuseum_1F_Text_NotEnoughMoney:
 	.string "anscheinend nicht genug Geld bei dir.$"
 
 SlateportCity_OceanicMuseum_1F_Text_CatchUpWithYourGroup:
-	.string "Oh. Du gehörst zu der Gruppe, die gerade\n"
-	.string "hineingegangen ist?\p"
-	.string "Sie sind alle schon drin. Beeil dich,\n"
-	.string "sonst verlierst du die Gruppe.$"
+	.string "Oh, gehörst du auch zu den Leuten in\n"
+	.string "Blau, die eben hereingestürmt sind?\p"
+	.string "Geh lieber schnell weiter - sie\n"
+	.string "schienen es furchtbar eilig zu haben.$"
 
 SlateportCity_OceanicMuseum_1F_Text_AquaExistForGoodOfAll:
-	.string "Wir, TEAM AQUA, bestehen zum Besten\n"
-	.string "für alle!$"
+	.string "TEAM AQUA verhindert, dass DEVON die\n"
+	.string "Macht aus der Tiefe an sich reißt!\p"
+	.string "Wir tun das zum Schutz des Meeres!$"
 
 SlateportCity_OceanicMuseum_1F_Text_OurBossIsntHere:
-	.string "Uns wurde befohlen, uns hier zu\n"
-	.string "versammeln. Das taten wir, aber…\p"
-	.string "Unser BOSS, der Galgenvogel, ist nicht\n"
-	.string "hier.$"
+	.string "Uns wurde befohlen, das Museum\n"
+	.string "abzuriegeln, bis KAPT. BRIGG die\l"
+	.string "Daten herausrückt…\p"
+	.string "Aber ADRIAN ist noch nicht da. Und\n"
+	.string "irgendwer meinte, TEAM MAGMA sei\l"
+	.string "ebenfalls an der Küste gesichtet…$"
 
 SlateportCity_OceanicMuseum_1F_Text_WouldStuffHereMakeMeRich:
-	.string "Wenn ich diese ganzen Sachen an mich\n"
-	.string "reißen würde, wäre ich dann reich?$"
+	.string "Diese Tiefsee-Karten hier… wenn\n"
+	.string "wir die exakte Quelle des Rufs zuerst\l"
+	.string "finden, haben wir gewonnen!$"
 
 SlateportCity_OceanicMuseum_1F_Text_CanLearnForNefariousDeeds:
-	.string "Was ich hier lerne, kann ich für meine\n"
-	.string "ruchlosen Taten gut gebrauchen…$"
+	.string "In diesen Archiven stehen alte\n"
+	.string "Berichte über Beben im Meeresgraben…\l"
+	.string "Genau danach sucht der BOSS.$"
 
 SlateportCity_OceanicMuseum_1F_Text_RustboroBungled:
-	.string "Wenn dieser Idiot die Sache in\n"
-	.string "METAROST CITY nicht vermasselt hätte,\l"
-	.string "wären wir jetzt nicht hier.$"
+	.string "Hätte der Kerl im METAFLURTUNNEL\n"
+	.string "die DEVON-Teile nicht verloren,\l"
+	.string "müssten wir hier gar nicht warten!$"
 
 SlateportCity_OceanicMuseum_1F_Text_DidntHaveMoney:
-	.string "Ich hatte keine ¥50, daher habe ich\n"
-	.string "Ewigkeiten gebraucht, an der Rezeption\l"
-	.string "vorbeizukommen.$"
+	.string "Streng geheime Operation - und dann\n"
+	.string "muss ich am Eingang ¥50 Eintritt\l"
+	.string "bezahlen, um überhaupt reinzukommen!$"
 
 SlateportCity_OceanicMuseum_1F_Text_LearnAboutSeaForBattling:
 	.string "Ich möchte etwas über das Meer lernen\n"
@@ -279,10 +284,10 @@ SlateportCity_OceanicMuseum_1F_Text_SternIsRoleModel:
 	.string "Vorbild!$"
 
 SlateportCity_OceanicMuseum_1F_Text_MustBePokemonWeDontKnow:
-	.string "Das Meer ist erbarmungslos rau und\n"
-	.string "unendlich tief…\p"
-	.string "In ihm müssen viele POKéMON leben, die\n"
-	.string "wir bisher noch nicht kennen.$"
+	.string "Das Meer ist tief und unergründlich…\p"
+	.string "Wenn dort unten tatsächlich etwas\n"
+	.string "ruft, dann ist es kein gewöhnliches\l"
+	.string "POKéMON.$"
 
 SlateportCity_OceanicMuseum_1F_Text_WantSeaPokemon:
 	.string "Ich möchte ein POKéMON aus dem Meer\n"
@@ -291,23 +296,22 @@ SlateportCity_OceanicMuseum_1F_Text_WantSeaPokemon:
 	.string "schön kalt und wunderbar glitschig.$"
 
 SlateportCity_OceanicMuseum_1F_Text_RememberMeTakeThis:
-	.string "Aiyeeh!\n"
-	.string "Was machst du hier?\p"
-	.string "Ich? Ich bin von TEAM AQUA. Du hast\n"
-	.string "mich in den Boden gestampft. Erinnerst\l"
-	.string "du dich? Im METAFLURTUNNEL?\p"
-	.string "Hier, das ist für dich!\n"
-	.string "Vergeben und vergessen!$"
+	.string "Aiyeeh! Du schon wieder?!\p"
+	.string "Ich bin der aus dem METAFLURTUNNEL!\n"
+	.string "Bitte, verpfeif mich nicht beim BOSS\l"
+	.string "- ADRIAN ist schon auf dem Weg nach\l"
+	.string "oben, weil der Ruf stärker wird!\p"
+	.string "Hier, nimm diese TM und lass mich\n"
+	.string "einfach verschwinden!$"
 
 SlateportCity_OceanicMuseum_1F_Text_HopeINeverSeeYouAgain:
-	.string "Mit dieser TM kannst du mehr anfangen,\n"
-	.string "als ich es kann.\p"
-	.string "Ich hoffe, du läufst mir nie mehr über\n"
-	.string "den Weg! Muahahahaha!$"
+	.string "Vergiss, dass du mich gesehen hast!\n"
+	.string "Mit dieser TM bist du quitt mit mir!$"
 
 SlateportCity_OceanicMuseum_1F_Text_YouHaveToTakeThis:
-	.string "Oooch, komm schon!\n"
-	.string "Nimm es und lass mich gehen!$"
+	.string "Dein Beutel ist voll?! Ach komm\n"
+	.string "schon - schaff Platz, ich muss hier\l"
+	.string "weg, bevor der BOSS mich sieht!$"
 
 SlateportCity_OceanicMuseum_1F_Text_WhirlpoolExperiment:
 	.string "Eine blaue Flüssigkeit bewegt sich\n"
