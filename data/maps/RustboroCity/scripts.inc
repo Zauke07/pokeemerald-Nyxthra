@@ -6518,58 +6518,63 @@ RustboroCity_Text_TradePokemonGrowFast:
 	.string "einfach nicht auf dich… so frech!$"
 
 RustboroCity_Text_OutOfTheWay:
-	.string "Ey! Platz da!\n"
-	.string "Aus dem Weg, Mann!$"
+	.string "Aus dem Weg! Mit diesen Teilen findet\n"
+	.string "TEAM AQUA die Quelle des Rufs zuerst!$"
 
 RustboroCity_Text_WaitDontTakeMyGoods:
-	.string "Hey! HALT!\p"
-	.string "Nicht meine WAREN!!$"
+	.string "Halt! Diese DEVON-WAREN sind für\n"
+	.string "KAPT. BRIGGS Expedition bestimmt!$"
 
 RustboroCity_Text_HelpMeIWasRobbed:
-	.string "Oh hey, du bist’s!\p"
-	.string "Du warst der Held im Wald, oder?\p"
-	.string "Jetzt haben mich diese\n"
-	.string "AQUA-Clowns ausgeraubt!\p"
-	.string "Bitte hilf mir, die DEVON-WAREN\n"
-	.string "zurückzuholen!\p"
-	.string "Sonst… bin ich sowas von am Ar… äh, dran!$"
+	.string "Gut, dass du da bist! Im\n"
+	.string "BLÜTENBURGWALD hast du mir schon\l"
+	.string "geholfen, jetzt brauche ich dich\l"
+	.string "schon wieder.\p"
+	.string "TEAM AQUA hat mir die Maschinenteile\n"
+	.string "für KAPT. BRIGG gestohlen. Damit\l"
+	.string "wollen sie offenbar selbst nach der\l"
+	.string "Quelle des Rufs tauchen.\p"
+	.string "Bitte hol die DEVON-WAREN zurück! Der\n"
+	.string "Dieb ist Richtung ROUTE 116 geflohen.$"
 
 RustboroCity_Text_ShadyCharacterTookOffTowardsTunnel:
 	.string "Der Typ? Der sah nicht ganz koscher aus.\n"
 	.string "Ist in Richtung Tunnel abgehauen.$"
 
 RustboroCity_Text_YouGotItThankYou:
-	.string "Whoa! Du hast sie echt zurückgeholt?\p"
-	.string "Die DEVON-WAREN? Hammer!\n"
-	.string "Du bist der Wahnsinn!\p"
-	.string "Hier, nimm das - ein\n"
-	.string "zu gebrauchen!$"
+	.string "Die DEVON-WAREN! Du hast sie wirklich\n"
+	.string "zurückgebracht!\p"
+	.string "Hier, nimm diesen SUPERBALL als\n"
+	.string "Dankeschön.$"
 
 RustboroCity_Text_YoureLoadedWithItems:
 	.string "Äh… du bist randvoll mit Zeug.\n"
 	.string "Ich kann dir nix mehr geben - räum mal auf.$"
 
 RustboroCity_Text_PleaseComeWithMe:
-	.string "Sorry, sorry!\n"
-	.string "Komm schnell mit - das musst du sehen.$"
+	.string "Komm bitte mit zu MR. TRUMM. Er muss\n"
+	.string "erfahren, was im Tunnel passiert ist.$"
 
 RustboroCity_Text_MayHiLetsRegister:
-	.string "{COLOR RIVAL_CLR}{RIVAL}: Heeeey, {PLAYER}{KUN}!\p"
-	.string "Du hast jetzt MATCH CALL im POKéNAV!\p"
-	.string "Komm, lass uns Nummern tauschen.\n"
-	.string "Dann bleib ich dir auf den Fersen!{COLOR DARK_GRAY}$"
+	.string "{COLOR RIVAL_CLR}{RIVAL}: Da bist du ja! PROF. BIRK hat\n"
+	.string "mir von DEVONS Messungen erzählt.\p"
+	.string "Lass uns unsere Kontakte im POKéNAV\n"
+	.string "austauschen. Wenn einer von uns eine\l"
+	.string "neue Spur findet, erfährt es der\l"
+	.string "andere sofort.{COLOR DARK_GRAY}$"
 
 RustboroCity_Text_RegisteredMay:
 	.string "{RIVAL} wurde ins POKéNAV eingetragen.$"
 
 RustboroCity_Text_MayPassedBrineyWantToBattle:
-	.string "{COLOR RIVAL_CLR}{RIVAL}: Hab grad Mr. Brack im\n"
-	.string "Wald getroffen…\p"
-	.string "Der wackelt wohl zurück in seine\n"
-	.string "Hütte am Meer.\p"
-	.string "Und dein POKéDEX, {PLAYER}{KUN}?\n"
-	.string "Meiner füllt sich super!\p"
-	.string "Also, Bock auf 'nen schnellen Kampf?{COLOR DARK_GRAY}$"
+	.string "{COLOR RIVAL_CLR}{RIVAL}: MR. BRACK ist zurück zu\n"
+	.string "seiner Hütte an der Küste gegangen.\l"
+	.string "PECKO weicht ihm gar nicht mehr von\l"
+	.string "der Seite.\p"
+	.string "Seit diesem Summen fliehen immer mehr\n"
+	.string "Pokémon aus ihren Gebieten. Wenn wir\l"
+	.string "der Spur folgen, müssen unsere Teams\l"
+	.string "bereit sein. Kämpfen wir?{COLOR DARK_GRAY}$"
 
 RustboroCity_Text_MayOhHaventRaisedPokemonEnough:
 	.string "{COLOR RIVAL_CLR}{RIVAL}: Oh… echt jetzt?\p"
@@ -6588,28 +6593,30 @@ RustboroCity_Text_MayDefeat:
 	.string "Du bist besser als ich dachte!$"
 
 RustboroCity_Text_MayMrBrineyHint:
-	.string "{COLOR RIVAL_CLR}{RIVAL}: Ach ja, dieser Mr. Brack…\p"
-	.string "Du bist neu in der Gegend, aber früher war\n"
-	.string "der Typ ’ne echte Seefahrer-Legende.{COLOR DARK_GRAY}$"
+	.string "{COLOR RIVAL_CLR}{RIVAL}: MR. BRACK kann dich mit\n"
+	.string "seinem Boot mitnehmen. Du findest ihn\l"
+	.string "in seiner Hütte auf ROUTE 104.{COLOR DARK_GRAY}$"
 
 RustboroCity_Text_BrendanHiLetsRegister:
-	.string "{COLOR RIVAL_CLR}{RIVAL}: Yo, {PLAYER}!\p"
-	.string "MATCH CALL auf deinem POKéNAV? Nice!\p"
-	.string "Lass Nummern tauschen, dann bleib ich\n"
-	.string "up to date!{COLOR DARK_GRAY}$"
+	.string "{COLOR RIVAL_CLR}{RIVAL}: Endlich! Ich dachte schon,\n"
+	.string "DEVON hätte dich gleich als\l"
+	.string "Mitarbeiter eingestellt.\p"
+	.string "Lass uns unsere Kontakte im POKéNAV\n"
+	.string "austauschen. Wir suchen beide nach\l"
+	.string "diesem Ruf, da sollten wir in\l"
+	.string "Verbindung bleiben.{COLOR DARK_GRAY}$"
 
 RustboroCity_Text_RegisteredBrendan:
 	.string "{RIVAL} wurde im POKéNAV gespeichert.$"
 
 RustboroCity_Text_BrendanPassedBrineyWantToBattle:
-	.string "{COLOR RIVAL_CLR}{RIVAL}: Hab grad Mr. Brack im\n"
-	.string "Wald gesehen…\p"
-	.string "Zieht’s wohl wieder an die\n"
-	.string "Küste zurück.\p"
-	.string "Wie läuft dein POKéDEX?\n"
-	.string "Meiner? Voll nice!\p"
-	.string "Komm, wir battlen kurz.\n"
-	.string "Zeig, was du drauf hast!{COLOR DARK_GRAY}$"
+	.string "{COLOR RIVAL_CLR}{RIVAL}: MR. BRACK ist auf dem\n"
+	.string "Rückweg zu seiner Hütte. Er meinte, an\l"
+	.string "der Küste sei das Summen besonders\l"
+	.string "laut.\p"
+	.string "Bevor wir uns wieder aufteilen, will ich\n"
+	.string "sehen, wie gut dein Team inzwischen\l"
+	.string "ist. Lust auf einen Kampf?{COLOR DARK_GRAY}$"
 
 RustboroCity_Text_BrendanNoConfidenceInPokemon:
 	.string "{COLOR RIVAL_CLR}{RIVAL}: Was los?\n"
@@ -6627,9 +6634,9 @@ RustboroCity_Text_BrendanDefeat:
 	.string "Da steckt was in dir.$"
 
 RustboroCity_Text_BrendanMrBrineyHint:
-	.string "{COLOR RIVAL_CLR}{RIVAL}: Kennst du Mr. Brack?\n"
-	.string "Der chillt irgendwo am Meer.\p"
-	.string "Der war mal ein richtiger Seemann, kein Witz.{COLOR DARK_GRAY}$"
+	.string "{COLOR RIVAL_CLR}{RIVAL}: Du findest MR. BRACK in\n"
+	.string "seiner Hütte auf ROUTE 104. Sein Boot\l"
+	.string "kennt die Küste besser als jede Karte.{COLOR DARK_GRAY}$"
 
 RustboroCity_Text_TunnelNearingCompletion:
 	.string "“Schneller Tunnel, fast fertig!“\p"

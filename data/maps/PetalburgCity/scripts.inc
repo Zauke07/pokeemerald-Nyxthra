@@ -837,20 +837,21 @@ PetalburgCity_Text_WhereIsWally:
 	.string "Bestimmt hängt er wieder am Handy.$"
 
 PetalburgCity_Text_AreYouRookieTrainer:
-	.string "Ey, du da! Bist du neu oder so?\n"
-	.string "Gerade erst TRAINER geworden?\p"
-	.string "Weißt du, was man als Erstes macht,\n"
-	.string "wenn man in 'ne Stadt kommt?\p"
-	.string "Richtig - zur ARENA latschen und gucken,\n"
-	.string "ob man ne Chance hat.$"
+	.string "Hey, du kommst doch aus dem Osten!\n"
+	.string "Hast du auch diese wilden Pokémon\l"
+	.string "gesehen, die den Wald verlassen?\p"
+	.string "MAREK sammelt Berichte von allen, die\n"
+	.string "unterwegs sind. Komm mit zur ARENA, er\l"
+	.string "will bestimmt auch mit dir reden!$"
 
 PetalburgCity_Text_ThisIsPetalburgGym:
-	.string "Das hier ist die ARENA von\n"
-	.string "BLÜTENBURG CITY. Der echte Deal.$"
+	.string "Das ist MAREKS ARENA. Seit letzter\n"
+	.string "Nacht hat er hier ein paar erschöpfte\l"
+	.string "Pokémon aus dem Westen aufgenommen.$"
 
 PetalburgCity_Text_ThisIsGymSign:
-	.string "Das Logo der ARENA.\n"
-	.string "Sieht aus wie'n Fitnessstudio, oder?$"
+	.string "Das da ist das Schild der ARENA. Geh\n"
+	.string "ruhig rein, MAREK ist da.$"
 
 PetalburgCity_Text_WaterReflection:
 	.string "Mein Gesicht im Wasser…\p"

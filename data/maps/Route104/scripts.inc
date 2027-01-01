@@ -1223,9 +1223,10 @@ Route104_EventScript_Darian::
 	end
 
 Route104_Text_BrineyLivesInSeasideCottage:
-	.string "Der Typ in der Hütte da vorn? MR. BRACK?\p"
-	.string "Der war mal Seemann oder so.\n"
-	.string "Jetzt chillt er und redet mit Möwen.$"
+	.string "Der alte MR. BRACK in der Hütte da\n"
+	.string "vorn? Früher fand er sich sogar im\l"
+	.string "Sturm zurecht. Seit ein paar Nächten\l"
+	.string "bleibt er allerdings lieber an Land.$"
 
 Route104_Text_WhatsItLikeAtBottomOfSea:
 	.string "Ey… Schon mal überlegt, was unten im\n"
@@ -1321,8 +1322,10 @@ Route104_Text_RegisteredMay:
 	.string "Jetzt seid ihr Rivals auf Snapchat.$"
 
 Route104_Text_MayHowsYourPokedex:
-	.string "{COLOR RIVAL_CLR}{RIVAL}: Und, {PLAYER}{KUN}?\n"
-	.string "Wie läuft der POKéDEX-Grind?{COLOR DARK_GRAY}$"
+	.string "{COLOR RIVAL_CLR}{RIVAL}: Ich hab an der Küste\n"
+	.string "zugehört. Das Summen kommt in\l"
+	.string "regelmäßigen Abständen, wie ein\l"
+	.string "Signal.{COLOR DARK_GRAY}$"
 
 Route104_Text_MayMinesDecentLetsBattle:
 	.string "Meiner? Stabil. TikTok-ready.\n"
@@ -1361,8 +1364,12 @@ Route104_Text_RegisteredBrendan:
 	.string "Follower: +1.$"
 
 Route104_Text_BrendanHowsYourPokedex:
-	.string "{COLOR RIVAL_CLR}{RIVAL}: Yo, wie läuft dein Pokédex-\n"
-	.string "Grind? Schon alles geliket?{COLOR DARK_GRAY}$"
+	.string "{COLOR RIVAL_CLR}{RIVAL}: Weißt du was? An der Küste\n"
+	.string "hab ich das Summen gezählt. Die\l"
+	.string "Pausen sind jedes Mal gleich lang.\p"
+	.string "Entweder ist da unten etwas sehr\n"
+	.string "pünktlich, oder jemand sendet dieses\l"
+	.string "Signal absichtlich.{COLOR DARK_GRAY}$"
 
 Route104_Text_BrendanDoingGreatLetsBattle:
 	.string "Ich bin ready. Du auch?\n"

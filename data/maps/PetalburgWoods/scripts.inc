@@ -335,67 +335,76 @@ PetalburgWoods_EventScript_JamesRematch::
 	end
 
 PetalburgWoods_Text_NotAOneToBeFound:
-	.string "Hmm…\n"
-	.string "Nicht ein einziges Knilz weit und breit.$"
+	.string "Wieder dieses Summen… Und schon ist\n"
+	.string "kein einziges KNILZ mehr zu sehen.$"
 
 PetalburgWoods_Text_HaveYouSeenShroomish:
-	.string "Hey… hast du hier irgendwo\n"
-	.string "KNILZ gesehen? Ich LIEBE Knilz!\p"
-	.string "Ich würd sogar mein Team dafür\n"
-	.string "rausschmeißen.$"
+	.string "Ich arbeite für DEVON. Meine\n"
+	.string "Aufnahmen zeigen, dass dieses Summen\l"
+	.string "immer wiederkehrt - es klingt fast wie\l"
+	.string "ein Ruf.\p"
+	.string "Gerade eben hat mein Gerät sogar eine\n"
+	.string "Antwort aus der Ferne aufgezeichnet.\l"
+	.string "Hast du das auch gehört?$"
 
 PetalburgWoods_Text_IWasGoingToAmbushYou:
-	.string "Ich wollte dich eigentlich überfallen…\n"
-	.string "Aber du bummelst hier ewig rum.\p"
-	.string "Hab schon fast Moos angesetzt.\n"
-	.string "Na los - Kampfzeit!$"
+	.string "Es gab eine Antwort? Dann ist unsere\n"
+	.string "Spur richtig!$"
 
 PetalburgWoods_Text_HandOverThosePapers:
-	.string "He, du da! Du bist doch von DEVON, oder?!\p"
-	.string "Rück die Unterlagen raus. Sofort!$"
+	.string "Her mit deinen Aufnahmen, DEVON!\n"
+	.string "Unser Boot hat unter Wasser genau\l"
+	.string "denselben Ruf aufgefangen.\p"
+	.string "Wer zuerst herausfindet, woher er\n"
+	.string "kommt, findet auch die Quelle des\l"
+	.string "violetten Nebels.$"
 
 PetalburgWoods_Text_YouHaveToHelpMe:
-	.string "Aaaaaah!\p"
-	.string "Du bist doch Trainer, oder?!\n"
-	.string "Hilf mir, bevor er mich wegbeißt!$"
+	.string "Hilfe! Diese Aufzeichnungen sind\n"
+	.string "unser einziger Hinweis! Er darf sie\l"
+	.string "nicht mitnehmen!$"
 
 PetalburgWoods_Text_NoOneCrossesTeamAqua:
-	.string "Was soll das?!\n"
-	.string "Du stellst dich zwischen mich und\l"
-	.string "mein Ziel?\p"
-	.string "Niemand legt sich mit TEAM AQUA an\n"
-	.string "und kommt ungeschoren davon!\p"
-	.string "Na warte!$"
+	.string "Misch dich nicht ein! TEAM AQUA lässt\n"
+	.string "nicht zu, dass dieser Nebel auch noch\l"
+	.string "das Meer verschlingt.\p"
+	.string "Wenn wir dafür ein paar Papiere\n"
+	.string "brauchen, holen wir sie uns eben\l"
+	.string "selbst!$"
 
 PetalburgWoods_Text_YoureKiddingMe:
-	.string "Was zum…?!\n"
-	.string "Du bist echt stark! Das war fies!$"
+	.string "Was?! Wie konntest du gewinnen?$"
 
 PetalburgWoods_Text_YouveGotSomeNerve:
-	.string "Tch! Ganz schön frech, dich gegen\n"
-	.string "TEAM AQUA zu stellen!\p"
-	.string "Ich würde ja gern noch mal kämpfen,\n"
-	.string "aber mir sind die Pokémon ausgegangen…\p"
-	.string "Wir haben in METAROST noch was zu tun.\n"
-	.string "Du hast Glück gehabt - diesmal.$"
+	.string "Behalt deine Aufzeichnungen. Es gibt\n"
+	.string "noch einen anderen Weg, den Ruf zu\l"
+	.string "verfolgen.\p"
+	.string "In METAROST baut DEVON Teile für eine\n"
+	.string "Expedition zum Meeresgrund. Wir sehen\l"
+	.string "uns dort!$"
 
 PetalburgWoods_Text_ThatWasAwfullyClose:
-	.string "Puh… Das war mehr als knapp!\n"
-	.string "Danke dir, sonst wär ich jetzt\l"
-	.string "papierlos.\p"
-	.string "Hier - nimm diesen SUPERBALL\n"
-	.string "als kleines Dankeschön!$"
+	.string "Danke dir! Ohne dich hätte ich alle\n"
+	.string "Aufnahmen verloren.\p"
+	.string "Hier, nimm das als Dankeschön. Auf dem\n"
+	.string "Weg nach METAROST kannst du etwas\l"
+	.string "Verstärkung gebrauchen.$"
 
 PetalburgWoods_Text_TeamAquaAfterSomethingInRustboro:
-	.string "Der Typ von TEAM AQUA meinte doch,\n"
-	.string "sie haben noch was in METAROST vor.$"
+	.string "Seltsam ist nur: Der zweite Ruf klang\n"
+	.string "nicht wie ein Echo. Es war, als hätte\l"
+	.string "etwas absichtlich geantwortet.\p"
+	.string "Wenn TEAM AQUA in METAROST auf die\n"
+	.string "Maschinenteile aus ist, muss ich DEVON\l"
+	.string "sofort warnen.$"
 
 PetalburgWoods_Text_RandomizedReward:
-	.string "TEAM AQUA hatte auch etwas bei sich.\p"
-	.string "Im Randomizer wurde daraus\n"
-	.string "{STR_VAR_2}.\p"
-	.string "In METAROST scheinen sie noch nach\n"
-	.string "etwas anderem zu suchen.$"
+	.string "Gut, dass ich dir {STR_VAR_2} geben\n"
+	.string "konnte.\p"
+	.string "Der zweite Ruf klang wie eine\n"
+	.string "absichtliche Antwort. Ich muss DEVON\l"
+	.string "sofort warnen, dass TEAM AQUA hinter\l"
+	.string "den Maschinenteilen her ist.$"
 
 PetalburgWoods_Text_ICantBeWastingTime:
 	.string "Oh Mist, keine Zeit!\n"

@@ -349,12 +349,12 @@ Route116_EventScript_Johnson::
 	end
 
 Route116_Text_ScoundrelMadeOffWithPeeko:
-	.string "Oooh, was mach ich bloß?!?\p"
-	.string "PECKO und ich waren nur gemütlich\n"
-	.string "unterwegs, und plötzlich tauchte so'n\l"
-	.string "Zwielichtiger Typ auf!\p"
-	.string "Der hat mir einfach PECKO geklaut!\p"
-	.string "Oooooaaah! PECKO!!$"
+	.string "PECKO! Wo bist du?! Sie hat plötzlich\n"
+	.string "aufgehorcht und ist einem Summen\l"
+	.string "gefolgt.\p"
+	.string "Drüben beim METAFLURTUNNEL hat TEAM\n"
+	.string "AQUA sie geschnappt! Bitte hilf meiner\l"
+	.string "kleinen PECKO!$"
 
 Route116_Text_WantToDigTunnel:
 	.string "Raaaah!\p"

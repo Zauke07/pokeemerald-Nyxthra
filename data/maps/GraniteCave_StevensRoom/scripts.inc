@@ -115,12 +115,17 @@ GraniteCave_StevensRoom_Text_ImStevenLetterForMe:
 	.string "Ein BRIEF? Für mich?$"
 
 GraniteCave_StevensRoom_Text_ThankYouTakeThis:
-	.string "TROY: Ich danke dir wirklich.\p"
-	.string "Du bist für diesen Brief so weit gegangen.\n"
-	.string "Hier - diese TM enthält STAHLFLÜGEL,\l"
-	.string "eine meiner Lieblingsattacken.\p"
-	.string "Sie ist nützlich gegen viele Typen,\n"
-	.string "besonders in gefährlichen Höhlen.$"
+	.string "TROY: Danke, dass du den Brief\n"
+	.string "persönlich gebracht hast. MR. TRUMM\l"
+	.string "schreibt von einem wiederkehrenden\l"
+	.string "Ruf…\p"
+	.string "Die Steine hier in der Höhle haben\n"
+	.string "heute früh angefangen, im gleichen\l"
+	.string "Takt zu schwingen. Dann kommt dieses\l"
+	.string "Phänomen nicht nur aus dem Meer.\p"
+	.string "Ich untersuche das weiter. Nimm diese\n"
+	.string "TM mit STAHLFLÜGEL. Sie kann dir auf\l"
+	.string "deinem Weg helfen.$"
 
 GraniteCave_StevensRoom_Text_CouldBecomeChampionLetsRegister:
 	.string "TROY: Deine Pokémon wirken stark\n"
