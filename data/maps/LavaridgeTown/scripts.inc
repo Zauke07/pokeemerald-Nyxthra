@@ -284,136 +284,125 @@ LavaridgeTown_EventScript_HerbShopSign::
 	end
 
 LavaridgeTown_Text_MayNiceBadgesTakeThis::
-	.string "{COLOR RIVAL_CLR}{RIVAL}: {PLAYER}{KUN}! Dass ich dich hier\n"
-	.string "treffen muss, versaut mir echt den Tag.\p"
-	.string "Oh? Während ich mich in den Quellen\n"
-	.string "amüsiert habe, hast du dir den Orden\n"
-	.string "erschlichen? Glück muss man haben.\p"
-	.string "Hast wohl im Lotto gewonnen und dir\n"
-	.string "ein paar starke POKéMON gekauft…\l"
-	.string "Oder hast du sie tatsächlich trainiert?\p"
-	.string "Egal, nimm das hier, bevor du in der\n"
-	.string "Wüste noch jämmerlich krepierst.{COLOR DARK_GRAY}$"
+	.string "{COLOR RIVAL_CLR}{RIVAL}: {PLAYER}{KUN}! Endlich sehe ich\n"
+	.string "dich wieder!\p"
+	.string "Die Beben vom SCHLOTBERG waren bis\n"
+	.string "hier hinunter zu spüren - und jetzt\l"
+	.string "hast du nicht nur TEAM MAGMA gestoppt,\l"
+	.string "sondern auch FLAVIAs Orden geholt!\p"
+	.string "Hier, nimm das mit. Das wirst du auf\n"
+	.string "ROUTE 111 gut gebrauchen können.{COLOR DARK_GRAY}$"
 
 LavaridgeTown_Text_MayExplainGoGogglesChallengeDad::
-	.string "{COLOR RIVAL_CLR}{RIVAL}: Mit diesen GO-GOGGLES heulst\n"
-	.string "du wenigstens nicht rum, wenn dir der\n"
-	.string "Sand in die Augen fliegt.\p"
-	.string "Aber mal im Ernst, {PLAYER}{KUN}…\n"
-	.string "Du und Orden sammeln…\p"
-	.string "Du versuchst es echt krampfhaft, nur\n"
-	.string "damit ich dich nicht wieder auslache!\p"
-	.string "{PLAYER}{KUN}, ich geh jetzt mal zu deinem\n"
-	.string "Vadda in die ARENA von Blütenburg City.\p"
-	.string "Der kann mir wenigstens einen echten\n"
-	.string "Kampf bieten. Ciao!{COLOR DARK_GRAY}$"
+	.string "{COLOR RIVAL_CLR}{RIVAL}: Das ist ein WÜSTENGLAS. Damit\n"
+	.string "kommst du sicher durch den Sandsturm\l"
+	.string "auf ROUTE 111.\p"
+	.string "Gerüchten zufolge wurden dort draußen\n"
+	.string "ebenfalls seltsame Werte gemessen…\p"
+	.string "Ich selbst mache mich jetzt auf den\n"
+	.string "Weg nach BLÜTENBURG CITY, um deinen\l"
+	.string "Vater herauszufordern. Wenn wir\l"
+	.string "mithalten wollen, brauchen wir jede\l"
+	.string "Erfahrung. Wir sehen uns, {PLAYER}{KUN}!{COLOR DARK_GRAY}$"
 
 LavaridgeTown_Text_BrendanNiceBadgesTakeThis::
-	.string "{COLOR RIVAL_CLR}{RIVAL}: {PLAYER}, hey. Musste das sein?\n"
-	.string "Sogar hier muss ich deine Fratze sehen.\p"
-	.string "Hmm…\n"
-	.string "Ein paar Orden hast du ja gesammelt.\n"
-	.string "Muss wohl an der miesen KI liegen.\p"
-	.string "Na gut.\n"
-	.string "Nimm den Schrott hier, ich hab eh zwei.{COLOR DARK_GRAY}$"
+	.string "{COLOR RIVAL_CLR}{RIVAL}: {PLAYER}! Gut, dass du heil vom\n"
+	.string "SCHLOTBERG zurück bist.\p"
+	.string "Dass du MARC oben gestoppt und auch\n"
+	.string "noch FLAVIA besiegt hast, spricht sich\l"
+	.string "hier schon herum.\p"
+	.string "Hier - ich habe etwas besorgt, das\n"
+	.string "dir in der Wüste hilft.{COLOR DARK_GRAY}$"
 
 LavaridgeTown_Text_BrendanExplainGoGogglesChallengeDad::
-	.string "{COLOR RIVAL_CLR}{RIVAL}: Steck die Brille ein, wenn du\n"
-	.string "in der Wüste nicht blind werden willst.\p"
-	.string "Da gibt's POKéMON, die nur dort im Dreck\n"
-	.string "hocken. Kannst ja mal danach buddeln.\p"
-	.string "Ich hab Wichtigeres vor…\n"
-	.string "Ich werd deinen Vadda herausfordern,\l"
-	.string "den Boss von Blütenburg City.\p"
-	.string "Ganz ehrlich, {PLAYER}, ich frag mich echt,\n"
-	.string "ob du adoptiert bist. Dein Alter sieht\l"
-	.string "nämlich nach was aus, im Gegensatz zu dir.\p"
-	.string "Man sieht sich!{COLOR DARK_GRAY}$"
+	.string "{COLOR RIVAL_CLR}{RIVAL}: Mit diesem WÜSTENGLAS hält dich\n"
+	.string "der Sandsturm auf ROUTE 111 nicht\l"
+	.string "mehr auf.\p"
+	.string "Ich ziehe jetzt Richtung BLÜTENBURG\n"
+	.string "CITY, um deinen Vater in der ARENA\l"
+	.string "herauszufordern. Du solltest das auch\l"
+	.string "versuchen, sobald du bereit bist.\p"
+	.string "Bleib vorsichtig, {PLAYER}!{COLOR DARK_GRAY}$"
 
 LavaridgeTown_Text_HaveEggWillYouTakeIt::
-	.string "Ich hab hier so ’n EI rumliegen.\p"
-	.string "Ich dachte, wenn ich es im heißen Sand\n"
-	.string "vergrabe, schlüpft es schneller. War wohl\l"
-	.string "nichts. Jetzt hab ich keine Lust mehr drauf.\p"
-	.string "Man sagt, es braucht Bewegung und\n"
-	.string "andere POKéMON um sich rum.\p"
-	.string "Du siehst aus, als hättest du eh nichts\n"
-	.string "Besseres zu tun.\n"
-	.string "Willst du den Ballast hier mitschleppen?$"
+	.string "Ich hüte hier schon eine ganze Weile\n"
+	.string "dieses POKéMON-EI im warmen Sand.\p"
+	.string "Aber Wärme allein reicht wohl nicht -\n"
+	.string "es braucht Bewegung und starke\l"
+	.string "Gefährten an seiner Seite.\p"
+	.string "Du wirkst wie jemand, dem man ein\n"
+	.string "junges Leben anvertrauen kann. Nimmst\l"
+	.string "du dieses EI mit auf deine Reise?$"
 
 LavaridgeTown_Text_HopeYoullWalkPlentyWithEgg::
-	.string "Gut! Dann beweg mal deinen Hintern\n"
-	.string "und bring das Ding zum Schlüpfen!$"
+	.string "Wunderbar! Geh viel mit ihm spazieren\n"
+	.string "- dann schlüpft es bestimmt bald!$"
 
 LavaridgeTown_Text_NoRoomForThisEgg::
-	.string "Häh? Dein Team ist voll. Ich behalt\n"
-	.string "den Müll doch nicht für dich auf!$"
+	.string "Oh, du hast gerade keinen Platz mehr\n"
+	.string "im Team. Komm einfach wieder, wenn\l"
+	.string "du einen Platz frei hast!$"
 
 LavaridgeTown_Text_AsYouWishThen::
-	.string "Wie du meinst…\p"
-	.string "Dann gammelt das EI halt weiter hier\n"
-	.string "rum. Wenn du deine Meinung änderst,\n"
-	.string "weißt du ja, wo ich hocke.$"
+	.string "Verstehe… Ich passe weiter gut auf\n"
+	.string "das EI auf. Sag einfach Bescheid,\l"
+	.string "falls du es dir anders überlegst.$"
 
 LavaridgeTown_Text_EverySoOftenEggFoundAtDayCare::
-	.string "In der Pension finden sie ständig EIER.\p"
-	.string "Keine Ahnung, was die POKéMON da\n"
-	.string "treiben, wenn keiner hinguckt.$"
+	.string "In der PENSION auf ROUTE 117 werden\n"
+	.string "manchmal POKéMON-EIER gefunden - ein\l"
+	.string "kleines Wunder in unruhigen Zeiten.$"
 
 LavaridgeTown_Text_HotSpringsNeverRunDry::
-	.string "Wir pumpen hier ohne Ende Wasser ab,\n"
-	.string "und trotzdem versiegt das Zeug nie.\p"
-	.string "Ziemlich unheimlich, wenn du mich fragst.\p"
-	.string "Unter uns blubbert Magma und erhitzt\n"
-	.string "die ganze Brühe. Hoffentlich fliegen wir\n"
-	.string "nicht irgendwann in die Luft.$"
+	.string "Das Wasser der heißen Quellen wird\n"
+	.string "direkt vom SCHLOTBERG erwärmt.\p"
+	.string "Als der Berg eben bebte, wurde das\n"
+	.string "Becken plötzlich kochend heiß - zum\l"
+	.string "Glück hat sich alles wieder beruhigt!$"
 
 LavaridgeTown_Text_PokemonNippedBackside::
-	.string "Sich hier im Sand einbuddeln zu lassen…\p"
-	.string "Einfach nur geil… seufz…\p"
-	.string "Häh? GYAah! VERDAMMT!\p"
-	.string "Irgendein Mistvieh hat mir gerade voll\n"
-	.string "in den Arsch gebissen!$"
+	.string "Sich im warmen Sand zu entspannen ist\n"
+	.string "herrlich… Au! Hey, da hat mich gerade\l"
+	.string "ein kleines POKéMON gezwickt!$"
 
 LavaridgeTown_Text_OhYouLikeHotSprings::
-	.string "Was? Du hängst auch in heißen Quellen\n"
-	.string "rum?\p"
-	.string "Bist du nicht ein bisschen zu jung,\n"
-	.string "um hier wie ’n alter Sack zu entspannen?$"
+	.string "Magst du die heißen Quellen auch?\n"
+	.string "Nach einem harten Aufstieg gibt es\l"
+	.string "nichts Besseres zum Durchatmen.$"
 
 LavaridgeTown_Text_BatheInHotSpringsEveryDay::
-	.string "Ich hock hier jeden Tag im Wasser.\p"
-	.string "Vielleicht werd ich dann auch mal so\n"
-	.string "ne heiße Braut wie Flavia.$"
+	.string "Ich bade jeden Tag hier - das hält\n"
+	.string "Körper und Geist genauso wach wie\l"
+	.string "FLAVIAs Feuer-POKéMON!$"
 
 LavaridgeTown_Text_IfPokemonInHotSprings::
-	.string "Stell dir mal vor, Leute würden ihre\n"
-	.string "POKéMON hier einfach reinschmeißen.\p"
-	.string "Ein Elektro-Bad wär der absolute Killer.\n"
-	.string "Oder direkt ein Lava-Bad… autsch.$"
+	.string "Stell dir vor, die Menschen müssten\n"
+	.string "auf die Wärme des Vulkans verzichten -\l"
+	.string "oder er bräche aus. Beides wäre fatal.$"
 
 LavaridgeTown_Text_HotSpringsClaims::
-	.string "Die behaupten ja, das Wasser hier heilt\n"
-	.string "alles: Stress, Muskelkater, Liebeskummer\n"
-	.string "und Geldnot… Wer’s glaubt, wird selig.$"
+	.string "Man sagt, das Quellwasser vertreibt\n"
+	.string "Müdigkeit und Sorgen. Gerade heute\l"
+	.string "können wir das alle gut gebrauchen!$"
 
 LavaridgeTown_Text_TownSign::
-	.string "Bad Lavastadt\p"
-	.string "“POKéMON CENTER & HEIßE QUELLEN\n"
-	.string "Hier kannst du deine Wunden lecken!”$"
+	.string "BAD LAVASTADT\n"
+	.string "“Heilende Quellen am Fuß des\l"
+	.string "SCHLOTBERGS”$"
 
 LavaridgeTown_Text_GymSign::
-	.string "ARENA von Bad Lavastadt\n"
-	.string "LEITERIN: Flavia\l"
-	.string "“Vorsicht: Verbrennungsgefahr für Lappen!”$"
+	.string "POKéMON-ARENA BAD LAVASTADT\n"
+	.string "LEITERIN: FLAVIA\l"
+	.string "“Eine Flamme voller Leidenschaft!”$"
 
 LavaridgeTown_Text_HerbShopSign::
 	.string "POKéMON-KRÄUTERLADEN\n"
-	.string "“Schmeckt scheiße, hilft aber - vielleicht!”$"
+	.string "“Bitter im Geschmack, stark in der\l"
+	.string "Wirkung!”$"
 
 LavaridgeTown_Text_ReceivedTheEgg::
-	.string "{PLAYER} hat das EI von der alten\n"
-	.string "Schachtel übernommen!$"
+	.string "{PLAYER} nimmt das POKéMON-EI\n"
+	.string "behutsam entgegen!$"
 
 LavaridgeTown_EventScript_VulkanwachtSign::
 	msgbox LavaridgeTown_Text_VulkanwachtSign, MSGBOX_SIGN

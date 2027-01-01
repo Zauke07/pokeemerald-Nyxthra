@@ -165,13 +165,13 @@ JaggedPass_Text_EricPostBattle::
 	.string "mir keiner was vor!$"
 
 JaggedPass_Text_DianaIntro::
-	.string "Das hier ist kein Sonntagsspaziergang.\n"
-	.string "Pack dein Picknick wieder ein und\l"
-	.string "verpiss dich nach Hause!$"
+	.string "Der STEILPASS ist heute noch unruhiger\n"
+	.string "als sonst - spürst du das Beben im\l"
+	.string "Gestein? Zeig, ob du standhältst!$"
 
 JaggedPass_Text_DianaDefeat::
-	.string "Ohhh, nein!\n"
-	.string "Dieser Boden ist verfluchter Abfall!$"
+	.string "Stark… Selbst auf diesem Geröll\n"
+	.string "bringst du mich ins Wanken!$"
 
 JaggedPass_Text_DianaPostBattle::
 	.string "Wusstest du das?\p"
@@ -227,26 +227,23 @@ JaggedPass_Text_EthanPostRematch::
 	.string "endlich ein KUNSTRAD holen…$"
 
 JaggedPass_Text_GruntIntro::
-	.string "Wah!\n"
-	.string "Was lungerst du hier rum?\p"
-	.string "Was ich hier mache?\p"
-	.string "Geht dich einen feuchten Dreck an,\n"
-	.string "du Schnüffler!$"
+	.string "Halt! Was suchst du am STEILPASS?!\p"
+	.string "Nach dem Rückzug vom SCHLOTBERG\n"
+	.string "sammeln wir uns wieder - du hast hier\l"
+	.string "nichts verloren!$"
 
 JaggedPass_Text_GruntDefeat::
-	.string "Urrrgh…\p"
-	.string "Ich hätte sofort in unser VERSTECK\n"
-	.string "verschwinden sollen…$"
+	.string "Mist… Ich hätte sofort tiefer in den\n"
+	.string "Berg verschwinden sollen…$"
 
 JaggedPass_Text_GoWhereverYouWant::
-	.string "Okay, okay!\n"
-	.string "Du bist ja schon gut, Mann!\p"
-	.string "Vergiss einfach, dass du mich gesehen hast.\n"
-	.string "Zisch ab, wo immer du willst!$"
+	.string "Schon gut, schon gut! Du hast mich\n"
+	.string "geschlagen - vergiss einfach, dass du\l"
+	.string "mich hier am Hang gesehen hast!$"
 
 JaggedPass_Text_BoulderShakingInResponseToEmblem::
-	.string "Oh! Dieser Klunker vibriert, weil das\n"
-	.string "MAGMA-EMBLEM in der Nähe ist!$"
+	.string "Die Felswand bebt plötzlich - sie\n"
+	.string "reagiert direkt auf das MAGMA-EMBLEM!$"
 
 JaggedPass_Text_JulioIntro::
 	.string "Aiyeeh! Es ist so verdammt gruselig,\n"
@@ -268,6 +265,7 @@ JaggedPass_Text_AutumnDefeat::
 	.string "Was ist da schiefgelaufen?$"
 
 JaggedPass_Text_AutumnPostBattle::
-	.string "Was ist das eigentlich für ein hässlicher\n"
-	.string "Felsbrocken da oben am Hügel?$"
+	.string "Manchmal hört man hinter dem großen\n"
+	.string "Felsbrocken am Hang gedämpfte Stimmen…\l"
+	.string "Ob sich da oben jemand versteckt?$"
 
