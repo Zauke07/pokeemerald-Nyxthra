@@ -27,9 +27,9 @@ DewfordTown_House1_Text_LotToBeSaidForLivingOnIsland:
 DewfordTown_House1_Text_LifeGoesSlowlyOnIsland:
 	.string "Früher habe ich in GRAPHITPORT CITY\n"
 	.string "gelebt - laut, hektisch, voll.\p"
-	.string "Hier ist alles langsamer. Ruhiger.\n"
-	.string "Das Meer direkt vor der Tür…\l"
-	.string "Mehr brauche ich nicht zum Glück.$"
+	.string "Hier war es jahrelang still. Doch\n"
+	.string "seit ein paar Nächten vibriert der\l"
+	.string "Boden, sobald die Flut zurückgeht…$"
 
 DewfordTown_House1_Text_Zigzagoon:
 	.string "ZIGZACHS: Ziguuh!$"

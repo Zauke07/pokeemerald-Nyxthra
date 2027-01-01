@@ -18,21 +18,23 @@ GraniteCave_1F_EventScript_ReceivedFlash::
 	end
 
 GraniteCave_1F_Text_GetsDarkAheadHereYouGo:
-	.string "He, warte kurz!\n"
-	.string "Dort vorne wird's richtig finster.\l"
-	.string "Ohne Licht sieht man kein Stück.\p"
-	.string "So ein anderer Typ war vorhin hier…\n"
-	.string "TROY hieß der wohl. Der kennt sich aus.\p"
-	.string "Der kann BLITZ einsetzen - kein Problem\n"
-	.string "für ihn also.\p"
-	.string "Aber hey, wir WANDERER halten zusammen!\n"
-	.string "Also nimm das hier, könnte helfen.$"
+	.string "Halt, warte kurz!\n"
+	.string "Weiter unten ist es stockfinster -\l"
+	.string "und heute ist die Höhle unruhiger\l"
+	.string "als sonst.\p"
+	.string "Die Felsen brummen im Takt, und die\n"
+	.string "wilden POKéMON sind aufgescheucht.\p"
+	.string "Vorhin ist ein Mann namens TROY mit\n"
+	.string "BLITZ hinabgestiegen, um das Gestein\l"
+	.string "zu untersuchen.\p"
+	.string "Wenn du ihm folgst, geh nicht blind\n"
+	.string "hinein. Nimm das hier mit!$"
 
 GraniteCave_1F_Text_ExplainFlash:
-	.string "Bring einem deiner Pokémon die VM BLITZ\n"
-	.string "bei und setz sie hier ein.\p"
-	.string "Dann wird’s deutlich heller - wie'n\n"
-	.string "Scheinwerfer in der Nacht.\p"
-	.string "Aber Vorsicht: Du brauchst den ORDEN\n"
-	.string "von FAUSTAUHAVEN, sonst klappt’s nicht.$"
+	.string "Bring einem deiner POKéMON die VM\n"
+	.string "BLITZ bei, dann siehst du den Weg\l"
+	.string "tief in der GRANITHÖHLE.\p"
+	.string "Ohne den ORDEN von FAUSTAUHAVEN\n"
+	.string "kannst du BLITZ allerdings noch nicht\l"
+	.string "außerhalb von Kämpfen einsetzen.$"
 

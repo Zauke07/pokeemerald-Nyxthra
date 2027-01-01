@@ -672,9 +672,11 @@ DewfordTown_EventScript_PhraseNotTrendyEnough::
 	end
 
 DewfordTown_Text_TinyIslandCommunity:
-	.string "FAUSTAUHAVEN ist 'ne winzige Insel…\n"
-	.string "Aber wehe, was hier im Trend ist - das\l"
-	.string "müssen dann alle sofort haben!$"
+	.string "FAUSTAUHAVEN ist eigentlich eine\n"
+	.string "friedliche kleine Insel…\p"
+	.string "Aber bei Ebbe hört man aus Richtung\n"
+	.string "der GRANITHÖHLE neuerdings ein\l"
+	.string "seltsames, tiefes Brummen.$"
 
 DewfordTown_Text_TownSign:
 	.string "FAUSTAUHAVEN\n"
@@ -690,47 +692,57 @@ DewfordTown_Text_HallSign:
 	.string "“Alle Trends an einem Ort!”$"
 
 Route104_Text_LandedInDewfordDeliverLetter:
-	.string "MR. BRACK: Ahoi! Landgang in\n"
-	.string "FAUSTAUHAVEN abgeschlossen!\p"
-	.string "Zeit, dem guten TROY seinen BRIEF zu\n"
-	.string "bringen, oder?$"
+	.string "MR. BRACK: Sicher angelegt! Das hier\n"
+	.string "ist FAUSTAUHAVEN.\p"
+	.string "Hast du es draußen gespürt? Das Meer\n"
+	.string "war um die Insel herum unheimlich\l"
+	.string "still - fast wie vor einem Sturm.\p"
+	.string "TROY hält sich meistens in der\n"
+	.string "GRANITHÖHLE im Nordwesten auf. Bring\l"
+	.string "ihm MR. TRUMMs BRIEF. Ich warte hier.$"
 
 DewfordTown_Text_SetSailBackToPetalburg:
-	.string "MR. BRACK: Den BRIEF abgegeben?\p"
-	.string "Oder zurück nach BLÜTENBURG?$"
+	.string "MR. BRACK: Hast du TROY den BRIEF\n"
+	.string "schon übergeben?\p"
+	.string "Oder sollen wir zuerst zurück nach\n"
+	.string "BLÜTENBURG fahren?$"
 
 DewfordTown_Text_PetalburgWereSettingSail2:
-	.string "MR. BRACK: BLÜTENBURG CITY - ok!\p"
-	.string "Anker lichten!\n"
-	.string "PECKO, mein Schatz - Segel setzen!$"
+	.string "MR. BRACK: Verstanden, Kurs zurück\n"
+	.string "nach BLÜTENBURG!\p"
+	.string "Anker lichten! PECKO, wir fahren\n"
+	.string "wieder heimwärts!$"
 
 DewfordTown_Text_PetalburgWereSettingSail:
-	.string "MR. BRACK: BLÜTENBURG CITY - klaro!\p"
-	.string "Anker lichten!\n"
-	.string "PECKO, mein Schatz - Segel setzen!$"
+	.string "MR. BRACK: Zurück nach BLÜTENBURG\n"
+	.string "also. Wird gemacht!\p"
+	.string "Anker lichten! PECKO, Kurs Nordost!$"
 
 DewfordTown_Text_SlateportWereSettingSail:
-	.string "MR. BRACK: GRAPHITPORT CITY also?\p"
-	.string "Anker lichten!\n"
-	.string "PECKO, Segel setzen!$"
+	.string "MR. BRACK: GRAPHITPORT CITY! Dann\n"
+	.string "bringen wir die Teile zu KAPT. BRIGG.\p"
+	.string "Halt dich gut fest - draußen auf dem\n"
+	.string "offenen Meer ist die Strömung stark.\l"
+	.string "PECKO, volle Kraft voraus!$"
 
 DewfordTown_Text_GoDeliverIllBeWaiting:
-	.string "MR. BRACK: Bring TROY den BRIEF.\n"
-	.string "Ich bleib hier solange gechillt.$"
+	.string "MR. BRACK: Alles klar. Erledige erst\n"
+	.string "deine Sache mit TROY - PECKO und ich\l"
+	.string "behalten solange die Bucht im Blick.$"
 
 DewfordTown_Text_BrineyLandedInDewford:
-	.string "MR. BRACK: Ahoi! Willkommen in\n"
-	.string "FAUSTAUHAVEN!\p"
-	.string "Sag Bescheid, wenn du wieder aufs\n"
-	.string "Wasser willst.$"
+	.string "MR. BRACK: Wieder sicher in\n"
+	.string "FAUSTAUHAVEN angelegt!\p"
+	.string "Sag einfach Bescheid, wenn wir wieder\n"
+	.string "auslaufen sollen.$"
 
 DewfordTown_Text_WhereAreWeBound:
-	.string "MR. BRACK: Sag an - wohin soll's gehen?\p"
-	.string "Ich fahre dich überall hin!$"
+	.string "MR. BRACK: Das Boot ist klar zum\n"
+	.string "Auslaufen. Wohin soll es gehen?$"
 
 DewfordTown_Text_JustTellMeWhenYouNeedToSetSail:
-	.string "MR. BRACK: Rühr dich einfach,\n"
-	.string "wenn wir lossegeln sollen.$"
+	.string "MR. BRACK: Kein Stress. Ich halte\n"
+	.string "hier am Steg die Augen offen.$"
 
 DewfordTown_Text_GettingItchToFish:
 	.string "Hier ist DER Spot zum Angeln!\n"
@@ -839,9 +851,9 @@ DewfordTown_Text_PlayerAlphaOver:
 	.string "zurück nach Metarost City komme.{COLOR WHITE}$"
 
 DewfordTown_Text_BrineyBoatRepaired:
-	.string "MR. BRACK: Aye! Der Motor läuft wieder.\n"
-	.string "Wir können jederzeit auslaufen!\p"
-	.string "Wohin soll's gehen?$"
+	.string "MR. BRACK: Gut! Alles ist wieder\n"
+	.string "startklar und die See lässt uns durch.\p"
+	.string "Wohin setzen wir jetzt Kurs?$"
 
 DewfordTown_Text_ReturnToMrTrumm:
 	.string "Mr. Brack: Warte, {PLAYER}!\p"

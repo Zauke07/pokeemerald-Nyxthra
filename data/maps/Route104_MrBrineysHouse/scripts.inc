@@ -95,62 +95,61 @@ Route104_MrBrineysHouse_EventScript_Peeko::
 	end
 
 Route104_MrBrineysHouse_Text_WaitUpPeeko:
-	.string "Mr. Brack: Chill mal, Mädel!\n"
-	.string "PECKO, renn nicht wieder los\n"
-    .string "wie auf Red Bull!$"
+	.string "MR. BRACK: Ruhig, PECKO! Nicht so\n"
+	.string "stürmisch, mein Mädchen…$"
 
 Route104_MrBrineysHouse_Text_ItsYouLetsSailToDewford:
-	.string "Oh, du bist das!\n"
-	.string "{PLAYER}{KUN}, mein Retter - PECKO\l"
-    .string "schuldet dir ihr Leben!\p"
-	.string "Also willst du auf große Reise?\n"
-	.string "BRIEF nach FAUSTAUHAVEN, Paket\l"
-    .string "nach GRAPHITPORT?\p"
-	.string "Uff, Amazon-Express oder was?\p"
-	.string "Aber hey - ich bin dabei.\n"
-	.string "Kapitän BRACK bringt dich überall hin.\p"
-	.string "Pack die Badehose ein - auf\n"
-    .string "nach FAUSTAUHAVEN!$"
+	.string "Ah, {PLAYER}{KUN}! Gut, dass du da bist.\n"
+	.string "PECKO ist immer noch unruhig, seit\l"
+	.string "dieses Summen von der Küste herüber-\l"
+	.string "zieht.\p"
+	.string "Du musst also mit MR. TRUMMs BRIEF\n"
+	.string "nach FAUSTAUHAVEN und später mit den\l"
+	.string "DEVON-Teilen weiter nach GRAPHITPORT?\p"
+	.string "Die Strömungen draußen spielen seit\n"
+	.string "Tagen verrückt, aber ich kenne jede\l"
+	.string "sichere Rinne. Ich bring dich hin.\p"
+	.string "Bist du bereit für die Überfahrt\n"
+	.string "nach FAUSTAUHAVEN?$"
 
 Route104_MrBrineysHouse_Text_SetSailForDewford:
-	.string "Mr. Brack: Und los geht’s!\n"
-    .string "FAUSTAUHAVEN, wir kommen!\p"
-	.string "Anker hoch!\n"
-	.string "PECKO, Navi an - Kurs Südwest!$"
+	.string "MR. BRACK: Alles klar, dann los!\n"
+	.string "FAUSTAUHAVEN liegt vor uns.\p"
+	.string "Anker lichten! PECKO, wir halten Kurs\n"
+	.string "durch die ruhige Strömung!$"
 
 Route104_MrBrineysHouse_Text_DeclineDeliverySail:
-	.string "Mr. Brack: Echt jetzt? Du lässt mich\n"
-	.string "hier einfach stehen?\p"
-	.string "Na gut. Wenn du wieder Bock hast -\n"
-	.string "einfach Bescheid geben.$"
+	.string "MR. BRACK: Verstehe. Bereite dich\n"
+	.string "lieber in Ruhe vor - auf See weiß man\l"
+	.string "gerade nie, was einen erwartet.\p"
+	.string "Sag einfach Bescheid, sobald wir\n"
+	.string "ablegen können.$"
 
 Route104_MrBrineysHouse_Text_NeedToMakeDeliveriesSailToDewford:
-	.string "Mr. Brack: Aha! Ich weiß, was anliegt.\p"
-	.string "Brief nach FAUSTAUHAVEN, Paket\n"
-	.string "nach GRAPHITPORT? Klassiker!\p"
-	.string "Ich bin dein Uber-Boat - los geht’s\n"
-	.string "erstmal nach FAUSTAUHAVEN!$"
+	.string "MR. BRACK: Der versiegelte BRIEF für\n"
+	.string "TROY und die Teile für KAPT. BRIGG…\l"
+	.string "Beides duldet keinen Aufschub.\p"
+	.string "Wollen wir jetzt nach FAUSTAUHAVEN\n"
+	.string "ablegen?$"
 
 Route104_MrBrineysHouse_Text_NeedToDeliverPackageSailToDewford:
-	.string "Mr. Brack: Ich kenn den Blick.\n"
-    .string "Du willst liefern.\p"
-	.string "KAPT. BRIGG wartet in GRAPHITPORT…\n"
-	.string "Und du bringst’s ihm, wie DHL mit Style!\p"
-	.string "Aber wir starten wie immer mit dem\n"
-	.string "nassen Abenteuer: FAUSTAUHAVEN!$"
+	.string "MR. BRACK: KAPT. BRIGG wartet in\n"
+	.string "GRAPHITPORT auf die DEVON-Teile.\p"
+	.string "Über FAUSTAUHAVEN kommen wir sicher\n"
+	.string "hin. Sollen wir direkt auslaufen?$"
 
 Route104_MrBrineysHouse_Text_WhereAreWeBound:
-	.string "Mr. Brack: Hey, für dich spring ich\n"
-	.string "jederzeit in die Fluten!\p"
-	.string "Sag Bescheid - FAUSTAUHAVEN oder GRAPHITPORT?$"
+	.string "MR. BRACK: Mein Boot liegt bereit.\n"
+	.string "Für dich fahre ich durch jede Welle.\p"
+	.string "Wohin soll unser Kurs heute gehen?$"
 
 Route104_MrBrineysHouse_Text_TellMeWheneverYouWantToSail:
-	.string "Mr. Brack: Noch nicht bereit?\n"
-	.string "Kein Ding.\p"
-	.string "PECKO schuldet dir eh - ruf einfach,\n"
-	.string "wenn’s losgehen soll.$"
+	.string "MR. BRACK: Kein Problem. PECKO und\n"
+	.string "ich halten hier am Strand Wache.\p"
+	.string "Meld dich einfach, wenn du wieder\n"
+	.string "eine Überfahrt brauchst.$"
 
 Route104_MrBrineysHouse_Text_Peeko:
 	.string "PECKO: Pii piihyoro!\n"
-	.string "(“heftiges Möwengeschrei auf Koffein”)$"
+	.string "PECKO blickt wachsam Richtung Meer.$"
 

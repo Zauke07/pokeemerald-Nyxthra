@@ -108,11 +108,11 @@ GraniteCave_StevensRoom_EventScript_GiveBike:
 
 
 GraniteCave_StevensRoom_Text_ImStevenLetterForMe:
-	.string "Mein Name ist TROY.\p"
-	.string "Ich sammle seltene Steine, daher reise\n"
-	.string "ich durch ganz HOENN.\p"
-	.string "Oh?\n"
-	.string "Ein BRIEF? Für mich?$"
+	.string "TROY: …Seltsam. Selbst dieses tiefe\n"
+	.string "Gestein reagiert auf die Schwingung.\p"
+	.string "Oh, entschuldige. Ich bin TROY.\n"
+	.string "Du bringst mir einen versiegelten\l"
+	.string "BRIEF von MR. TRUMM?$"
 
 GraniteCave_StevensRoom_Text_ThankYouTakeThis:
 	.string "TROY: Danke, dass du den Brief\n"
@@ -158,8 +158,10 @@ GraniteCave_StevensRoom_Text_RegisteredSteven:
 	.string "eingetragen.$"
 
 GraniteCave_StevensRoom_Text_IveGotToHurryAlong:
-	.string "Ich muss weiter - es gibt noch viele\n"
-	.string "seltene Steine zu entdecken.$"
+	.string "TROY: Ich muss diese Spur weiter-\n"
+	.string "verfolgen. Pass in GRAPHITPORT auf\l"
+	.string "dich auf - dort braut sich etwas\l"
+	.string "zusammen.$"
 
 GraniteCave_StevensRoom_Text_OhBagIsFull:
 	.string "Oh… dein BEUTEL ist voll?\n"
@@ -168,15 +170,18 @@ GraniteCave_StevensRoom_Text_OhBagIsFull:
 
 
 GraniteCave_StevensRoom_Text_BeatBrawlyFirst:
-	.string "TROY: Ach übrigens…\p"
-	.string "Ich hätte da noch ein Geschenk für\n"
-	.string "dich - aber erst, wenn du die Arena\l"
-	.string "hier geschafft hast.\p"
-	.string "Besieg erst Kamillo in FAUSTAUHAVEN,\n"
-	.string "dann reden wir weiter.$"
+	.string "TROY: Ach, noch etwas…\p"
+	.string "Ich habe etwas, das dir in GRAPHITPORT\n"
+	.string "und auf den Routen danach sehr helfen\l"
+	.string "wird. Aber erst möchte ich sehen, ob\l"
+	.string "du KAMILLO in FAUSTAUHAVEN gewachsen\l"
+	.string "bist.\p"
+	.string "Hol dir seinen ORDEN und komm danach\n"
+	.string "noch einmal zu mir.$"
 
 GraniteCave_StevensRoom_Text_GiveBike:
-	.string "TROY: Ah, ich sehe, du hast den ORDEN\n"
-	.string "von FAUSTAUHAVEN. Sehr gut!\p"
-	.string "Hier, nimm das - ein echtes\n"
-	.string "EILRAD. Schnell und wendig!$"
+	.string "TROY: Du hast KAMILLO also besiegt.\n"
+	.string "Gut - dann bist du bereit für das,\l"
+	.string "was vor dir liegt.\p"
+	.string "Nimm dieses EILRAD. Damit kommst du\n"
+	.string "schneller voran, wenn es ernst wird.$"
