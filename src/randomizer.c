@@ -283,6 +283,48 @@ static bool32 IsModeEnabled(enum RandomizerMode mode)
     }
 }
 
+// Kampf-Formen (Mega, Protomorphose, Gigadynamax, Ultra-Burst, Totem,
+// Terapagos-Stellar, Zygarde 100 %, Endynalos-Unendynamax, Ash-Quajutsu,
+// Delfinator-Heldenform) sollen nicht als eigene Art gewürfelt werden.
+static bool32 IsBattleOnlyRandomizerSpecies(u16 species)
+{
+    if (species == SPECIES_NONE || species >= NUM_SPECIES)
+        return FALSE;
+
+    if (gSpeciesInfo[species].isMegaEvolution
+     || gSpeciesInfo[species].isPrimalReversion
+     || gSpeciesInfo[species].isUltraBurst
+     || gSpeciesInfo[species].isGigantamax
+     || gSpeciesInfo[species].isTotem
+     || gSpeciesInfo[species].isTeraForm)
+        return TRUE;
+
+    switch (species)
+    {
+    case SPECIES_ZYGARDE_COMPLETE:
+    case SPECIES_ETERNATUS_ETERNAMAX:
+    case SPECIES_GRENINJA_ASH:
+    case SPECIES_PALAFIN_HERO:
+        return TRUE;
+    default:
+        return FALSE;
+    }
+}
+
+static u16 GetRandomizerBaseSpecies(u16 species)
+{
+    u16 baseSpecies;
+
+    if (!IsBattleOnlyRandomizerSpecies(species))
+        return species;
+
+    baseSpecies = GET_BASE_SPECIES_ID(species);
+    if (baseSpecies == SPECIES_NONE || baseSpecies >= NUM_SPECIES || !IsSpeciesEnabled(baseSpecies) || baseSpecies == SPECIES_EGG)
+        return species;
+
+    return baseSpecies;
+}
+
 static u16 GetFullyRandomEnabledSpecies(void)
 {
     u16 species;
@@ -296,7 +338,7 @@ static u16 GetFullyRandomEnabledSpecies(void)
     for (tries = 0; tries < NUM_SPECIES; tries++)
     {
         if (IsSpeciesEnabled(species) && species != SPECIES_EGG)
-            return species;
+            return GetRandomizerBaseSpecies(species);
 
         species++;
         if (species >= NUM_SPECIES)
@@ -392,7 +434,7 @@ u16 Randomizer_GetSpecies(u16 originalSpecies, enum RandomizerMode mode)
             species = SPECIES_NONE + 1;
     }
 
-    return species;
+    return GetRandomizerBaseSpecies(species);
 }
 
 u16 Randomizer_GetItem(u16 originalItem, enum RandomizerMode mode)
