@@ -1278,8 +1278,10 @@ u32 FldEff_SurfBlob(void)
         struct Sprite *sprite = &gSprites[spriteId];
         sprite->coordOffsetEnabled = TRUE;
         sprite->sPlayerObjId = gFieldEffectArguments[2];
-        // Can use either gender's palette, so try to use the one that should be loaded
-        sprite->oam.paletteNum = LoadPlayerObjectEventPaletteByStyle(gSaveBlock2Ptr->playerStyles[0]);
+        // Nyxthra: Der Surf-Blob nutzt die Indizes 5/6, die in den Paletten von Rot/Leaf
+        // rot sind. Deshalb immer die Brendan-Palette (Blau des Blobs) verwenden,
+        // unabhaengig vom gewaehlten Spieler-Stil.
+        sprite->oam.paletteNum = LoadObjectEventPalette(OBJ_EVENT_PAL_TAG_BRENDAN);
         sprite->sVelocity = -1;
         sprite->sPrevX = -1;
         sprite->sPrevY = -1;
