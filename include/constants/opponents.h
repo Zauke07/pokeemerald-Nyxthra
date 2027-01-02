@@ -4081,10 +4081,10 @@
 #define TRAINER_NYX_NQ_JONAS                (TRAINER_NYX_FIRST + 40)
 #define TRAINER_NYX_NQ_NIKLAS               (TRAINER_NYX_FIRST + 41)
 #define TRAINER_NYX_ROCKET_AGENT_FABIAN     (TRAINER_NYX_FIRST + 42)
-#define TRAINER_NYX_PFADFINDER_JONAS        (TRAINER_NYX_FIRST + 43)
+#define TRAINER_NYX_PFADFINDER_FINN        (TRAINER_NYX_FIRST + 43)
 #define TRAINER_NYX_WRESTLER_MARCO          (TRAINER_NYX_FIRST + 44)
 #define TRAINER_NYX_FARMER_TOBIAS           (TRAINER_NYX_FIRST + 45)
-#define TRAINER_NYX_FORSCHER_LUKAS          (TRAINER_NYX_FIRST + 46)
+#define TRAINER_NYX_FORSCHER_MORITZ          (TRAINER_NYX_FIRST + 46)
 #define NYX_NEW_TRAINERS_COUNT              47
 // ---------------------------------------------------------------------------
 

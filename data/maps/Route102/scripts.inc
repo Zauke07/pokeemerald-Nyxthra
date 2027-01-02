@@ -145,21 +145,21 @@ Route102_Text_ShiggyRandomizer:
 	.string "Die Wild-Spawns werden über deinen\n"
 	.string "Seed neu gemappt!$"
 
-Route102_EventScript_PfadfinderJonas::
-	trainerbattle_single TRAINER_NYX_PFADFINDER_JONAS, Route102_Text_PfadfinderJonasIntro, Route102_Text_PfadfinderJonasDefeat
-	msgbox Route102_Text_PfadfinderJonasPostBattle, MSGBOX_AUTOCLOSE
+Route102_EventScript_PfadfinderFinn::
+	trainerbattle_single TRAINER_NYX_PFADFINDER_FINN, Route102_Text_PfadfinderFinnIntro, Route102_Text_PfadfinderFinnDefeat
+	msgbox Route102_Text_PfadfinderFinnPostBattle, MSGBOX_AUTOCLOSE
 	end
 
-Route102_Text_PfadfinderJonasIntro:
+Route102_Text_PfadfinderFinnIntro:
 	.string "Hey! Ich sammle heute mein\n"
 	.string "Pfadfinder-Abzeichen für Pokémon-Kämpfe!\l"
 	.string "Bist du bereit?$"
 
-Route102_Text_PfadfinderJonasDefeat:
+Route102_Text_PfadfinderFinnDefeat:
 	.string "Uff, mein Kompass sagt: Das ging\n"
 	.string "kräftig nach hinten los!$"
 
-Route102_Text_PfadfinderJonasPostBattle:
+Route102_Text_PfadfinderFinnPostBattle:
 	.string "Ein guter Pfadfinder gibt nie auf!\n"
 	.string "Ich trainiere einfach weiter im Gras.$"
 

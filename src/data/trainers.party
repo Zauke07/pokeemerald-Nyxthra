@@ -76089,8 +76089,8 @@ Level: 27
 - Sand Attack
 - Take Down
 
-=== TRAINER_NYX_PFADFINDER_JONAS ===
-Name: Jonas
+=== TRAINER_NYX_PFADFINDER_FINN ===
+Name: Finn
 Class: Pfadfinder
 Pic: Nyx Pfadfinder
 Gender: Male
@@ -76161,8 +76161,8 @@ Level: 20
 - Milk Drink
 - Defense Curl
 
-=== TRAINER_NYX_FORSCHER_LUKAS ===
-Name: Lukas
+=== TRAINER_NYX_FORSCHER_MORITZ ===
+Name: Moritz
 Class: Scientist Frlg
 Pic: Nyx Wissenschaftler
 Gender: Male
