@@ -468,3 +468,63 @@ OldaleTown_Text_RocketHintHiker:
 	.string "Er hatte ein Bündel Papiere unterm\n"
 	.string "Arm. Auf dem Shirt stand ein großes\l"
 	.string "rotes “R”… Das gefällt mir nicht.$"
+
+OldaleTown_EventScript_NyxNQ1Lukas::
+	lock
+	faceplayer
+	goto_if_set FLAG_NYX_NQ1_DONE, OldaleTown_EventScript_NyxNQ1LukasDone
+	goto_if_set FLAG_NYX_NQ1_STEP, OldaleTown_EventScript_NyxNQ1LukasReward
+	goto_if_set FLAG_NYX_NQ1_STARTED, OldaleTown_EventScript_NyxNQ1LukasWaiting
+	msgbox OldaleTown_Text_NyxNQ1LukasIntro, MSGBOX_DEFAULT
+	setflag FLAG_NYX_NQ1_STARTED
+	release
+	end
+
+OldaleTown_EventScript_NyxNQ1LukasWaiting::
+	msgbox OldaleTown_Text_NyxNQ1LukasWaiting, MSGBOX_DEFAULT
+	release
+	end
+
+OldaleTown_EventScript_NyxNQ1LukasReward::
+	msgbox OldaleTown_Text_NyxNQ1LukasReward, MSGBOX_DEFAULT
+	giveitem ITEM_SOOTHE_BELL, 1
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	giveitem ITEM_GREAT_BALL, 3
+	setflag FLAG_NYX_NQ1_DONE
+	msgbox OldaleTown_Text_NyxNQ1LukasThanks, MSGBOX_DEFAULT
+	release
+	end
+
+OldaleTown_EventScript_NyxNQ1LukasDone::
+	msgbox OldaleTown_Text_NyxNQ1LukasDone, MSGBOX_DEFAULT
+	release
+	end
+
+OldaleTown_Text_NyxNQ1LukasIntro:
+	.string "LUKAS: Hey! Du siehst aus, als\n"
+	.string "würdest du bald weiterziehen.\p"
+	.string "Ich habe meinen Messing-Kompass im\n"
+	.string "BLÜTENBURGWALD verloren, als die\l"
+	.string "Nadel plötzlich wild ausschlug…\p"
+	.string "Wenn du ihn dort findest, bring ihn\n"
+	.string "mir bitte nach ROSALSTADT zurück!$"
+
+OldaleTown_Text_NyxNQ1LukasWaiting:
+	.string "LUKAS: Falls du im BLÜTENBURGWALD\n"
+	.string "jemanden siehst, der meinen Kompass\l"
+	.string "gefunden hat, sag bitte Bescheid!$"
+
+OldaleTown_Text_NyxNQ1LukasReward:
+	.string "LUKAS: Mein Kompass! MAJA hat ihn im\n"
+	.string "BLÜTENBURGWALD aufgesammelt?\p"
+	.string "Vielen Dank! Seltsam… die Nadel\n"
+	.string "zittert immer noch Richtung Meer.\p"
+	.string "Hier, das hast du dir verdient!$"
+
+OldaleTown_Text_NyxNQ1LukasThanks:
+	.string "LUKAS: Mit der SANFTGLOCKE fassen\n"
+	.string "deine POKéMON schneller Vertrauen.$"
+
+OldaleTown_Text_NyxNQ1LukasDone:
+	.string "LUKAS: Danke nochmal für den Kompass!\n"
+	.string "Pass auf dich auf da draußen.$"

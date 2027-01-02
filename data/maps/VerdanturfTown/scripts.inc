@@ -128,3 +128,61 @@ VerdanturfTown_Text_GymSign:
 	.string "Leiter: Nils\p"
 	.string "“Der Wind trägt jeden Samen dorthin,\n"
 	.string "wo er wachsen soll.”$"
+
+VerdanturfTown_EventScript_NyxNQ3Clara::
+	lock
+	faceplayer
+	goto_if_set FLAG_NYX_NQ3_DONE, VerdanturfTown_EventScript_NyxNQ3ClaraDone
+	goto_if_set FLAG_NYX_NQ3_STEP, VerdanturfTown_EventScript_NyxNQ3ClaraReward
+	goto_if_set FLAG_NYX_NQ3_STARTED, VerdanturfTown_EventScript_NyxNQ3ClaraWaiting
+	msgbox VerdanturfTown_Text_NyxNQ3ClaraIntro, MSGBOX_DEFAULT
+	setflag FLAG_NYX_NQ3_STARTED
+	release
+	end
+
+VerdanturfTown_EventScript_NyxNQ3ClaraWaiting::
+	msgbox VerdanturfTown_Text_NyxNQ3ClaraWaiting, MSGBOX_DEFAULT
+	release
+	end
+
+VerdanturfTown_EventScript_NyxNQ3ClaraReward::
+	msgbox VerdanturfTown_Text_NyxNQ3ClaraReward, MSGBOX_DEFAULT
+	giveitem ITEM_MIRACLE_SEED, 1
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	giveitem ITEM_RARE_CANDY, 2
+	setflag FLAG_NYX_NQ3_DONE
+	msgbox VerdanturfTown_Text_NyxNQ3ClaraAfter, MSGBOX_DEFAULT
+	release
+	end
+
+VerdanturfTown_EventScript_NyxNQ3ClaraDone::
+	msgbox VerdanturfTown_Text_NyxNQ3ClaraDone, MSGBOX_DEFAULT
+	release
+	end
+
+VerdanturfTown_Text_NyxNQ3ClaraIntro:
+	.string "CLARA: Oh je! Ich wollte gerade\n"
+	.string "Honiggebäck für WIESENFLUR backen,\l"
+	.string "da hat ein Trainer namens JONAS auf\l"
+	.string "ROUTE 117 meinen Honigtopf stibitzt!\p"
+	.string "Könntest du ihn auf ROUTE 117 stellen\n"
+	.string "und mir den Topf zurückholen?$"
+
+VerdanturfTown_Text_NyxNQ3ClaraWaiting:
+	.string "CLARA: JONAS treibt sich östlich\n"
+	.string "auf ROUTE 117 herum. Bitte hol meinen\l"
+	.string "Honigtopf zurück!$"
+
+VerdanturfTown_Text_NyxNQ3ClaraReward:
+	.string "CLARA: Mein Blütenhonig - und noch\n"
+	.string "ganz unversehrt! Tausend Dank!\p"
+	.string "Nimm das hier aus meiner Backstube\n"
+	.string "mit auf deine Reise!$"
+
+VerdanturfTown_Text_NyxNQ3ClaraAfter:
+	.string "CLARA: Mit WUNDERSAAT und den\n"
+	.string "SONDERBONBONS wird dein Team blühen!$"
+
+VerdanturfTown_Text_NyxNQ3ClaraDone:
+	.string "CLARA: Der Duft von frischem Gebäck\n"
+	.string "liegt endlich wieder über WIESENFLUR!$"

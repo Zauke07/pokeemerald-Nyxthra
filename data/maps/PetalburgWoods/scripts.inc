@@ -530,3 +530,48 @@ PetalburgWoods_Text_EndivieRandomizer:
 	.string "Die Wild-Spawns werden über deinen\n"
 	.string "Seed neu gemappt!$"
 
+PetalburgWoods_EventScript_NyxNQ1Maja::
+	lock
+	faceplayer
+	goto_if_set FLAG_NYX_NQ1_DONE, PetalburgWoods_EventScript_NyxNQ1MajaDone
+	goto_if_set FLAG_NYX_NQ1_STEP, PetalburgWoods_EventScript_NyxNQ1MajaAlready
+	goto_if_set FLAG_NYX_NQ1_STARTED, PetalburgWoods_EventScript_NyxNQ1MajaGive
+	msgbox PetalburgWoods_Text_NyxNQ1MajaIdle, MSGBOX_DEFAULT
+	release
+	end
+
+PetalburgWoods_EventScript_NyxNQ1MajaGive::
+	msgbox PetalburgWoods_Text_NyxNQ1MajaGive, MSGBOX_DEFAULT
+	setflag FLAG_NYX_NQ1_STEP
+	release
+	end
+
+PetalburgWoods_EventScript_NyxNQ1MajaAlready::
+	msgbox PetalburgWoods_Text_NyxNQ1MajaAlready, MSGBOX_DEFAULT
+	release
+	end
+
+PetalburgWoods_EventScript_NyxNQ1MajaDone::
+	msgbox PetalburgWoods_Text_NyxNQ1MajaDone, MSGBOX_DEFAULT
+	release
+	end
+
+PetalburgWoods_Text_NyxNQ1MajaIdle:
+	.string "MAJA: Ich habe hier im Moos einen\n"
+	.string "alten Messing-Kompass gefunden…\l"
+	.string "Wem der wohl in ROSALSTADT gehört?$"
+
+PetalburgWoods_Text_NyxNQ1MajaGive:
+	.string "MAJA: Ah, LUKAS aus ROSALSTADT sucht\n"
+	.string "diesen Messing-Kompass?!\p"
+	.string "Nimm ihn gern mit! Seine Nadel zuckt\n"
+	.string "jedes Mal, wenn der Wind vom Meer\l"
+	.string "herüberweht…$"
+
+PetalburgWoods_Text_NyxNQ1MajaAlready:
+	.string "MAJA: Bring den Kompass ruhig direkt\n"
+	.string "zu LUKAS nach ROSALSTADT zurück!$"
+
+PetalburgWoods_Text_NyxNQ1MajaDone:
+	.string "MAJA: Schön, dass LUKAS seinen Kompass\n"
+	.string "wieder hat!$"

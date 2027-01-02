@@ -739,24 +739,24 @@
 #define FLAG_NYX_STORY_N3_DEVON_GIFT  0x2A6 // Nyxthra: Story-Verzweigung, Devon-Unterstuetzung (Entscheidung 1 Weg A) in der Mine erhalten
 #define FLAG_NYX_STORY_N4_DONE  0x2A7 // Nyxthra: Story-Verzweigung, Entscheidung 4 (Wem vertraust du?) getroffen
 #define FLAG_NYX_STORY_N4_REWARD  0x2A8 // Nyxthra: Story-Verzweigung, Belohnung Entscheidung 4 erhalten
-#define FLAG_UNUSED_0x2A9  0x2A9 // Unused Flag
-#define FLAG_UNUSED_0x2AA  0x2AA // Unused Flag
-#define FLAG_UNUSED_0x2AB  0x2AB // Unused Flag
-#define FLAG_UNUSED_0x2AC  0x2AC // Unused Flag
-#define FLAG_UNUSED_0x2AD  0x2AD // Unused Flag
-#define FLAG_UNUSED_0x2AE  0x2AE // Unused Flag
-#define FLAG_UNUSED_0x2AF  0x2AF // Unused Flag
-#define FLAG_UNUSED_0x2B0  0x2B0 // Unused Flag
-#define FLAG_UNUSED_0x2B1  0x2B1 // Unused Flag
-#define FLAG_UNUSED_0x2B2  0x2B2 // Unused Flag
-#define FLAG_UNUSED_0x2B3  0x2B3 // Unused Flag
-#define FLAG_UNUSED_0x2B4  0x2B4 // Unused Flag
-#define FLAG_UNUSED_0x2B5  0x2B5 // Unused Flag
-#define FLAG_UNUSED_0x2B6  0x2B6 // Unused Flag
-#define FLAG_UNUSED_0x2B7  0x2B7 // Unused Flag
-#define FLAG_UNUSED_0x2B8  0x2B8 // Unused Flag
-#define FLAG_UNUSED_0x2B9  0x2B9 // Unused Flag
-#define FLAG_UNUSED_0x2BA  0x2BA // Unused Flag
+#define FLAG_NYX_NQ1_STARTED  0x2A9 // Nyxthra Nebenquest 1: Kompass gestartet
+#define FLAG_NYX_NQ1_STEP     0x2AA // Nyxthra Nebenquest 1: Kompass gefunden
+#define FLAG_NYX_NQ1_DONE     0x2AB // Nyxthra Nebenquest 1: Kompass abgeschlossen
+#define FLAG_NYX_NQ2_STARTED  0x2AC // Nyxthra Nebenquest 2: Echos gestartet
+#define FLAG_NYX_NQ2_STEP     0x2AD // Nyxthra Nebenquest 2: Messdaten gesichert
+#define FLAG_NYX_NQ2_DONE     0x2AE // Nyxthra Nebenquest 2: Echos abgeschlossen
+#define FLAG_NYX_NQ3_STARTED  0x2AF // Nyxthra Nebenquest 3: Honigtopf gestartet
+#define FLAG_NYX_NQ3_STEP     0x2B0 // Nyxthra Nebenquest 3: Honigtopf zurück
+#define FLAG_NYX_NQ3_DONE     0x2B1 // Nyxthra Nebenquest 3: Honigtopf abgeschlossen
+#define FLAG_NYX_NQ4_STARTED  0x2B2 // Nyxthra Nebenquest 4: Asche gestartet
+#define FLAG_NYX_NQ4_STEP     0x2B3 // Nyxthra Nebenquest 4: Ascheprobe erhalten
+#define FLAG_NYX_NQ4_DONE     0x2B4 // Nyxthra Nebenquest 4: Asche abgeschlossen
+#define FLAG_NYX_NQ5_STARTED  0x2B5 // Nyxthra Nebenquest 5: Laster-Spur gestartet
+#define FLAG_NYX_NQ5_STEP     0x2B6 // Nyxthra Nebenquest 5: Hinweis erhalten
+#define FLAG_NYX_NQ5_DONE     0x2B7 // Nyxthra Nebenquest 5: Laster-Spur abgeschlossen
+#define FLAG_NYX_NQ6_STARTED  0x2B8 // Nyxthra Nebenquest 6: Tiefsee-Signal gestartet
+#define FLAG_NYX_NQ6_STEP     0x2B9 // Nyxthra Nebenquest 6: Boje ausgelesen
+#define FLAG_NYX_NQ6_DONE     0x2BA // Nyxthra Nebenquest 6: Tiefsee-Signal abgeschlossen
 #define FLAG_UNUSED_0x2BB  0x2BB // Unused Flag
 
 // Event Flags

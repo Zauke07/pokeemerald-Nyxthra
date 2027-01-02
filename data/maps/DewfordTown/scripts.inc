@@ -872,3 +872,65 @@ DewfordTown_Text_ReturnDevonPapersFirst:
 	.string "zur Empfangsdame. Bis dahin fahre ich\l"
 	.string "dich nur zur Hütte. Einverstanden?$"
 
+DewfordTown_EventScript_NyxNQ2Nora::
+	lock
+	faceplayer
+	goto_if_set FLAG_NYX_NQ2_DONE, DewfordTown_EventScript_NyxNQ2NoraDone
+	goto_if_set FLAG_NYX_NQ2_STEP, DewfordTown_EventScript_NyxNQ2NoraReward
+	goto_if_set FLAG_NYX_NQ2_STARTED, DewfordTown_EventScript_NyxNQ2NoraWaiting
+	msgbox DewfordTown_Text_NyxNQ2NoraIntro, MSGBOX_DEFAULT
+	setflag FLAG_NYX_NQ2_STARTED
+	release
+	end
+
+DewfordTown_EventScript_NyxNQ2NoraWaiting::
+	msgbox DewfordTown_Text_NyxNQ2NoraWaiting, MSGBOX_DEFAULT
+	release
+	end
+
+DewfordTown_EventScript_NyxNQ2NoraReward::
+	msgbox DewfordTown_Text_NyxNQ2NoraReward, MSGBOX_DEFAULT
+	giveitem ITEM_MYSTIC_WATER, 1
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	giveitem ITEM_HYPER_POTION, 3
+	setflag FLAG_NYX_NQ2_DONE
+	msgbox DewfordTown_Text_NyxNQ2NoraAfter, MSGBOX_DEFAULT
+	release
+	end
+
+DewfordTown_EventScript_NyxNQ2NoraDone::
+	msgbox DewfordTown_Text_NyxNQ2NoraDone, MSGBOX_DEFAULT
+	release
+	end
+
+DewfordTown_Text_NyxNQ2NoraIntro:
+	.string "NORA: Hörst du das auch? Ein tiefes\n"
+	.string "Summen tief unter der See…\p"
+	.string "Mein Assistent TIMO wartet am Eingang\n"
+	.string "der GRANITHÖHLE mit unserer Sonde,\l"
+	.string "aber die Höhlen-POKéMON sind unruhig.\p"
+	.string "Kannst du nach ihm sehen und mir\n"
+	.string "seine Messdaten holen?$"
+
+DewfordTown_Text_NyxNQ2NoraWaiting:
+	.string "NORA: TIMO steht direkt im Eingang\n"
+	.string "der GRANITHÖHLE. Bitte hol seine\l"
+	.string "Messdaten!$"
+
+DewfordTown_Text_NyxNQ2NoraReward:
+	.string "NORA: Du hast die Daten von TIMO!\n"
+	.string "Mal sehen…\p"
+	.string "Unglaublich: Dieses tiefe Summen\n"
+	.string "kommt von weit unter dem Meeresboden\l"
+	.string "- und selbst alte POKéMON reagieren\l"
+	.string "darauf!\p"
+	.string "Nimm das hier als Dank für deine\n"
+	.string "Hilfe!$"
+
+DewfordTown_Text_NyxNQ2NoraAfter:
+	.string "NORA: ZAUBERWASSER stärkt jede\n"
+	.string "Wasser-Attacke auf deiner Reise.$"
+
+DewfordTown_Text_NyxNQ2NoraDone:
+	.string "NORA: Ich werte TIMOs Daten weiter\n"
+	.string "aus - danke nochmal!$"

@@ -75984,3 +75984,77 @@ Ability: Sand Stream
 - Stone Edge
 - Earthquake
 - Dragon Dance
+
+=== TRAINER_NYX_NQ_TIMO ===
+Name: Timo
+Class: Hiker
+Pic: Hiker
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Check Bad Move / Try To Faint
+
+Geodude
+Level: 13
+- Rock Throw
+- Defense Curl
+- Tackle
+
+Zubat
+Level: 13
+- Supersonic
+- Astonish
+- Bite
+
+=== TRAINER_NYX_NQ_JONAS ===
+Name: Jonas
+Class: Camper
+Pic: Camper
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Check Bad Move / Try To Faint
+
+Roselia
+Level: 22
+- Magical Leaf
+- Stun Spore
+- Mega Drain
+- Leech Seed
+
+Volbeat
+Level: 22
+- Signal Beam
+- Confuse Ray
+- Quick Attack
+- Moonlight
+
+=== TRAINER_NYX_NQ_NIKLAS ===
+Name: Niklas
+Class: Fisherman
+Pic: Fisherman
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+Pelipper
+Level: 36
+- Surf
+- Wing Attack
+- Protect
+- Supersonic
+
+Lanturn
+Level: 37
+- Thunderbolt
+- Surf
+- Confuse Ray
+- Thunder Wave
+
+Gyarados
+Level: 38
+- Waterfall
+- Bite
+- Dragon Dance
+- Ice Fang

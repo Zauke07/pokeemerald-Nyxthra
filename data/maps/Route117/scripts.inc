@@ -419,3 +419,46 @@ Route117_Movement_EvilNPCWalkAway:
 	set_invisible
 	step_end
 
+Route117_EventScript_NyxNQ3Jonas::
+	lock
+	faceplayer
+	goto_if_set FLAG_NYX_NQ3_DONE, Route117_EventScript_NyxNQ3JonasDone
+	goto_if_set FLAG_NYX_NQ3_STEP, Route117_EventScript_NyxNQ3JonasDone
+	goto_if_set FLAG_NYX_NQ3_STARTED, Route117_EventScript_NyxNQ3JonasBattle
+	msgbox Route117_Text_NyxNQ3JonasIdle, MSGBOX_DEFAULT
+	release
+	end
+
+Route117_EventScript_NyxNQ3JonasBattle::
+	msgbox Route117_Text_NyxNQ3JonasPreBattle, MSGBOX_DEFAULT
+	trainerbattle_no_intro TRAINER_NYX_NQ_JONAS, Route117_Text_NyxNQ3JonasDefeat
+	msgbox Route117_Text_NyxNQ3JonasPostBattle, MSGBOX_DEFAULT
+	setflag FLAG_NYX_NQ3_STEP
+	release
+	end
+
+Route117_EventScript_NyxNQ3JonasDone::
+	msgbox Route117_Text_NyxNQ3JonasDone, MSGBOX_DEFAULT
+	release
+	end
+
+Route117_Text_NyxNQ3JonasIdle:
+	.string "JONAS: Hehe… Dieser Blütenhonig riecht\n"
+	.string "so gut, meine POKéMON drehen durch!$"
+
+Route117_Text_NyxNQ3JonasPreBattle:
+	.string "JONAS: CLARA schickt dich wegen des\n"
+	.string "Honigtopfs?! Pah - wenn du ihn willst,\l"
+	.string "musst du erst an meinem Team vorbei!$"
+
+Route117_Text_NyxNQ3JonasDefeat:
+	.string "Autsch! Okay, okay - ich gebe auf!$"
+
+Route117_Text_NyxNQ3JonasPostBattle:
+	.string "JONAS: Hier hast du den Honigtopf…\n"
+	.string "Sag CLARA in WIESENFLUR, es tut mir\l"
+	.string "leid!$"
+
+Route117_Text_NyxNQ3JonasDone:
+	.string "JONAS: Nächstes Mal kaufe ich mir\n"
+	.string "eigenes Gebäck…$"
