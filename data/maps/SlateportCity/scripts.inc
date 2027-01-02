@@ -1541,3 +1541,15 @@ SlateportCity_Text_GymSign:
 	.string "Werft-Arena von Graphitport City -\n"
 	.string "Leiter: Ben\p"
 	.string "“Eine Naht prüft man unter Last.”$"
+
+SlateportCity_EventScript_NyxAtmoSabine::
+	msgbox SlateportCity_Text_NyxAtmoSabine, MSGBOX_NPC
+	end
+
+SlateportCity_Text_NyxAtmoSabine:
+	.string "SABINE: Kleiner Markt-Tipp: Deck dich\n"
+	.string "immer mit genug Tränken ein, bevor du\l"
+	.string "in See stichst.\p"
+	.string "Seit die Strömung so unruhig ist,\n"
+	.string "tauchen nachts die seltsamsten Boote\l"
+	.string "an der Küste auf…$"

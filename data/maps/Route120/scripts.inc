@@ -462,3 +462,41 @@ Route120_Text_IgamaroRandomizer:
 	.string "gilt deshalb hier nicht.\p"
 	.string "Die Wild-Spawns werden über deinen\n"
 	.string "Seed neu gemappt!$"
+
+Route120_EventScript_NyxNQ5Lina::
+	lock
+	faceplayer
+	goto_if_set FLAG_NYX_NQ5_DONE, Route120_EventScript_NyxNQ5LinaDone
+	goto_if_set FLAG_NYX_NQ5_STEP, Route120_EventScript_NyxNQ5LinaDone
+	goto_if_set FLAG_NYX_NQ5_STARTED, Route120_EventScript_NyxNQ5LinaGive
+	msgbox Route120_Text_NyxNQ5LinaIdle, MSGBOX_DEFAULT
+	release
+	end
+
+Route120_EventScript_NyxNQ5LinaGive::
+	msgbox Route120_Text_NyxNQ5LinaGive, MSGBOX_DEFAULT
+	setflag FLAG_NYX_NQ5_STEP
+	release
+	end
+
+Route120_EventScript_NyxNQ5LinaDone::
+	msgbox Route120_Text_NyxNQ5LinaDone, MSGBOX_DEFAULT
+	release
+	end
+
+Route120_Text_NyxNQ5LinaIdle:
+	.string "LINA: Seltsam… letzte Nacht habe ich\n"
+	.string "Motorengeräusche aus Richtung\l"
+	.string "ROUTE 119 gehört.$"
+
+Route120_Text_NyxNQ5LinaGive:
+	.string "LINA: MAREK hat dich geschickt?\p"
+	.string "Ja, am Wegesrand lag eine leere graue\n"
+	.string "Kiste - jemand hatte ein rotes Zeichen\l"
+	.string "hastig abgekratzt.\p"
+	.string "Richte MAREK in BAUMHAUSEN aus, dass\n"
+	.string "der Laster Richtung Küste verschwand!$"
+
+Route120_Text_NyxNQ5LinaDone:
+	.string "LINA: Sag MAREK, er soll nachts nicht\n"
+	.string "allein losziehen!$"

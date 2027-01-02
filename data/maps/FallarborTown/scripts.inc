@@ -105,3 +105,63 @@ FallarborTown_Text_GymSign:
 	.string "Leiter: KILIAN\p"
 	.string "Das Geisterspiegel-Herrenhaus\n"
 	.string "- Bewahrer des Grimoire-Ordens -$"
+
+FallarborTown_EventScript_NyxNQ4Felix::
+	lock
+	faceplayer
+	goto_if_set FLAG_NYX_NQ4_DONE, FallarborTown_EventScript_NyxNQ4FelixDone
+	goto_if_set FLAG_NYX_NQ4_STEP, FallarborTown_EventScript_NyxNQ4FelixReward
+	goto_if_set FLAG_NYX_NQ4_STARTED, FallarborTown_EventScript_NyxNQ4FelixWaiting
+	msgbox FallarborTown_Text_NyxNQ4FelixIntro, MSGBOX_DEFAULT
+	setflag FLAG_NYX_NQ4_STARTED
+	release
+	end
+
+FallarborTown_EventScript_NyxNQ4FelixWaiting::
+	msgbox FallarborTown_Text_NyxNQ4FelixWaiting, MSGBOX_DEFAULT
+	release
+	end
+
+FallarborTown_EventScript_NyxNQ4FelixReward::
+	msgbox FallarborTown_Text_NyxNQ4FelixReward, MSGBOX_DEFAULT
+	giveitem ITEM_CHARCOAL, 1
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	giveitem ITEM_ULTRA_BALL, 5
+	setflag FLAG_NYX_NQ4_DONE
+	msgbox FallarborTown_Text_NyxNQ4FelixAfter, MSGBOX_DEFAULT
+	release
+	end
+
+FallarborTown_EventScript_NyxNQ4FelixDone::
+	msgbox FallarborTown_Text_NyxNQ4FelixDone, MSGBOX_DEFAULT
+	release
+	end
+
+FallarborTown_Text_NyxNQ4FelixIntro:
+	.string "FELIX: Grüß dich! Ich untersuche die\n"
+	.string "Vulkanasche vom SCHLOTBERG.\p"
+	.string "Seit Kurzem richtet sich der Staub\n"
+	.string "auf ROUTE 113 seltsam magnetisch aus.\p"
+	.string "Mein Kollege HENRIK sammelt dort\n"
+	.string "frische Proben - könntest du mir\l"
+	.string "eine davon herbringen?$"
+
+FallarborTown_Text_NyxNQ4FelixWaiting:
+	.string "FELIX: HENRIK steht draußen auf dem\n"
+	.string "Aschefeld von ROUTE 113. Eine Probe\l"
+	.string "reicht mir völlig!$"
+
+FallarborTown_Text_NyxNQ4FelixReward:
+	.string "FELIX: Fantastisch - sieh dir an, wie\n"
+	.string "die Körner im Glas vibrieren!\p"
+	.string "Als würden sie im Takt eines fernen\n"
+	.string "Summens schwingen…\p"
+	.string "Hier, nimm das als Dankeschön!$"
+
+FallarborTown_Text_NyxNQ4FelixAfter:
+	.string "FELIX: HOLZKOHLE verstärkt Feuer-\n"
+	.string "Attacken - perfekt für die Berge!$"
+
+FallarborTown_Text_NyxNQ4FelixDone:
+	.string "FELIX: Diese magnetische Asche gibt\n"
+	.string "mir noch lange Rätsel auf…$"

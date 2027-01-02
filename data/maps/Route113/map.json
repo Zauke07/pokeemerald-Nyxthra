@@ -277,6 +277,19 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Route113_EventScript_Lyra",
       "flag": "FLAG_HIDE_ROUTE113_LYRA"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_YOUNGSTER",
+      "x": 38,
+      "y": 10,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Route113_EventScript_NyxNQ4Henrik",
+      "flag": "0"
     }
   ],
   "warp_events": [

@@ -411,3 +411,14 @@ LavaridgeTown_EventScript_VulkanwachtSign::
 LavaridgeTown_Text_VulkanwachtSign:
 	.string "VULKANWACHT\n"
 	.string "Beobachtung des SCHLOTBERGS.$"
+
+LavaridgeTown_EventScript_NyxAtmoKarl::
+	msgbox LavaridgeTown_Text_NyxAtmoKarl, MSGBOX_NPC
+	end
+
+LavaridgeTown_Text_NyxAtmoKarl:
+	.string "OPA KARL: Oben am SCHLOTBERG zanken\n"
+	.string "sich die Teams, und ich liege hier\l"
+	.string "im heißen Wasser.\p"
+	.string "Glaub mir: Kein Schurke der Welt ist\n"
+	.string "entspannter als ein warmes Bad!$"

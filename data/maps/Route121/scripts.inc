@@ -244,3 +244,47 @@ Route121_Text_FalleSign:
 	.string "Dein Savegame ist nämlich am Arsch!\n"
 	.string "HAHAHA, DU OPFER!$"
 
+Route121_EventScript_NyxNQ6Niklas::
+	lock
+	faceplayer
+	goto_if_set FLAG_NYX_NQ6_DONE, Route121_EventScript_NyxNQ6NiklasDone
+	goto_if_set FLAG_NYX_NQ6_STEP, Route121_EventScript_NyxNQ6NiklasDone
+	goto_if_set FLAG_NYX_NQ6_STARTED, Route121_EventScript_NyxNQ6NiklasBattle
+	msgbox Route121_Text_NyxNQ6NiklasIdle, MSGBOX_DEFAULT
+	release
+	end
+
+Route121_EventScript_NyxNQ6NiklasBattle::
+	msgbox Route121_Text_NyxNQ6NiklasPreBattle, MSGBOX_DEFAULT
+	trainerbattle_no_intro TRAINER_NYX_NQ_NIKLAS, Route121_Text_NyxNQ6NiklasDefeat
+	msgbox Route121_Text_NyxNQ6NiklasPostBattle, MSGBOX_DEFAULT
+	setflag FLAG_NYX_NQ6_STEP
+	release
+	end
+
+Route121_EventScript_NyxNQ6NiklasDone::
+	msgbox Route121_Text_NyxNQ6NiklasDone, MSGBOX_DEFAULT
+	release
+	end
+
+Route121_Text_NyxNQ6NiklasIdle:
+	.string "NIKLAS: Ich lasse niemanden an diese\n"
+	.string "blinkende Boje! Bestimmt steckt TEAM\l"
+	.string "AQUA dahinter!$"
+
+Route121_Text_NyxNQ6NiklasPreBattle:
+	.string "NIKLAS: Du willst den Speicherchip\n"
+	.string "für DR. KATJA?! Erst zeigst du mir im\l"
+	.string "Kampf, dass du nicht zu AQUA gehörst!$"
+
+Route121_Text_NyxNQ6NiklasDefeat:
+	.string "Stark! Du kämpfst wirklich fair!$"
+
+Route121_Text_NyxNQ6NiklasPostBattle:
+	.string "NIKLAS: Alles klar, mein Fehler!\n"
+	.string "Hier hast du den Speicherchip - bring\l"
+	.string "ihn zu DR. KATJA nach SEEGRASULB!$"
+
+Route121_Text_NyxNQ6NiklasDone:
+	.string "NIKLAS: Sorry nochmal wegen vorhin -\n"
+	.string "hier draußen wird man schnell nervös!$"

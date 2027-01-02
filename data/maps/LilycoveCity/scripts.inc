@@ -5009,3 +5009,66 @@ LilycoveCity_Text_BrendanYouGoingToPokemonLeague:
 LilycoveCity_Text_BrendanYouGoingToBattleFrontier:
 	.string "{COLOR RIVAL_CLR}{RIVAL}: Auf dem Weg zur KAMPFZONE?\n"
 	.string "Viel Erfolg dort, {PLAYER}!{COLOR DARK_GRAY}$"
+
+LilycoveCity_EventScript_NyxNQ6Katja::
+	lock
+	faceplayer
+	goto_if_set FLAG_NYX_NQ6_DONE, LilycoveCity_EventScript_NyxNQ6KatjaDone
+	goto_if_set FLAG_NYX_NQ6_STEP, LilycoveCity_EventScript_NyxNQ6KatjaReward
+	goto_if_set FLAG_NYX_NQ6_STARTED, LilycoveCity_EventScript_NyxNQ6KatjaWaiting
+	msgbox LilycoveCity_Text_NyxNQ6KatjaIntro, MSGBOX_DEFAULT
+	setflag FLAG_NYX_NQ6_STARTED
+	release
+	end
+
+LilycoveCity_EventScript_NyxNQ6KatjaWaiting::
+	msgbox LilycoveCity_Text_NyxNQ6KatjaWaiting, MSGBOX_DEFAULT
+	release
+	end
+
+LilycoveCity_EventScript_NyxNQ6KatjaReward::
+	msgbox LilycoveCity_Text_NyxNQ6KatjaReward, MSGBOX_DEFAULT
+	giveitem ITEM_LEFTOVERS, 1
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	giveitem ITEM_RARE_CANDY, 2
+	setflag FLAG_NYX_NQ6_DONE
+	msgbox LilycoveCity_Text_NyxNQ6KatjaAfter, MSGBOX_DEFAULT
+	release
+	end
+
+LilycoveCity_EventScript_NyxNQ6KatjaDone::
+	msgbox LilycoveCity_Text_NyxNQ6KatjaDone, MSGBOX_DEFAULT
+	release
+	end
+
+LilycoveCity_Text_NyxNQ6KatjaIntro:
+	.string "DR. KATJA: Du wirkst erfahren - genau\n"
+	.string "so jemanden suche ich!\p"
+	.string "Meine Tiefsee-Boje vor ROUTE 121\n"
+	.string "meldet ein irres Echo - seit die\l"
+	.string "Kugeln vom PYROBERG verschwanden.\p"
+	.string "Und im Hafen lag nachts ein dunkles\n"
+	.string "Boot ohne Kennung… Holst du mir den\l"
+	.string "Speicherchip von ROUTE 121?$"
+
+LilycoveCity_Text_NyxNQ6KatjaWaiting:
+	.string "DR. KATJA: Ein Angler namens NIKLAS\n"
+	.string "auf ROUTE 121 hält meine Boje für\l"
+	.string "AQUA-Technik - hol bitte den Chip!$"
+
+LilycoveCity_Text_NyxNQ6KatjaReward:
+	.string "DR. KATJA: Der Speicherchip! Lass\n"
+	.string "mich die Frequenz prüfen…\p"
+	.string "Unfassbar… Dieses Summen stammt nicht\n"
+	.string "von einem Meeresriesen - selbst\l"
+	.string "uralte POKéMON reagieren nur darauf!\p"
+	.string "Nimm diese wertvolle Belohnung für\n"
+	.string "deinen Einsatz!$"
+
+LilycoveCity_Text_NyxNQ6KatjaAfter:
+	.string "DR. KATJA: ÜBERRESTE heilen dein\n"
+	.string "POKéMON jede Runde - ein Schatz!$"
+
+LilycoveCity_Text_NyxNQ6KatjaDone:
+	.string "DR. KATJA: Was auch immer da unten\n"
+	.string "ruft… danke für deine Daten!$"

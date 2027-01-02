@@ -303,3 +303,40 @@ Route113_Text_LyraStoryN2B:
 	.string "Ein Pokémon, das nichts mehr fühlt …\n"
 	.string "Das darf nicht noch einmal passieren.\l"
 	.string "Ich passe in HOENN mit auf!$"
+
+Route113_EventScript_NyxNQ4Henrik::
+	lock
+	faceplayer
+	goto_if_set FLAG_NYX_NQ4_DONE, Route113_EventScript_NyxNQ4HenrikDone
+	goto_if_set FLAG_NYX_NQ4_STEP, Route113_EventScript_NyxNQ4HenrikDone
+	goto_if_set FLAG_NYX_NQ4_STARTED, Route113_EventScript_NyxNQ4HenrikGive
+	msgbox Route113_Text_NyxNQ4HenrikIdle, MSGBOX_DEFAULT
+	release
+	end
+
+Route113_EventScript_NyxNQ4HenrikGive::
+	msgbox Route113_Text_NyxNQ4HenrikGive, MSGBOX_DEFAULT
+	setflag FLAG_NYX_NQ4_STEP
+	release
+	end
+
+Route113_EventScript_NyxNQ4HenrikDone::
+	msgbox Route113_Text_NyxNQ4HenrikDone, MSGBOX_DEFAULT
+	release
+	end
+
+Route113_Text_NyxNQ4HenrikIdle:
+	.string "HENRIK: Komisch… heute bleibt die\n"
+	.string "Asche sogar an meinem Metallbecher\l"
+	.string "kleben. FELIX wird staunen!$"
+
+Route113_Text_NyxNQ4HenrikGive:
+	.string "HENRIK: Ah, FELIX aus LAUBWECHSELFELD\n"
+	.string "schickt dich!\p"
+	.string "Hier ist die versiegelte Ascheprobe.\n"
+	.string "Selbst mein Becher summt leicht…\l"
+	.string "Bring sie FELIX bitte schnell vorbei!$"
+
+Route113_Text_NyxNQ4HenrikDone:
+	.string "HENRIK: Sag FELIX, dass die Asche\n"
+	.string "nach jedem Windstoß stärker summt!$"

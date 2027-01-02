@@ -153,3 +153,73 @@ FortreeCity_Text_GymSign::
 	.string "“Die Herrin der Lüfte, eins mit dem\n"
 	.string "Wind.”$"
 
+FortreeCity_EventScript_NyxNQ5Marek::
+	lock
+	faceplayer
+	goto_if_set FLAG_NYX_NQ5_DONE, FortreeCity_EventScript_NyxNQ5MarekDone
+	goto_if_set FLAG_NYX_NQ5_STEP, FortreeCity_EventScript_NyxNQ5MarekReward
+	goto_if_set FLAG_NYX_NQ5_STARTED, FortreeCity_EventScript_NyxNQ5MarekWaiting
+	msgbox FortreeCity_Text_NyxNQ5MarekIntro, MSGBOX_DEFAULT
+	setflag FLAG_NYX_NQ5_STARTED
+	release
+	end
+
+FortreeCity_EventScript_NyxNQ5MarekWaiting::
+	msgbox FortreeCity_Text_NyxNQ5MarekWaiting, MSGBOX_DEFAULT
+	release
+	end
+
+FortreeCity_EventScript_NyxNQ5MarekReward::
+	msgbox FortreeCity_Text_NyxNQ5MarekReward, MSGBOX_DEFAULT
+	giveitem ITEM_QUICK_CLAW, 1
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	giveitem ITEM_MAX_REPEL, 3
+	setflag FLAG_NYX_NQ5_DONE
+	msgbox FortreeCity_Text_NyxNQ5MarekAfter, MSGBOX_DEFAULT
+	release
+	end
+
+FortreeCity_EventScript_NyxNQ5MarekDone::
+	msgbox FortreeCity_Text_NyxNQ5MarekDone, MSGBOX_DEFAULT
+	release
+	end
+
+FortreeCity_Text_NyxNQ5MarekIntro:
+	.string "MAREK: Pst… Hast du auch gehört, dass\n"
+	.string "nachts ein dunkler Laster ohne Kennung\l"
+	.string "über ROUTE 119 gerollt ist?\p"
+	.string "Meine Freundin LINA beobachtet die\n"
+	.string "Wege draußen auf ROUTE 120. Hör dich\l"
+	.string "bitte bei ihr nach Spuren um!$"
+
+FortreeCity_Text_NyxNQ5MarekWaiting:
+	.string "MAREK: LINA steht draußen auf\n"
+	.string "ROUTE 120. Frag sie, was sie letzte\l"
+	.string "Nacht gesehen hat!$"
+
+FortreeCity_Text_NyxNQ5MarekReward:
+	.string "MAREK: Eine graue Transportkiste mit\n"
+	.string "abgekratztem roten Zeichen…\p"
+	.string "Das waren weder TEAM MAGMA noch TEAM\n"
+	.string "AQUA. Danke für die Warnung!\p"
+	.string "Nimm das hier - du wirst aufmerksam\n"
+	.string "bleiben müssen.$"
+
+FortreeCity_Text_NyxNQ5MarekAfter:
+	.string "MAREK: Mit der FLINKKLAUE schlägt dein\n"
+	.string "POKéMON oft überraschend zuerst zu.$"
+
+FortreeCity_Text_NyxNQ5MarekDone:
+	.string "MAREK: Ich behalte die Straßen um\n"
+	.string "BAUMHAUSEN CITY weiter im Blick.$"
+
+FortreeCity_EventScript_NyxAtmoLeon::
+	msgbox FortreeCity_Text_NyxAtmoLeon, MSGBOX_NPC
+	end
+
+FortreeCity_Text_NyxAtmoLeon:
+	.string "LEON: Tipp unter Vogelbeobachtern:\n"
+	.string "Flug-POKéMON spüren Wetterwechsel\l"
+	.string "Stunden vor uns Menschen.\p"
+	.string "Heute kreisen sie auffällig hoch über\n"
+	.string "den Kronen…$"
