@@ -182,8 +182,8 @@ static const u8 gText_ContinueMenuBadges[] = _("Orden");
 //static const u8 gText_Birch_BoyOrGirl[] = _("Bist du ein Junge?\nOder ein Mädchen?");
 static const u8 gText_Birch_WhichStyle[] = _("Und welcher dieser\nProtagonisten bist du?");
 
-static const u8 sTextGameVersion[] = _("Pokémon Nyxthra - Beta 1.1.2");
-static const u8 sTextGameBase[] = _("Base: pokeemerald-expansion 1.15.0");
+static const u8 sTextGameVersion[] = _("Pokémon Nyxthra - Beta 1.4.0");
+static const u8 sTextGameBase[] = _("Base: pokeemerald-expansion 1.17.2+");
 
 #define MENU_LEFT 2
 #define MENU_TOP_WIN0 1

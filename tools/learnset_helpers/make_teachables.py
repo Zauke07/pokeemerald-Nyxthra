@@ -90,6 +90,9 @@ def prepare_output(all_learnables: dict[str, set[str]], tms: list[str], tutors: 
             new += (species_data)
             continue
         species = species_data["name"]
+        # Veniara uses its own hand-written learnset in level_up_learnsets/gen_9.h.
+        if species == "Veniara":
+            continue
         teaching_type = species_data["teaching_type"]
         new += f"static const u16 s{species}TeachableLearnset[] = "
         new += "{\n"
