@@ -76058,3 +76058,126 @@ Level: 38
 - Bite
 - Dragon Dance
 - Ice Fang
+
+=== TRAINER_NYX_ROCKET_AGENT_FABIAN ===
+Name: Fabian
+Class: Rocket Agent
+Pic: Nyx Rocket Agent
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+Golbat
+Level: 26
+- Wing Attack
+- Poison Fang
+- Confuse Ray
+- Bite
+
+Koffing
+Level: 26
+- Sludge
+- Smokescreen
+- Assurance
+- Self-Destruct
+
+Mightyena
+Level: 27
+- Crunch
+- Swagger
+- Sand Attack
+- Take Down
+
+=== TRAINER_NYX_PFADFINDER_JONAS ===
+Name: Jonas
+Class: Pfadfinder
+Pic: Nyx Pfadfinder
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Check Bad Move
+
+Zigzagoon
+Level: 6
+- Tackle
+- Growl
+- Tail Whip
+
+Shroomish
+Level: 7
+- Absorb
+- Tackle
+- Stun Spore
+
+=== TRAINER_NYX_WRESTLER_MARCO ===
+Name: Marco
+Class: Wrestler
+Pic: Nyx Wrestler
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Check Bad Move
+
+Makuhita
+Level: 11
+- Arm Thrust
+- Sand Attack
+- Focus Energy
+
+Machop
+Level: 12
+- Karate Chop
+- Low Kick
+- Leer
+
+=== TRAINER_NYX_FARMER_TOBIAS ===
+Name: Tobias
+Class: Farmer
+Pic: Nyx Farmer
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Check Bad Move
+
+Mareep
+Level: 19
+- Thunder Shock
+- Thunder Wave
+- Cotton Spore
+- Tackle
+
+Numel
+Level: 20
+- Magnitude
+- Ember
+- Focus Energy
+- Amnesia
+
+Miltank
+Level: 20
+- Stomp
+- Rollout
+- Milk Drink
+- Defense Curl
+
+=== TRAINER_NYX_FORSCHER_LUKAS ===
+Name: Lukas
+Class: Scientist Frlg
+Pic: Nyx Wissenschaftler
+Gender: Male
+Music: Cool
+Double Battle: No
+AI: Check Bad Move
+
+Magnemite
+Level: 10
+- Thunder Shock
+- Sonic Boom
+- Supersonic
+
+Voltorb
+Level: 11
+- Spark
+- Rollout
+- Screech

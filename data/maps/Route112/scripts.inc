@@ -193,3 +193,22 @@ Route112_Text_MagmaSurveyor:
 Route112_Text_MagmaCrate:
 	.string "Eine Kiste von Team MAGMA.\n"
 	.string "Darin liegen Seile und Messgeräte.$"
+
+Route112_EventScript_FarmerTobias::
+	trainerbattle_single TRAINER_NYX_FARMER_TOBIAS, Route112_Text_FarmerTobiasIntro, Route112_Text_FarmerTobiasDefeat
+	msgbox Route112_Text_FarmerTobiasPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route112_Text_FarmerTobiasIntro:
+	.string "Frische Bergluft und harte Arbeit\n"
+	.string "halten meine Hof-Pokémon topfit!\l"
+	.string "Zeig mal, was du draufhast!$"
+
+Route112_Text_FarmerTobiasDefeat:
+	.string "Holla, du wirbelst ja mehr Staub auf\n"
+	.string "als mein Miltank auf der Weide!$"
+
+Route112_Text_FarmerTobiasPostBattle:
+	.string "Ein fairer Kampf tut gut nach der\n"
+	.string "Ernte. Gute Reise zum Schlotberg!$"
+

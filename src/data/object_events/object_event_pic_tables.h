@@ -436,6 +436,14 @@ static const struct SpriteFrameImage sPicTable_Truck[] = {
     obj_frame_tiles(gObjectEventPic_Truck),
 };
 
+static const struct SpriteFrameImage sPicTable_RocketTruck[] = {
+    obj_frame_tiles(gObjectEventPic_RocketTruck),
+};
+
+static const struct SpriteFrameImage sPicTable_RocketBoat[] = {
+    obj_frame_tiles(gObjectEventPic_RocketBoat),
+};
+
 static const struct SpriteFrameImage sPicTable_TruckF[] = {
     obj_frame_tiles(gObjectEventPic_TruckF),
 };

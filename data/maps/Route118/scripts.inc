@@ -5,6 +5,14 @@ Route118_MapScripts::
 	.byte 0
 
 Route118_OnTransition:
+	gettimeofday
+	compare VAR_0x8000, TIME_NIGHT
+	goto_if_eq Route118_OnTransition_ShowNightRocket
+	setflag FLAG_TEMP_1F
+	goto Route118_OnTransition_AfterNightRocket
+Route118_OnTransition_ShowNightRocket:
+	clearflag FLAG_TEMP_1F
+Route118_OnTransition_AfterNightRocket:
 	call GabbyAndTy_EventScript_UpdateLocation
 	call_if_eq VAR_SHOULD_END_ABNORMAL_WEATHER, 1, AbnormalWeather_EventScript_HideMapNamePopup
 	call_if_eq VAR_ABNORMAL_WEATHER_LOCATION, ABNORMAL_WEATHER_ROUTE_118_EAST, AbnormalWeather_StartGroudonWeather
@@ -346,3 +354,39 @@ Route118_Text_StevenQuestions::
 	.string "gesehen…\p"
 	.string "Behalte die Augen offen, {PLAYER}{KUN}.\n"
 	.string "Wir sehen uns bald wieder.$"
+
+Route118_EventScript_RocketTruck::
+	lock
+	msgbox Route118_Text_RocketTruck, MSGBOX_DEFAULT
+	release
+	end
+
+Route118_Text_RocketTruck:
+	.string "Ein dunkler Lastwagen ohne Kennung.\n"
+	.string "Auf der Plane schimmert ein\l"
+	.string "verblasstes rotes R…$"
+
+Route118_EventScript_RocketAgentFabian::
+	trainerbattle_single TRAINER_NYX_ROCKET_AGENT_FABIAN, Route118_Text_RocketAgentFabianIntro, Route118_Text_RocketAgentFabianDefeat
+	msgbox Route118_Text_RocketAgentFabianPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route118_Text_RocketAgentFabianIntro:
+	.string "Guten Abend. Keine Sorge, ich\n"
+	.string "beobachte hier lediglich die\l"
+	.string "Messwerte dieses merkwürdigen Rufs.\p"
+	.string "Mein Auftraggeber interessiert sich\n"
+	.string "sehr für dieses Summen…\p"
+	.string "Da du so neugierig bist, gestattest\n"
+	.string "du mir doch sicher einen kurzen Test?$"
+
+Route118_Text_RocketAgentFabianDefeat:
+	.string "Bemerkenswert. Deine Pokémon reagieren\n"
+	.string "erstaunlich ruhig auf die Frequenz.$"
+
+Route118_Text_RocketAgentFabianPostBattle:
+	.string "Lass dich nicht aufhalten. Wir sind\n"
+	.string "vor Morgengrauen ohnehin wieder fort.\p"
+	.string "Mein Auftraggeber wird deine Daten\n"
+	.string "höchst aufschlussreich finden…$"
+

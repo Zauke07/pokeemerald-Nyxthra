@@ -990,6 +990,8 @@ enum
     OBJ_EVENT_GFX_ARENA14_JUNA, // Nyxthra: Arena 14 Nebelmedium Juna
     OBJ_EVENT_GFX_ARENA14_SAMI, // Nyxthra: Arena 14 Laternenhüter Sami
     OBJ_EVENT_GFX_ARENA14_NELA, // Nyxthra: Arena 14 Gruftwächterin Nela
+    OBJ_EVENT_GFX_ROCKET_TRUCK, // Nyxthra: Dunkler Rocket-Lastwagen (64x32)
+    OBJ_EVENT_GFX_ROCKET_BOAT, // Nyxthra: Dunkles Rocket-Boot (64x32)
     
     NUM_OBJ_EVENT_GFX,
 };
@@ -1482,6 +1484,8 @@ enum
 #define OBJ_EVENT_PAL_TAG_ARENA14_JUNA               0x12D2 // Nyxthra
 #define OBJ_EVENT_PAL_TAG_ARENA14_SAMI               0x12D3 // Nyxthra
 #define OBJ_EVENT_PAL_TAG_ARENA14_NELA               0x12D4 // Nyxthra
+#define OBJ_EVENT_PAL_TAG_ROCKET_TRUCK               0x12D5 // Nyxthra
+#define OBJ_EVENT_PAL_TAG_ROCKET_BOAT                0x12D6 // Nyxthra
 
 #if OW_FOLLOWERS_POKEBALLS
 // Vanilla

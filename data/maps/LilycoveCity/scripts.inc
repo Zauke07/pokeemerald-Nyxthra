@@ -4,6 +4,14 @@ LilycoveCity_MapScripts::
 	.byte 0
 
 LilycoveCity_OnTransition:
+	gettimeofday
+	compare VAR_0x8000, TIME_NIGHT
+	goto_if_eq LilycoveCity_OnTransition_ShowNightBoat
+	setflag FLAG_TEMP_1F
+	goto LilycoveCity_OnTransition_AfterNightBoat
+LilycoveCity_OnTransition_ShowNightBoat:
+	clearflag FLAG_TEMP_1F
+LilycoveCity_OnTransition_AfterNightBoat:
 	setflag FLAG_VISITED_LILYCOVE_CITY
 	setvar VAR_CONTEST_HALL_STATE, 0
 	setflag FLAG_HIDE_LILYCOVE_CONTEST_HALL_REPORTER
@@ -5072,3 +5080,16 @@ LilycoveCity_Text_NyxNQ6KatjaAfter:
 LilycoveCity_Text_NyxNQ6KatjaDone:
 	.string "DR. KATJA: Was auch immer da unten\n"
 	.string "ruft… danke für deine Daten!$"
+
+LilycoveCity_EventScript_RocketBoat::
+	lock
+	msgbox LilycoveCity_Text_RocketBoat, MSGBOX_DEFAULT
+	release
+	end
+
+LilycoveCity_Text_RocketBoat:
+	.string "Ein dunkles Boot ohne Kennung,\n"
+	.string "lautlos im Hafenbecken vertäut.\p"
+	.string "Am Bug ist im Mondlicht ein\n"
+	.string "verblasstes rotes R zu erkennen…$"
+

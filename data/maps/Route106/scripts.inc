@@ -45,3 +45,22 @@ Route106_Text_TrainerTips:
 	.string "TIPPS für TRAINER\p"
 	.string "Hinweis zum Fangen von POKéMON mit der\n"
 	.string "ANGEL: Drücke A, wenn eines anbeißt.$"
+
+Route106_EventScript_WrestlerMarco::
+	trainerbattle_single TRAINER_NYX_WRESTLER_MARCO, Route106_Text_WrestlerMarcoIntro, Route106_Text_WrestlerMarcoDefeat
+	msgbox Route106_Text_WrestlerMarcoPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route106_Text_WrestlerMarcoIntro:
+	.string "Willkommen im Strand-Ring!\n"
+	.string "Vor der Arena von Faustauhaven\l"
+	.string "musst du erst an meiner Maske vorbei!$"
+
+Route106_Text_WrestlerMarcoDefeat:
+	.string "Eins, zwei, drei - ausgezählt!\n"
+	.string "Was für ein Konter!$"
+
+Route106_Text_WrestlerMarcoPostBattle:
+	.string "Das Publikum hätte gejubelt!\n"
+	.string "Mit der Power packst du auch Kamillo.$"
+

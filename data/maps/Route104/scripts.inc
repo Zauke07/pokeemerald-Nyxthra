@@ -1428,3 +1428,23 @@ Route104_Text_KanimaniRandomizer:
 	.string "gilt deshalb hier nicht.\p"
 	.string "Die Wild-Spawns werden über deinen\n"
 	.string "Seed neu gemappt!$"
+
+Route104_EventScript_ForscherLukas::
+	trainerbattle_single TRAINER_NYX_FORSCHER_LUKAS, Route104_Text_ForscherLukasIntro, Route104_Text_ForscherLukasDefeat
+	msgbox Route104_Text_ForscherLukasPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route104_Text_ForscherLukasIntro:
+	.string "Interessant… meine Sensoren schlagen\n"
+	.string "nahe dem Blütenburgwald aus.\p"
+	.string "Hilfst du mir kurz mit einer\n"
+	.string "Kampf-Kalibrierung meiner Geräte?$"
+
+Route104_Text_ForscherLukasDefeat:
+	.string "Faszinierend! Deine Kampfwerte liegen\n"
+	.string "deutlich über meiner Hypothese.$"
+
+Route104_Text_ForscherLukasPostBattle:
+	.string "Danke für die Messdaten! Im Labor\n"
+	.string "in Metarost City werte ich alles aus.$"
+

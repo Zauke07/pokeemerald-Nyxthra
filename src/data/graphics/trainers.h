@@ -1009,6 +1009,16 @@ const u32 gTrainerFrontPic_Arena14Sami[] = INCBIN_U32("graphics/trainers/front_p
 const u16 gTrainerPalette_Arena14Sami[] = INCBIN_U16("graphics/trainers/palettes/arena14_sami.gbapal");
 const u32 gTrainerFrontPic_Arena14Nela[] = INCBIN_U32("graphics/trainers/front_pics/arena14_nela.4bpp.smol");
 const u16 gTrainerPalette_Arena14Nela[] = INCBIN_U16("graphics/trainers/palettes/arena14_nela.gbapal");
+const u32 gTrainerFrontPic_NyxRocketAgent[] = INCBIN_U32("graphics/trainers/front_pics/nyx_rocket_agent.4bpp.smol");
+const u16 gTrainerPalette_NyxRocketAgent[] = INCBIN_U16("graphics/trainers/palettes/nyx_rocket_agent.gbapal");
+const u32 gTrainerFrontPic_NyxWissenschaftler[] = INCBIN_U32("graphics/trainers/front_pics/nyx_wissenschaftler.4bpp.smol");
+const u16 gTrainerPalette_NyxWissenschaftler[] = INCBIN_U16("graphics/trainers/palettes/nyx_wissenschaftler.gbapal");
+const u32 gTrainerFrontPic_NyxWrestler[] = INCBIN_U32("graphics/trainers/front_pics/nyx_wrestler.4bpp.smol");
+const u16 gTrainerPalette_NyxWrestler[] = INCBIN_U16("graphics/trainers/palettes/nyx_wrestler.gbapal");
+const u32 gTrainerFrontPic_NyxPfadfinder[] = INCBIN_U32("graphics/trainers/front_pics/nyx_pfadfinder.4bpp.smol");
+const u16 gTrainerPalette_NyxPfadfinder[] = INCBIN_U16("graphics/trainers/palettes/nyx_pfadfinder.gbapal");
+const u32 gTrainerFrontPic_NyxFarmer[] = INCBIN_U32("graphics/trainers/front_pics/nyx_farmer.4bpp.smol");
+const u16 gTrainerPalette_NyxFarmer[] = INCBIN_U16("graphics/trainers/palettes/nyx_farmer.gbapal");
 const u32 gTrainerFrontPic_DP_Skier_F[] = INCBIN_U32("graphics/trainers/front_pics/DP_skier_f.4bpp.smol");
 const u16 gTrainerPalette_DP_Skier_F[] = INCBIN_U16("graphics/trainers/palettes/DP_skier_f.gbapal");
 const u32 gTrainerFrontPic_DP_Skier_M[] = INCBIN_U32("graphics/trainers/front_pics/DP_skier_m.4bpp.smol");
@@ -2406,6 +2416,11 @@ const struct TrainerPicInfo gTrainerPicInfo[TRAINER_PIC_COUNT] =
     [TRAINER_PIC_ARENA14_JUNA] = { .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_Arena14Juna, gTrainerPalette_Arena14Juna) },
     [TRAINER_PIC_ARENA14_SAMI] = { .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_Arena14Sami, gTrainerPalette_Arena14Sami) },
     [TRAINER_PIC_ARENA14_NELA] = { .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_Arena14Nela, gTrainerPalette_Arena14Nela) },
+    [TRAINER_PIC_NYX_ROCKET_AGENT] = { .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_NyxRocketAgent, gTrainerPalette_NyxRocketAgent) },
+    [TRAINER_PIC_NYX_WISSENSCHAFTLER] = { .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_NyxWissenschaftler, gTrainerPalette_NyxWissenschaftler) },
+    [TRAINER_PIC_NYX_WRESTLER] = { .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_NyxWrestler, gTrainerPalette_NyxWrestler) },
+    [TRAINER_PIC_NYX_PFADFINDER] = { .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_NyxPfadfinder, gTrainerPalette_NyxPfadfinder) },
+    [TRAINER_PIC_NYX_FARMER] = { .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_NyxFarmer, gTrainerPalette_NyxFarmer) },
     [TRAINER_PIC_DP_SKIER_F] = { .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_DP_Skier_F, gTrainerPalette_DP_Skier_F) },
     [TRAINER_PIC_DP_SKIER_M] = { .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_DP_Skier_M, gTrainerPalette_DP_Skier_M) },
     [TRAINER_PIC_DP_SOCIALITE] = { .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_DP_Socialite, gTrainerPalette_DP_Socialite) },
